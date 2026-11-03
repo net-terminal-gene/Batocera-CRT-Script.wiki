@@ -1,6 +1,9 @@
 ### Start Here
 
 - [Quick Start](Home)
+- [Supported AMD dGPUs & APUs](Supported-AMD-dGPUs-&-APUs)
+- [Supported NVIDIA Maxwell Cards (Proprietary Driver)](Supported-NVIDIA-Maxwell-Cards-(Proprietary-Driver))
+- [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 - [Installation Guide](Batocera-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection)
 - [X11 Exclusive Installation](X11-Exclusive-Installation)
 - [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))

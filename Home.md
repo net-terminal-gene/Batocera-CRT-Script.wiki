@@ -12,7 +12,18 @@ HDMI is fine for a temporary screen while you install — that is it. The signal
 
 ---
 
-## 2. The signal chain
+<a id="-hardware-compatibility"></a>
+## 2. Is your GPU supported?
+
+Before anything else, confirm your GPU can output a CRT signal. If it is not on the supported list, the script cannot help you.
+
+- [Supported AMD dGPUs & APUs](Supported-AMD-dGPUs-&-APUs) — AMD is the recommended choice. Both dGPUs and APUs are supported.
+- [Supported NVIDIA Maxwell Cards (Proprietary Driver)](Supported-NVIDIA-Maxwell-Cards-(Proprietary-Driver)) — only Maxwell (GTX 750 through GTX 900 series) with the official NVIDIA proprietary driver.
+- Intel iGPUs are not supported. There is no workaround.
+
+---
+
+## 3. The signal chain
 
 Your PC outputs **RGBHV** — five wires: red, green, blue, horizontal sync, vertical sync. That comes out of VGA, DVI-I (analog pins), or DisplayPort via a compatible DP-to-VGA DAC. Match that to your CRT input:
 
@@ -29,18 +40,7 @@ Product recommendations: [Recommended Adapters, Sync Solutions & Transcoders](Re
 
 ---
 
-<a id="-hardware-compatibility"></a>
-## Hardware Compatibility
-
-### Is your GPU supported?
-
-- [Supported AMD dGPUs & APUs](Supported-AMD-dGPUs-&-APUs) — AMD is the recommended choice. Both dGPUs and APUs are supported.
-- [Supported NVIDIA Maxwell Cards (Proprietary Driver)](Supported-NVIDIA-Maxwell-Cards-(Proprietary-Driver)) — only Maxwell (GTX 750 through GTX 900 series) with the official NVIDIA proprietary driver.
-- Intel iGPUs are not supported. There is no workaround.
-
----
-
-## 3. Which Batocera image to download
+## 4. Which Batocera image to download
 
 Go to [batocera.org/download](https://batocera.org/download). The decision comes down to one question: **do you need a Wayland session on a built-in or HD display at the same time as CRT output?**
 
@@ -73,7 +73,7 @@ Do not follow the 15 kHz steps above. Use the dedicated guide: [PC CRT's & Setup
 
 ---
 
-## 4. Network and SSH
+## 5. Network and SSH
 
 The CRT Script runs over SSH. You need your Batocera machine on the network before you run it.
 
@@ -92,7 +92,7 @@ You do not need a second monitor. SSH works headless. Full SSH setup: [Batocera 
 
 ---
 
-## 5. Run the CRT Script
+## 6. Run the CRT Script
 
 Once you are in an SSH session, run this command:
 
@@ -108,7 +108,7 @@ If you want the full installation guide for your image type:
 
 ---
 
-## 6. What the script asks you
+## 7. What the script asks you
 
 After you run the command the script will prompt you through six steps. Here is what each one means. For full detail see [How to CRT Script Configuration](How-to-CRT-Script-Configuration).
 
@@ -121,7 +121,7 @@ After you run the command the script will prompt you through six steps. Here is 
 
 ---
 
-## 7. When the script finishes
+## 8. When the script finishes
 
 **X11 (x86_64 image):** Press Enter when prompted. The system reboots automatically.
 
@@ -131,7 +131,7 @@ Leave the CRT off during this step.
 
 ---
 
-## 8. Turn your CRT on last
+## 9. Turn your CRT on last
 
 During BIOS post, the GPU sends a standard PC scan rate. Consumer CRTs were not designed for that signal. Feeding it to a TV or arcade monitor at BIOS time can put stress on the deflection circuits.
 
