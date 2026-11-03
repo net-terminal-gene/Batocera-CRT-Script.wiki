@@ -24,19 +24,19 @@
 
 ### Advanced
 
-**Mode Switcher & Modes**
+#### Mode Switcher & Modes
 - [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher)
 - [How Mode Switching Works (Switchres, RetroArch, GroovyMAME)](How-Mode-Switching-Works-(Switchres,-RetroArch,-GroovyMAME))
 - [Interlace Support with amdgpu Driver](Interlace-Support-with-amdgpu-Driver)
 
-**Emulators & Settings**
+#### Emulators & Settings
 - [Recommended Emulator Settings](Recommended-Emulator-Settings)
 - [RetroArch Run-Ahead and Input Lag Reduction](RetroArch-Run%E2%80%90Ahead-and-Input-Lag-Reduction)
 - [RetroArch — CRT Switchres — Geometry Adjustments](RetroArch-%E2%80%90-CRT-Switchres-%E2%80%90-Geometry-Adjustments)
 - [RetroArch — Disable Mode Switching for AMD APUs & dGPUs using a DAC](RetroArch-%E2%80%90-How-to-Disable-Mode-Switching-for-AMD-APUs-&-dGPUs-using-a-DAC)
 - [Switchres.ini Overrides for RetroArch](Switchres.ini-Overrides-for-RetroArch)
 
-**Geometry & Resolution**
+#### Geometry & Resolution
 - [How to Adjust Geometry Manually](How-to-adjust-the-Geometry-manually)
 - [Geometry Adjustments for videomodes.conf](Geometry-Adjustments-for-videomodes.conf)
 - [Adding Resolutions in videomodes.conf](Adding-resolutions-in-videomodes.conf)
@@ -45,17 +45,17 @@
 - [3DS Resolution Switching](3DS-Resolution-Switching)
 - [PSX Resolution Upscaling & Downsampling](PSX-Resolution-Upscaling-&-Downsampling)
 
-**Handheld / Portable**
+#### Handheld / Portable
 - [Scaling and Overlays Tool for Handheld Systems](Scaling-and-Overlays-Tool-for-handheld-systems)
 - [Scaling for Handheld System (Manual Setup)](Scaling-for-Handheld-system-(manual-setup))
 
-**Signal & Display Theory**
+#### Signal & Display Theory
 - [Glossary: CRT Signals & Hardware Explained](Glossary:-CRT-Signals-&-Hardware-Explained)
 - [RGB SCART vs RGB-Modded CRTs — How Blanking & Sync Work](RGB-SCART-vs-RGB%E2%80%90Modded-CRTs-%E2%80%94-How-Blanking-&-Sync-Work)
 - [Color Depth & Banding — Why 24-bit Matters on CRTs](Color-Depth-&-Banding-%E2%80%94-Why-24%E2%80%90bit-Matters-on-CRTs)
 - [Pseudo-Transparency (Composite Blending) Shader](Pseudo-Transparency-(Composite-Blending)-Shader)
 
-**CRT Tools & Extras**
+#### CRT Tools & Extras
 - [CRT Tools Guide](CRT-Tools-Guide)
 - [MAME INI Override Files (Work in Progress)](MAME-INI-Override-Files-(Batocera)-WORK-IN-PROGRESS!)
 - [GunCon2 Calibration Guide](GunCon2-Calibration-Guide)
