@@ -16,7 +16,7 @@ Tested with **SwanStation** and **Beetle PSX HW** using **Vulkan**.
 ## Per-core `switchres.ini` override (recommended)
 
 Follow:  
-[**Switchres override guide**](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/switchres.ini-override)
+[**Switchres override guide**](switchres.ini-override)
 
 **Examples (per-core file paths):**
 ```

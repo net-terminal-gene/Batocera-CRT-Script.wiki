@@ -70,8 +70,8 @@ FMVs from PlayStation games often include moody gradients, dark fog, and cinemat
 
 ## 📚 Related Pages
 
-- [Analog-to-digital (DAC) Comparison](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC))
-- [Supported dGPUs & APUs](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-dGPUs-&-APUs)
+- [Analog-to-digital (DAC) Comparison](Analog-to-digital-(DAC))
+- [Supported dGPUs & APUs](Supported-dGPUs-&-APUs)
 
 ---
 

@@ -160,7 +160,7 @@ If the issue persists after `dotclock_min 25`:
 ## Related CRT Script Wiki pages
 
 - SwitchRes overrides (general guide):  
-  https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/switchres.ini-override
+  switchres.ini-override
 
 ---
 

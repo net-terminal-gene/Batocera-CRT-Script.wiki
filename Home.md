@@ -1,59 +1,111 @@
-## 📚 Batocera CRT Script – Wiki Table of Contents
+# Batocera CRT Script — Quick Start
 
-### 🛠️ Setup & Configuration
-- ⚠️ [Warning: Unsupported Scan Rates & CRT Hardware Safety](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/%E2%9A%A0%EF%B8%8F-Warning:-Unsupported-Scan-Rates-&-CRT-Hardware-Safety)
-- ➡️ [Installation Instructions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/README.md)
-- ➡️ [PC CRT's & Setup Instructions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Pc-CRT's-&-Setup-Instructions)
-- ➡️ [Recommended Emulator Settings](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Emulator-Settings)
-- ➡️ [RetroArch Run-Ahead and Input Lag Reduction](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/RetroArch-Run%E2%80%90Ahead-and-Input-Lag-Reduction)
-- ➡️ [GunCon2 Calibration Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Calibration-Guide)
-- ➡️ [GunCon2 Micro‐Calibrations Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Micro%E2%80%90Calibrations-Guide)
-- ➡️ [GunCon2 Shader for Retroarch & GroovyMame guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Shader-for-Retroarch-&-GroovyMame-guide)
-- ➡️ [Scaling and Overlays Tool for handheld systems](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Scaling-and-Overlays-Tool-for-handheld-systems)
-- ➡️ [Scaling for Handheld system (manual setup)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Scaling-for-Handheld-system-(manual-setup))
-
-### 💻 Hardware Compatibility
-- ➡️ [Supported AMD dGPUs & APUs](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-AMD-dGPUs-&-APUs)
-- ➡️ [Sea Islands (GCN 2.x DCE 8.x): Interlace Unsupported on amdgpu — Use radeon](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Sea-Islands-(GCN-2.x---DCE-8.x):-Interlace-Unsupported-on-%60amdgpu%60-%E2%80%94-Use-%60radeon%60)
-- ➡️ [Supported NVIDIA Maxwell Cards (Proprietary Driver)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-NVIDIA-Maxwell-Cards-%28Proprietary-Driver%29)
-- ➡️ [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
-- ➡️ [VideoAmp – VGA / Analog RGB CRT Interface with Sync Protection and Optional EDID](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID)
-- ➡️ [Digital to Analog (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-(DAC))
-
-### 🎨 Display & CRT Tuning
-- ➡️ [Glossary: CRT Signals & Hardware Explained](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Glossary:-CRT-Signals-&-Hardware-Explained)
-- ➡️ [Pseudo-Transparency (Composite Blending) Shader](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Pseudo-Transparency-(Composite-Blending)-Shader)
-- ➡️ [RGB SCART vs RGB‐Modded CRTs — How Blanking & Sync Work](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/RGB-SCART-vs-RGB%E2%80%90Modded-CRTs-%E2%80%94-How-Blanking-&-Sync-Work)
-- ➡️ [Monitor Profiles Explained](https://github.com/ZFEbHVUE/Batocera-CRT-Script#%EF%B8%8F-monitor-profile-overview)
-- ➡️ [CRT Tools Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/CRT-Tools-Guide)
-- ➡️ [Emulation Station scaling and centering](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Emulation-Station-scaling-and-centering)
-- ➡️ [How to adjust the Geometry manually](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-to-adjust-the-Geometry-manually)
-
-### ⚙️ Advanced Configuration
-- ➡️ [RetroArch ‐ CRT Switchres ‐ Geometry Adjustments](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/RetroArch-%E2%80%90-CRT-Switchres-%E2%80%90-Geometry-Adjustments)
-- ➡️ [Switchres.ini Overrides for RetroArch](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Switchres.ini-Overrides-for-RetroArch)
-- ➡️ [How Mode Switching Works (Switchres, RetroArch, GroovyMAME)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-Mode-Switching-Works-(Switchres,-RetroArch,-GroovyMAME))
-- ➡️ [Adding resolutions in videomodes.conf](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Adding-resolutions-in-videomodes.conf)
-- ➡️ [Geometry Adjustments for videomodes.conf](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Geometry-Adjustments-for-videomodes.conf)
-- ➡️ [RetroArch ‐ How to Disable Mode Switching for AMD APUs & dGPUs using a DAC](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/RetroArch-%E2%80%90-How-to-Disable-Mode-Switching-for-AMD-APUs-&-dGPUs-using-a-DAC)
-- ➡️ [In‐Game resolution switching for Wine (Windows) or Steam](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/In%E2%80%90Game-resolution-switching-for-Wine-(Windows)-or-Steam)
-- ➡️ [3DS Resolution Switching](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/3DS-Resolution-Switching)
-- ➡️ [PSX Resolution Upscaling & Downsampling](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/PSX-Resolution-Upscaling-&-Downsampling)
-
-### 🧪 Troubleshooting & Extras
-- ➡️ [Forcing Vsync for Flatpak Apps](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Forcing-Vsync-for-Flatpak-Apps)
-- ➡️ [VNC remote access](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VNC-remote-access)
-- ➡️ [Multimedia Keys](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Multimedia-Keys)
+New to CRT gaming on Batocera? Read this page first. It covers every decision you need to make before running the script. Every topic has one short paragraph and a link to the full page.
 
 ---
 
-## ✍️ Want to Contribute?
+## 1. HDMI does not work
 
-If you'd like to help improve or expand this Wiki, check out some examples of great formatting and structure here:  
-➡️ [Awesome GitHub Wikis](https://github.com/MyHoneyBadger/awesome-github-wiki)
+There is no HDMI-to-CRT path. No adapter, converter, or cable will make HDMI output a 15 kHz CRT signal. Do not buy one. Do not ask which one to use.
 
-You can contribute by preparing your changes and uploading them to:
+HDMI is fine for a temporary screen while you install — that is it. The signal that drives your CRT must come from VGA, DVI-I, or DisplayPort through a proper DAC.
 
-`Batocera-CRT-Script/wiki_page/wiki_page_contributions`
+---
 
-Pull requests are welcome!
+## 2. The signal chain
+
+Your PC outputs **RGBHV** — five wires: red, green, blue, horizontal sync, vertical sync. That comes out of VGA, DVI-I (analog pins), or DisplayPort via a compatible DP-to-VGA DAC. Match that to your CRT input:
+
+| Your CRT input | What you need |
+|---|---|
+| VGA (HD-15) | A VGA cable. Nothing else. |
+| SCART (RGB input) | A sync combiner that merges H+V sync into one wire. |
+| Component (YPbPr) | A transcoder that converts RGB to component. |
+| S-Video or Composite | A transcoder that converts RGB to that format. |
+
+If your monitor does not accept RGBHV directly, every device in that chain is analog-only. Do not use any box that says HDMI on it.
+
+Product recommendations: [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+
+---
+
+<a id="-hardware-compatibility"></a>
+## Hardware Compatibility
+
+### Is your GPU supported?
+
+- [Supported AMD dGPUs & APUs](Supported-AMD-dGPUs-&-APUs) — AMD is the recommended choice. Both dGPUs and APUs are supported.
+- [Supported NVIDIA Maxwell Cards (Proprietary Driver)](Supported-NVIDIA-Maxwell-Cards-(Proprietary-Driver)) — only Maxwell (GTX 750 through GTX 900 series) with the official NVIDIA proprietary driver.
+- Intel iGPUs are not supported. There is no workaround.
+
+---
+
+## 3. Network and SSH
+
+The CRT Script runs over SSH. You need your Batocera machine on the network before you run it.
+
+1. Boot Batocera and connect to Wi-Fi or plug in Ethernet.
+2. From another device (phone, laptop, desktop) open a terminal and type:
+   ```
+   ssh root@batocera.local
+   ```
+   Default password: `linux`
+3. If `batocera.local` does not resolve, go to Batocera's network settings and use the IP address shown there.
+
+You do not need a second monitor. SSH works headless. Full SSH setup: [Batocera SSH Guide](https://wiki.batocera.org/access_the_batocera_via_ssh)
+
+**iOS:** Blink Shell, Termius, a-Shell, WebSSH
+**Android:** ConnectBot, JuiceSSH, Termius, Termux
+
+---
+
+## 4. Which Batocera image to download
+
+Go to [batocera.org/download](https://batocera.org/download). Pick one:
+
+**Standard PC (CRT only, or CRT + HD monitor):** Download the x86_64 image. This runs X11. When the script finishes it reboots automatically. Full guide: [X11 Exclusive Installation](X11-Exclusive-Installation)
+
+**Steam Deck, ROG Ally, or a PC where you need Wayland on the built-in or HD display and CRT on a separate output:** Download the Zen3 (Steam Deck) image. This is Dual-Boot. When the script finishes it shuts the system down. You power it back on yourself. Full guide: [Dual-Boot Installation (Zen3 Wayland + X11)](Dual‐Boot-Installation-(Zen3-Wayland---X11))
+
+**PC CRT monitor (31 kHz VGA, not a TV or arcade monitor):** Do not follow the 15 kHz steps. Use: [PC CRT's & Setup Instructions](Pc-CRT's-&-Setup-Instructions)
+
+> If you only have a CRT and no HD screen, pick x86_64 and follow X11. Dual-Boot is not required for anything except needing Wayland on an HD display at the same time.
+
+---
+
+## 5. What the script asks you
+
+After you run the install command the script will prompt you through six steps. Here is what each one means. For full detail see [How to CRT Script Configuration](How-to-CRT-Script-Configuration).
+
+1. **Output port** — pick the physical connector your CRT signal comes from. VGA-1, DVI-I-1, or DP-1 (via DAC). Never HDMI.
+2. **Monitor profile** — describes your CRT's timing. If you have a consumer TV or unknown monitor, start with `arcade_15`.
+3. **Resolution** — start with 640x480. You can change it later.
+4. **Rotation** — choose None unless your tube is physically mounted sideways.
+5. **Advanced Configuration** — skip this. Press Enter to accept defaults.
+6. **GunCon2 Calibration** — skip unless you own that specific lightgun.
+
+---
+
+## 6. When the script finishes
+
+**X11 (x86_64 image):** Press Enter when prompted. The system reboots automatically.
+
+**Dual-Boot (Zen3 image):** The system shuts down. Power it back on yourself. Wait about one minute for it to fully initialize in X11 mode before turning on your CRT.
+
+Leave the CRT off during this step.
+
+---
+
+## 7. Turn your CRT on last
+
+During BIOS post, the GPU sends a standard PC scan rate. Consumer CRTs were not designed for that signal. Feeding it to a TV or arcade monitor at BIOS time can put stress on the deflection circuits.
+
+Leave the CRT off or switched to a different input while the machine powers on. Once Batocera has loaded and the CRT Script has initialized the GPU into the correct 15 kHz modelines, then turn the CRT on.
+
+For a detailed safety note: [Warning: Unsupported Scan Rates & CRT Hardware Safety](%E2%9A%A0%EF%B8%8F-Warning:-Unsupported-Scan-Rates-&-CRT-Hardware-Safety)
+
+---
+
+## Done with Quick Start?
+
+Geometry adjustments, per-system emulator tweaks, shaders, lightgun setup, mode-switching internals, and everything else are in the **Advanced** section of the sidebar.

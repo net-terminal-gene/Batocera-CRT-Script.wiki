@@ -97,10 +97,10 @@ It does **not** mean that every PC CRT is physically incapable of displaying int
 
 - Use **VGA** (DE-15) or **DVI-I** output directly from your GPU, if available.  
 - For more modern dGPUs and APUs without native analog, you can use a **CableDeconn DP→VGA adapter** based on the **Realtek RTD2166/2168 DAC**.  
-  - 📖 See [Analog-to-digital (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC)) for details.  
+  - 📖 See [Analog-to-digital (DAC)](Analog-to-digital-(DAC)) for details.  
 - For AMD GCN 1.x cards (such as the **R9 380 / 380X**), analog output is disabled by default in modern kernels.  
   - To restore VGA functionality, you must add a boot parameter in `syslinux.cfg`.  
-  - 📖 See the full instructions here: [🔧 R9 380 / R9 380X — Re-enabling analog output](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Pc-CRT%27s-%26-Setup-Instructions#-r9-380--r9-380x-analog-output)
+  - 📖 See the full instructions here: [🔧 R9 380 / R9 380X — Re-enabling analog output](Pc-CRT%27s-%26-Setup-Instructions#-r9-380--r9-380x-analog-output)
 
 
 
@@ -266,8 +266,8 @@ Your PC CRT monitor’s **EDID** already reports which resolutions and refresh r
 These EDID-defined modes should be used when running **standalone emulators that don’t support the Switchres API** (basically everything except RetroArch and GroovyMAME).
 
 📖 For details on how to configure emulators correctly, see:  
-- [🎮 Recommended Emulator Settings — General Guidelines](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Emulator-Settings#-general-guidelines)  
-- [🕹️ Recommended Emulator Settings — Libretro/RetroArch Systems](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Emulator-Settings#%EF%B8%8F-libretro-retroarch-systems)
+- [🎮 Recommended Emulator Settings — General Guidelines](Recommended-Emulator-Settings#-general-guidelines)  
+- [🕹️ Recommended Emulator Settings — Libretro/RetroArch Systems](Recommended-Emulator-Settings#%EF%B8%8F-libretro-retroarch-systems)
 
 
 ---

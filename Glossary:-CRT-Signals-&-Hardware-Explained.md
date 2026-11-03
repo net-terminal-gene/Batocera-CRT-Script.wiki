@@ -66,7 +66,7 @@ Even if some active converters advertise "resolution passthrough" or lack obviou
 👉 If it **digitally alters** the signal format (HDMI/DP to VGA, etc.), it’s likely an *active converter* and not suitable for CRT use.
 
 ⚠️ Only use adapters and cables listed in the official wiki:
-➡️ [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+➡️ [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 
 ---
 
@@ -102,7 +102,7 @@ Supports:
 
 🔗 Related:
 - ➡️ [SCART on Wikipedia](https://en.wikipedia.org/wiki/SCART)
-- ➡️ [Recommended SCART Adapters](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
+- ➡️ [Recommended SCART Adapters](Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
 
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/SCART_transparent.png" width="200"/>
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/SCART_Connector_Pinout_Color.png" width="200"/>
@@ -120,7 +120,7 @@ Typically used to carry **RGB** (Red, Green, Blue) signals — often in **3–5 
 In these cases, a **sync combiner** may be needed to merge H+V sync into a single C-Sync line.
 
 For details on sync methods and adapters, see:  
-- ➡️ [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+- ➡️ [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 - ➡️ [BNC connector Wikipedia](https://en.wikipedia.org/wiki/BNC_connector)
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VGA-5BNC.png" width="200"/>
 
@@ -171,7 +171,7 @@ Converts video signals to RF (TV antenna) signals, used on very old CRTs with on
 Modern digital output found on most current GPUs.  
 **Cannot output analog natively**, but can be used with a DAC (DisplayPort to VGA adapter) for CRT use on **supported AMD GPUs and APUs**.
 
-🔌 The **recommended DAC** is the [CableDeconn DP to VGA adapter](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-(DAC)), which uses a **Realtek RTD2168/2166** chip to deliver clean, lag-free analog output.
+🔌 The **recommended DAC** is the [CableDeconn DP to VGA adapter](Digital-to-Analog-(DAC)), which uses a **Realtek RTD2168/2166** chip to deliver clean, lag-free analog output.
 
 ⚠️ **Note:** This only works with compatible AMD hardware.  
 It does **not** work with **NVIDIA GPUs** or **HDMI-only systems**.
@@ -191,7 +191,7 @@ Converts one analog format (e.g., RGB) into another (e.g., YPbPr or S-Video) **w
 👉 Usually external and powered, but **not active converters**.
 
 For details on Recommended Transcoders, see:  
-- ➡️ [Recommended Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-transcoders-rgb--component-s-video-composite)
+- ➡️ [Recommended Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders#-transcoders-rgb--component-s-video-composite)
 ---
 
 ### 🔠 **DVI-I Port**
@@ -199,7 +199,7 @@ DVI-I supports both digital and analog signals. Look for the four extra analog p
 👉 Ideal for **passive VGA adapters** and CRT output.
 
 This port can be used with **VGA-to-SCART cables and sync combiners**, just like a VGA port.  
-- ➡️ [Recommended VGA to SCART Adapters](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
+- ➡️ [Recommended VGA to SCART Adapters](Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
 - ➡️ [Digital Visual Interface Wikipedia](https://en.wikipedia.org/wiki/Digital_Visual_Interface)
 
 #### ✅ DVI-I (Analog + Digital)
@@ -239,7 +239,7 @@ The **VGA port** (also known as **DSUB-15** or **DE-15**) is a 15-pin analog con
   - **Composite**, which can then be fed into an **RF modulator** (e.g. VCR or standalone unit) for use with RF-only TVs
 
 For more info, see:  
-- ➡️ [Types of VGA to SCART Solutions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
+- ➡️ [Types of VGA to SCART Solutions](Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
 - ➡️ [VGA connector Wikipedia](https://en.wikipedia.org/wiki/VGA_connector)
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VGA_Cable.png" width="200"/>
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VGA_pinout.png" width="200"/>
@@ -251,7 +251,7 @@ A specific analog signal format designed for PC CRTs. Uses EDID and outputs RGBH
 👉 **Not directly compatible** with SCART or YPbPr without a **transcoder** or a **sync combiner** to merge sync signals.
 
 🔗 For SCART setups, VGA is typically converted to **RGBS** using a **sync combiner** circuit. See:
-- ➡️ [Types of VGA to SCART Solutions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
+- ➡️ [Types of VGA to SCART Solutions](Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
 
 ---
 
@@ -293,7 +293,7 @@ These devices contain a small isolation transformer that breaks the direct elect
 - Connecting a PC’s **3.5mm headphone/line-out jack** → **arcade cabinet amplifier**
 - Connecting a PC’s **3.5mm headphone/line-out jack** → **external shielded speakers**
 - Or any other adapter, sync solution, or transcoder listed here:  
-  ➡️ [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+  ➡️ [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 
 ---
 
@@ -340,5 +340,5 @@ If you’re experiencing strange video noise or buzzing audio, adding or reposit
 
 
 ### ✅ Related Wiki Pages
-- ➡️ [Analog to Digital (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC))  
-- ➡️ [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+- ➡️ [Analog to Digital (DAC)](Analog-to-digital-(DAC))  
+- ➡️ [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)

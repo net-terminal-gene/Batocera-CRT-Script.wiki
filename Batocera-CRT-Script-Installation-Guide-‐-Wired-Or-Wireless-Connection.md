@@ -1,3 +1,5 @@
+> New here? Start with the [Quick Start](Home) before continuing.
+
 > [!CAUTION]
 > **Unsupported Scan Rates & CRT Hardware Safety**
 >
@@ -29,15 +31,15 @@
 
 Confirm your GPU/APU and adapters are supported before flashing or running the installer:
 
-- [Hardware Compatibility (Wiki)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki#-hardware-compatibility)
-- [Supported AMD dGPUs & APUs](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-AMD-dGPUs-&-APUs)
-- [Supported NVIDIA Maxwell Cards (Proprietary Driver)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-NVIDIA-Maxwell-Cards-%28Proprietary-Driver%29)
+- [Hardware Compatibility (Wiki)](Home#-hardware-compatibility)
+- [Supported AMD dGPUs & APUs](Supported-AMD-dGPUs-&-APUs)
+- [Supported NVIDIA Maxwell Cards (Proprietary Driver)](Supported-NVIDIA-Maxwell-Cards-%28Proprietary-Driver%29)
 
 **PC CRT (31 kHz VGA/SVGA)?** Use the dedicated wiki guide instead of the 15 kHz workflow:  
-[PC CRT's & Setup Instructions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Pc-CRT's-&-Setup-Instructions)
+[PC CRT's & Setup Instructions](Pc-CRT's-&-Setup-Instructions)
 
 ### Handheld Devices
-- [Handheld & Portable Device Support](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Handheld-&-Portable-Device-Support) — Steam Deck, ROG Ally, adapter chains
+- [Handheld & Portable Device Support](Handheld-&-Portable-Device-Support) — Steam Deck, ROG Ally, adapter chains
 
 ### Pre-installation checklist
 
@@ -77,15 +79,15 @@ SSH is the fastest way to run the installer. You do not need a second PC; a phon
 Pick **one** guide below. Each includes flash steps, the curl installer (two equivalent URLs), script prompts, and post-install verification.
 
 > [!IMPORTANT]
-> Do not use Zen3 Dual-Boot unless you know your device supports and you plan on switching between an HD(PC or Handheld device) & CRT monitors using the [HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/HD-CRT-Mode-Switcher) app. Keep in mind the **HD/CRT Mode Switcher** app also works in **X11 Exclusive**.
+> Do not use Zen3 Dual-Boot unless you know your device supports and you plan on switching between an HD(PC or Handheld device) & CRT monitors using the [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher) app. Keep in mind the **HD/CRT Mode Switcher** app also works in **X11 Exclusive**.
 >
 > - **X11 Exclusive** is correct if you only use a CRT, or HD + CRT on the standard x86_64 image.
 > - **Zen3 Dual-Boot** is only for setups that require **Zen3 Wayland on HD** and switching to CRT with the Mode Switcher. Without that, Zen3 adds complexity for no benefit.
 
 | Path | Batocera image | Use when |
 |------|----------------|----------|
-| **[X11 Exclusive Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/X11-Exclusive-Installation)** | v43 **x86_64** | CRT-only PC, or HD + CRT on x86_64 with the HD/CRT Mode Switcher |
-| **[Dual-Boot Installation (Zen3 Wayland + X11)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))** | v43 **Zen3** | You need **Zen3 Wayland on the HD display** (e.g. Steam Deck screen) **and** CRT via X11, with the HD/CRT Mode Switcher |
+| **[X11 Exclusive Installation](X11-Exclusive-Installation)** | v43 **x86_64** | CRT-only PC, or HD + CRT on x86_64 with the HD/CRT Mode Switcher |
+| **[Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))** | v43 **Zen3** | You need **Zen3 Wayland on the HD display** (e.g. Steam Deck screen) **and** CRT via X11, with the HD/CRT Mode Switcher |
 
 ---
 
@@ -112,5 +114,5 @@ Select the new port when prompted, then reboot.
 
 ## Next Steps
 
-- **Full wiki:** [Batocera-CRT-Script Wiki](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki)
+- **Full wiki:** [Batocera-CRT-Script Wiki](Home)
 - **Repo:** [Batocera-CRT-Script on GitHub](https://github.com/ZFEbHVUE/Batocera-CRT-Script)

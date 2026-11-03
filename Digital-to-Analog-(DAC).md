@@ -132,16 +132,16 @@ This DACs is **only intended for use with supported AMD systems that lack native
 ### ✅ Use These DACs if:
 - You are using a **supported AMD APU or dGPU** with **DisplayPort output**
 - Your hardware is listed here:  
-  ➡️ [Supported dGPUs & APUs](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-dGPUs-&-APUs)
+  ➡️ [Supported dGPUs & APUs](Supported-dGPUs-&-APUs)
 
 ### ❌ Do NOT use These DACs if:
 - ❌ You are using **NVIDIA GPUs** (Maxwell 1.0/2.0) — analog output via DisplayPort is **not supported** in Linux
-  ➡️ [Supported NVIDIA Maxwell Cards (Proprietary Driver)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-NVIDIA-Maxwell-Cards-(Proprietary-Driver))
+  ➡️ [Supported NVIDIA Maxwell Cards (Proprietary Driver)](Supported-NVIDIA-Maxwell-Cards-(Proprietary-Driver))
 - ❌ You are using an **unsupported AMD GPU** or **only have HDMI outputs**
 - ❌ You assume passive DisplayPort-to-VGA adapters will work with Nvidia — they won't!
 
 For more background, see:  
-➡️ [Digital to Analog (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-(DAC))
+➡️ [Digital to Analog (DAC)](Digital-to-Analog-(DAC))
 
 ---
 
@@ -183,4 +183,4 @@ Some CableDeconn DACs have a loose VGA port. To secure the connection, you'll ne
 ---
 
 📌 For more CRT hardware recommendations, visit the full wiki index:  
-➡️ [Batocera-CRT-Script Wiki](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki)
+➡️ [Batocera-CRT-Script Wiki](Home)

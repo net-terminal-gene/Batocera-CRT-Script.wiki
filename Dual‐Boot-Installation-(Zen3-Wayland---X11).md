@@ -1,9 +1,11 @@
+> New here? Start with the [Quick Start](Home) before continuing.
+
 > [!IMPORTANT]
 > **Use this guide only if you need the Zen3 image.**
 >
-> Zen3 Dual-Boot exists so you can run **Zen3 Wayland on an HD monitor** (or Steam Deck built-in display) **and X11 on a CRT**, and switch between them with the **[HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/HD-CRT-Mode-Switcher)** app.
+> Zen3 Dual-Boot exists so you can run **Zen3 Wayland on an HD monitor** (or Steam Deck built-in display) **and X11 on a CRT**, and switch between them with the **[HD/CRT Mode Switcher](HD-CRT-Mode-Switcher)** app.
 > 
-> If you **DO NOT** plan on switching between HD/Handheld and CRT monitors using the Mode Switcher ONLY a CRT, then Zen3 Dual-Boot is a waste of time and you should follow [X11 Exclusive Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/X11-Exclusive-Installation) instead
+> If you **DO NOT** plan on switching between HD/Handheld and CRT monitors using the Mode Switcher ONLY a CRT, then Zen3 Dual-Boot is a waste of time and you should follow [X11 Exclusive Installation](X11-Exclusive-Installation) instead
 >
 > ***The HD/CRT Mode Switcher is also available on X11 Exclusive Installation. Dual-Boot is **not** required.***
 
@@ -14,7 +16,7 @@
 
 ### PC Requirements
 
-Same as standard installation. See [Batocera CRT Script Installation Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Batocera-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection).
+Same as standard installation. See [Batocera CRT Script Installation Guide](Batocera-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection).
 
 ### Handheld/Portable Device Requirements
 
@@ -22,7 +24,7 @@ For handheld devices like **Steam Deck**, **ROG Ally**, and other portable syste
 
 You will need adapter(s) to connect your handheld device's USB-C output to your CRT. DisplayPort Alt Mode support is required.
 
-> **For complete adapter chain details, compatibility lists, and device-specific information, see [Handheld & Portable Device Support](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Handheld-&-Portable-Device-Support)**
+> **For complete adapter chain details, compatibility lists, and device-specific information, see [Handheld & Portable Device Support](Handheld-&-Portable-Device-Support)**
 
 Key points:
 - Most modern handheld devices support **DisplayPort Alt Mode over USB-C**
@@ -31,10 +33,10 @@ Key points:
 
 ---
 
-See the [pre-installation checklist](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Batocera-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection#pre-installation-checklist) on the main installation guide, plus:
+See the [pre-installation checklist](Batocera-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection#pre-installation-checklist) on the main installation guide, plus:
 
 - [ ] HD monitor or handheld built-in display for Zen3 Wayland
-- [ ] CRT with the adapter chain from [Handheld & Portable Device Support](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Handheld-&-Portable-Device-Support) if applicable
+- [ ] CRT with the adapter chain from [Handheld & Portable Device Support](Handheld-&-Portable-Device-Support) if applicable
 
 ---
 
@@ -173,7 +175,7 @@ After shutdown, power on your device. It will now boot in **X11 mode**. Follow t
    ```
 
 > [!IMPORTANT]
-> 3. Follow the onscreen instructions for configuring your CRT output: See [How to CRT Script Configuration](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-to-CRT-Script-Configuration)
+> 3. Follow the onscreen instructions for configuring your CRT output: See [How to CRT Script Configuration](How-to-CRT-Script-Configuration)
 
 4. You will be prompted that a **shutdown is required**
    - Again, shutting down may take up to 30 seconds for handheld devices
@@ -193,7 +195,7 @@ After shutdown, power on your device. It will now boot in **X11 mode**. Follow t
 - **eDP-1** = Handheld built-in screen (HD Mode / Zen3 Wayland)
 - **DP-1** = USB-C DisplayPort output (CRT Mode / X11)
 
-> For complete handheld device information, output names, and troubleshooting, see [Handheld & Portable Device Support](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Handheld-&-Portable-Device-Support)
+> For complete handheld device information, output names, and troubleshooting, see [Handheld & Portable Device Support](Handheld-&-Portable-Device-Support)
 
 ---
 
@@ -223,7 +225,7 @@ You skipped Step 2. Go back and set **VIDEO OUTPUT** to your HD output (eDP-1 on
 
 1. The built-in display will appear black (CRT timings don't work on LCD)
 2. SSH in and manually edit the boot configuration, or use USB recovery
-3. See [Handheld & Portable Device Support](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Handheld-&-Portable-Device-Support) for device-specific troubleshooting
+3. See [Handheld & Portable Device Support](Handheld-&-Portable-Device-Support) for device-specific troubleshooting
 
 ### DP-1 Not Listed During Script
 
@@ -231,6 +233,6 @@ On Steam Deck and similar handhelds, `DP-1` only appears when a display is plugg
 
 ---
 
-Return to: [Batocera CRT Script Installation Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Batocera-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection)
+Return to: [Batocera CRT Script Installation Guide](Batocera-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection)
 
 ---

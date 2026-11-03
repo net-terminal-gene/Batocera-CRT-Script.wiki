@@ -403,7 +403,7 @@ On first boot after rebooting:
 4. Go to **MAIN MENU > SYSTEM SETTINGS > HARDWARE** to **verify** VIDEO OUTPUT and VIDEO MODE are set correctly (the script sets these automatically; you should not need to configure them manually)
 
 If you see:
-- **Black screen:** See troubleshooting in [X11 Exclusive Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/X11-Exclusive-Installation) or [Dual-Boot Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))
+- **Black screen:** See troubleshooting in [X11 Exclusive Installation](X11-Exclusive-Installation) or [Dual-Boot Installation](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))
 - **Stretched/distorted image:** Your resolution may not match your CRT's native capability
 - **Wrong rotation:** Go back through the script or run it again to select a different rotation
 

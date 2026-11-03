@@ -140,11 +140,11 @@ HDMI may appear to work in some isolated cases, but it is not considered a suppo
 
 The recommended DAC page for this project is:
 
-- [Digital to Analog (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-(DAC))
+- [Digital to Analog (DAC)](Digital-to-Analog-(DAC))
 
 The recommended AMD Linux output path is also documented here:
 
-- [VideoAmp — Batocera / GroovyArcade AMD Linux Output Path](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID#batocera--groovyarcade-amd-linux-output-path)
+- [VideoAmp — Batocera / GroovyArcade AMD Linux Output Path](VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID#batocera--groovyarcade-amd-linux-output-path)
 
 ### Super resolutions are not a universal workaround
 
@@ -333,7 +333,7 @@ For these cards, the main confirmed failure is CRT interlace under `amdgpu`: int
 | FirePro W8100 / W9100 | Hawaii | DCE 8.x | Partial | ❌ Unsupported | Use `radeon`. |
 | FirePro S9100 / S9150 / S9170 | Hawaii | DCE 8.x | Partial | ❌ Unsupported | Use `radeon`. |
 
-Related page: [Sea Islands (GCN 2.x DCE 8.x): Interlace Unsupported on amdgpu — Use radeon](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Sea-Islands-(GCN-2.x---DCE-8.x):-Interlace-Unsupported-on-%60amdgpu%60-%E2%80%94-Use-%60radeon%60)
+Related page: [Sea Islands (GCN 2.x DCE 8.x): Interlace Unsupported on amdgpu — Use radeon](Sea-Islands-(GCN-2.x---DCE-8.x):-Interlace-Unsupported-on-%60amdgpu%60-%E2%80%94-Use-%60radeon%60)
 
 #### Forcing the legacy `radeon` driver in Batocera
 
@@ -645,5 +645,5 @@ cat /var/log/Xorg.0.log
 - [Gentoo Wiki — AMDGPU Feature Support](https://wiki.gentoo.org/wiki/AMDGPU#Feature_support)
 - [Wikipedia — List of AMD graphics processing units](https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units#Desktop_GPUs)
 - [AMD Official GPU Specifications](https://www.amd.com/en/products/specifications/graphics.html)
-- [Batocera CRT Script Wiki — Digital to Analog (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-(DAC))
-- [Batocera CRT Script Wiki — VideoAmp AMD Linux Output Path](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID#batocera--groovyarcade-amd-linux-output-path)
+- [Batocera CRT Script Wiki — Digital to Analog (DAC)](Digital-to-Analog-(DAC))
+- [Batocera CRT Script Wiki — VideoAmp AMD Linux Output Path](VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID#batocera--groovyarcade-amd-linux-output-path)

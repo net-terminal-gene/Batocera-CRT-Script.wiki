@@ -157,7 +157,7 @@ Examples: **UMSA**, **RetroTINK VGA2SCART**, **Mike Chi’s open source design**
 
 | Device | Vendor / Creator | Notes |
 |--------|------------------|-------|
-| **VideoAmp / VideoAMP** | njz3 & Bandicoot | Advanced VGA / analog RGB interface with RGB amplification, active sync protection, SCART RGB output, RGBS output, VGA pass-through, optional EDID emulation, audio routing, and GunCon / GunCon2 sync support. Can also feed compatible downstream transcoders / encoders that accept SCART RGB, RGBS, or VGA/RGBHV input. See the [dedicated VideoAmp wiki page](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID) for full details. |
+| **VideoAmp / VideoAMP** | njz3 & Bandicoot | Advanced VGA / analog RGB interface with RGB amplification, active sync protection, SCART RGB output, RGBS output, VGA pass-through, optional EDID emulation, audio routing, and GunCon / GunCon2 sync support. Can also feed compatible downstream transcoders / encoders that accept SCART RGB, RGBS, or VGA/RGBHV input. See the [dedicated VideoAmp wiki page](VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID) for full details. |
 | **HD15-2-SCART** | Rondo Products | The HD15-2-SCART is an excellent sync-combiner and VGA-to-SCART adapter for RetroTINKs, PVMs, Extron equipment and RGB-modded CRTs. However, it is generally not recommended as a universal solution for factory SCART televisions because it does not generate the SCART RGB blanking voltage required by many consumer TVs to enter RGB mode automatically. | Arcade Forge | Classic design; limited stock; lacks advanced sync protection. |
 | **VGA2SCART Sync Converter** | Retro Upgrades | Based on Mike Chi’s open-source design. Includes USB-powered **SCART pin 16 blanking voltage**. |
 | **RetroTINK VGA to SCART** | Mike Chi (Open Source) | Lacks pin 16 voltage; RGB mode must be forced manually. |
@@ -320,7 +320,7 @@ VideoAmp can also be used as a clean RGB/sync stage before compatible external t
 
 For the full explanation, connector overview, Batocera-specific EDID notes, VideoAmp V5.2 / V5.2 Pro details, and usage examples, see:
 
-➡️ [Dedicated VideoAmp wiki page](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID)
+➡️ [Dedicated VideoAmp wiki page](VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID)
 
 Original project / discussion links:
 
@@ -341,7 +341,7 @@ When choosing an adapter, sync combiner, or transcoder:
 
 ### 🏆 Recommended SCART Devices (in order of robustness):
 
-1. **VideoAmp / VideoAMP** — Full-featured VGA / analog RGB interface with RGB amplification, sync protection, SCART RGB, RGBS, VGA pass-through, optional EDID, audio routing, and GunCon / GunCon2 sync support. See the [dedicated VideoAmp page](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID).  
+1. **VideoAmp / VideoAMP** — Full-featured VGA / analog RGB interface with RGB amplification, sync protection, SCART RGB, RGBS, VGA pass-through, optional EDID, audio routing, and GunCon / GunCon2 sync support. See the [dedicated VideoAmp page](VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID).  
 2. **sirMagb’s F-15** — Reliable, improved version of the Scart Vader with better sync handling  
 3. **UMSA (Ultimate SCART Adapter)** — Classic and trusted
 4. **VGA2SCART Sync Converter (Retro Upgrades)** — USB-powered design with good voltage handling  

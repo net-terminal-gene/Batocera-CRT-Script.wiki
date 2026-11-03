@@ -118,7 +118,7 @@ A good way to summarize it:
 > VideoAmp does not convert the signal after the fact.  
 > It helps the PC generate the correct signal in the first place.
 
-For downstream conversion options, see the Batocera CRT Script page: [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders).
+For downstream conversion options, see the Batocera CRT Script page: [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders).
 
 ---
 
@@ -953,7 +953,7 @@ Important checks:
 - VideoAmp does not convert the signal to Component, S-Video, or Composite by itself. The downstream device performs that conversion.
 - If using a 15 kHz-only CRT or encoder/transcoder, keep VideoAmp frequency protection configured accordingly.
 
-For examples of compatible adapter categories and related hardware, see: [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders).
+For examples of compatible adapter categories and related hardware, see: [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders).
 
 ---
 
@@ -1385,9 +1385,9 @@ Yes. VideoAmp improves safety, but it does not replace correct setup and CRT-saf
 
 ### Batocera CRT Script
 
-- [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
-- [Existing Batocera CRT Script recommended VideoAmp section](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-recommended-videoamp)
-- [Batocera CRT Script DAC page](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-(DAC))
+- [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+- [Existing Batocera CRT Script recommended VideoAmp section](Recommended-Adapters,-Sync-Solutions-&-Transcoders#-recommended-videoamp)
+- [Batocera CRT Script DAC page](Digital-to-Analog-(DAC))
 - [Batocera CRT Script GPU compatibility section](https://github.com/ZFEbHVUE/Batocera-CRT-Script#-gpu-compatibility-for-crt-output-15khz)
 
 ### Related Linux Frontends

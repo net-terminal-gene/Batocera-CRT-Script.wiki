@@ -1,7 +1,9 @@
+> New here? Start with the [Quick Start](Home) before continuing.
+
 > [!IMPORTANT]
 > **This guide is for the standard x86_64 Batocera v43 image.**
 >
-> Use [Dual-Boot Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)) **only** if you need the **Zen3 Wayland** image for an HD monitor (e.g. Steam Deck built-in display or supported PC Monitor Combo) **and** you plan to use the [HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/HD-CRT-Mode-Switcher) to switch between HD and CRT. Otherwise, stay on this X11 path.
+> Use [Dual-Boot Installation](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)) **only** if you need the **Zen3 Wayland** image for an HD monitor (e.g. Steam Deck built-in display or supported PC Monitor Combo) **and** you plan to use the [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher) to switch between HD and CRT. Otherwise, stay on this X11 path.
 
 ## Important Information (Same as v42)
 
@@ -65,7 +67,7 @@ You're no longer locked to the connector used during installation. The installer
    > This command chain downloads the latest version, extracts its contents, moves the folder, sets script permissions, preserves backups (if any), and runs the installer.
  
 > [!IMPORTANT]
-> 4. Follow the onscreen instructions for configuring your CRT output: See [How to CRT Script Configuration](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-to-CRT-Script-Configuration)
+> 4. Follow the onscreen instructions for configuring your CRT output: See [How to CRT Script Configuration](How-to-CRT-Script-Configuration)
 
 5. When prompted, press **Enter** to reboot
 
@@ -156,6 +158,6 @@ If VIDEO OUTPUT or VIDEO MODE are missing or wrong:
 
 ---
 
-Return to: [Batocera CRT Script Installation Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Batocera-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection)
+Return to: [Batocera CRT Script Installation Guide](Batocera-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection)
 
 ---

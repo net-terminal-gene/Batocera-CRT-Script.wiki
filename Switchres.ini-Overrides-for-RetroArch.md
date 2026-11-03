@@ -327,7 +327,7 @@ This prevents Switchres from generating or using interlaced modes for that game.
 ## Adjust Geometry for One Game
 
 > For the easier RetroArch menu-based method using the CRT SwitchRes menu, see:
-> ➡️ [RetroArch ‐ CRT Switchres ‐ Geometry Adjustments](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/RetroArch-%E2%80%90-CRT-Switchres-%E2%80%90-Geometry-Adjustments)
+> ➡️ [RetroArch ‐ CRT Switchres ‐ Geometry Adjustments](RetroArch-%E2%80%90-CRT-Switchres-%E2%80%90-Geometry-Adjustments)
 >
 > The example below is for users who want to adjust geometry manually using a `.switchres.ini` override file.
 
@@ -642,7 +642,7 @@ All RA cores    -> global override
 > This section explains the manual `.switchres.ini` method for applying the same geometry adjustment to several games in a ROM sub-folder.
 >
 > If you prefer adjusting geometry directly from the RetroArch menu and saving it as a Game Override or Content Directory Override, see:
-> ➡️ [RetroArch ‐ CRT Switchres ‐ Geometry Adjustments](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/RetroArch-%E2%80%90-CRT-Switchres-%E2%80%90-Geometry-Adjustments)
+> ➡️ [RetroArch ‐ CRT Switchres ‐ Geometry Adjustments](RetroArch-%E2%80%90-CRT-Switchres-%E2%80%90-Geometry-Adjustments)
 
 Use this method if you want the same geometry adjustment to apply to several specific games, but **not** to the whole core.
 

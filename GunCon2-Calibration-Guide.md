@@ -87,9 +87,9 @@ Re-run the calibration if you:
 
 ## 📚 Related Guides
 
-- ➡️ [GunCon2 Micro-Calibration Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Micro%E2%80%90Calibrations-Guide)
-- ➡️ [GunCon2 Shader for RetroArch & GroovyMAME Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Shader-for-Retroarch-&-GroovyMame-guide)
-- ➡️ [Batocera-CRT-Script Wiki](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki)
+- ➡️ [GunCon2 Micro-Calibration Guide](GunCon2-Micro%E2%80%90Calibrations-Guide)
+- ➡️ [GunCon2 Shader for RetroArch & GroovyMAME Guide](GunCon2-Shader-for-Retroarch-&-GroovyMame-guide)
+- ➡️ [Batocera-CRT-Script Wiki](Home)
 
 ✅ **That’s it!**  
 Once calibrated, enjoy your lightgun games — and revisit this guide if you ever need to fine-tune your aim.

@@ -19,11 +19,11 @@ If your CRT has already been adjusted correctly using the main CRT tools, you us
 
 Start here first:
 
-➡️ [CRT Tools Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/CRT-Tools-Guide)
+➡️ [CRT Tools Guide](CRT-Tools-Guide)
 
 Also read:
 
-➡️ [CRT Tools Guide - Preserve CRT Range for In-Game Adjustments](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/CRT-Tools-Guide#-preserve-crt-range-for-in-game-adjustments)
+➡️ [CRT Tools Guide - Preserve CRT Range for In-Game Adjustments](CRT-Tools-Guide#-preserve-crt-range-for-in-game-adjustments)
 
 If your CRT range has already been pushed too far, RetroArch / Switchres may not have enough room left to adjust the image further. In that case, you may reach a limit where the image cannot be moved or resized more in that direction.
 
@@ -93,7 +93,7 @@ This is different from the workflow on the `switchres.ini` override page, where 
 
 For more information about `.switchres.ini` override files, see:
 
-➡️ [Switchres.ini Overrides for RetroArch](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Switchres.ini-Overrides-for-RetroArch)
+➡️ [Switchres.ini Overrides for RetroArch](Switchres.ini-Overrides-for-RetroArch)
 
 ---
 
@@ -483,7 +483,7 @@ Example folder-based path:
 
 For the full `.switchres.ini` override workflow, see:
 
-➡️ [Switchres.ini Overrides for RetroArch](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Switchres.ini-Overrides-for-RetroArch)
+➡️ [Switchres.ini Overrides for RetroArch](Switchres.ini-Overrides-for-RetroArch)
 
 ---
 
@@ -544,7 +544,7 @@ You may have reached the limit of your CRT range or modeline.
 
 If this happens, go back to the main CRT geometry setup and check that you preserved enough range for in-game adjustments:
 
-➡️ [CRT Tools Guide - Preserve CRT Range for In-Game Adjustments](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/CRT-Tools-Guide#-preserve-crt-range-for-in-game-adjustments)
+➡️ [CRT Tools Guide - Preserve CRT Range for In-Game Adjustments](CRT-Tools-Guide#-preserve-crt-range-for-in-game-adjustments)
 
 ---
 

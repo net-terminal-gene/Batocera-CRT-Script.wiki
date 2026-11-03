@@ -105,7 +105,7 @@ It's helpful when:
 - CRT Geometry Adjustments (#2) still leave the image slightly off
 
 > 🎯 You can also get a **visual explanation of how each value affects the screen** by referring to the dedicated reference page:  
-> 🔗 [EmulationStation Scaling and Centering – Value Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Emulation-Station-scaling-and-centering)
+> 🔗 [EmulationStation Scaling and Centering – Value Guide](Emulation-Station-scaling-and-centering)
 
 ***
 

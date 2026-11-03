@@ -6,7 +6,7 @@ This can be useful on some **AMD APUs and dGPUs when using a digital-to-analog c
 
 For the full override system and priority order, see:
 
-➡️ [Switchres.ini Overrides for RetroArch](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Switchres.ini-Overrides-for-RetroArch)
+➡️ [Switchres.ini Overrides for RetroArch](Switchres.ini-Overrides-for-RetroArch)
 
 ---
 
@@ -569,4 +569,4 @@ This gives fine control over AMD APU and dGPU setups using a DAC, without forcin
 
 ---
 
-➡️ [Digital to Analog (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-(DAC))
+➡️ [Digital to Analog (DAC)](Digital-to-Analog-(DAC))

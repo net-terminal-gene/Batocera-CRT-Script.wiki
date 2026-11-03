@@ -170,7 +170,7 @@ Crop mode: All Borders
 - Use **Standalone ScummVM** for best compatibility and scaling.
 - RetroArch ScummVM core often has issues with cropping and aspect ratio that don’t persist between sessions.
 - If you must use the core, consider an override:
-  - [📘 Switchres.ini Overrides for RetroArch](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Switchres.ini-Overrides-for-RetroArch)
+  - [📘 Switchres.ini Overrides for RetroArch](Switchres.ini-Overrides-for-RetroArch)
   - Configs are stored at:  
     `/userdata/system/configs/retroarch/config/<core_name>`
 
@@ -197,7 +197,7 @@ Emulators that don’t support the Switchres API rely on the resolutions listed 
 
 ## 📚 External Resources
 
-- [Scaling and Overlays Tool for handheld systems](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Scaling-and-Overlays-Tool-for-handheld-systems)
-- [Scaling for Handheld system (manual setup)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Scaling-for-Handheld-system-(manual-setup))
-- [Switchres.ini Overrides for RetroArch](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Switchres.ini-Overrides-for-RetroArch)
+- [Scaling and Overlays Tool for handheld systems](Scaling-and-Overlays-Tool-for-handheld-systems)
+- [Scaling for Handheld system (manual setup)](Scaling-for-Handheld-system-(manual-setup))
+- [Switchres.ini Overrides for RetroArch](Switchres.ini-Overrides-for-RetroArch)
 - [Complete CRT Tech Talk Playlist](https://www.youtube.com/playlist?list=PLn5sTGew1WGCMO7Bi-MD7VgFWAoeXbU93)

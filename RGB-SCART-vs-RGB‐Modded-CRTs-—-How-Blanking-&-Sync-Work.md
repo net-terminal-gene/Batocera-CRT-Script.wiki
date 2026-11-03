@@ -94,12 +94,12 @@ This guide explains the **key difference** between factory SCART TVs and RGB-mod
 
 | Scenario | Recommended Adapter | Combines Sync | Provides Blanking |
 |-------------------------|----------------------------|----------------|-----------------|
-| **Factory SCART TV** | [VideoAMP](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-recommended-videoamp), [ArcadeForges - UMSA](https://arcadeforge.net/UMSA:::15.html), or [Retro Upgrades - VGA2SCART](https://www.retroupgrades.co.uk/product/vga2scart/) | ✅ | ✅ |
+| **Factory SCART TV** | [VideoAMP](Recommended-Adapters,-Sync-Solutions-&-Transcoders#-recommended-videoamp), [ArcadeForges - UMSA](https://arcadeforge.net/UMSA:::15.html), or [Retro Upgrades - VGA2SCART](https://www.retroupgrades.co.uk/product/vga2scart/) | ✅ | ✅ |
 | **RGB-Modded CRT with forced blanking** | [HD15-2-SCART](https://rondoproducts.com/products/rondo-products-hd15-2-scart) | ✅ | ❌ |
-| **RGB-Modded CRT relying on pin 16** | [VideoAMP](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-recommended-videoamp), [ArcadeForges - UMSA](https://arcadeforge.net/UMSA:::15.html), or [Retro Upgrades - VGA2SCART](https://www.retroupgrades.co.uk/product/vga2scart/) | ✅ | ✅ |
+| **RGB-Modded CRT relying on pin 16** | [VideoAMP](Recommended-Adapters,-Sync-Solutions-&-Transcoders#-recommended-videoamp), [ArcadeForges - UMSA](https://arcadeforge.net/UMSA:::15.html), or [Retro Upgrades - VGA2SCART](https://www.retroupgrades.co.uk/product/vga2scart/) | ✅ | ✅ |
 
 **ℹ️ For factory SCART TVs, recommended options are listed in order:**  
-1️⃣ [VideoAMP](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-recommended-videoamp) — ideal first choice  
+1️⃣ [VideoAMP](Recommended-Adapters,-Sync-Solutions-&-Transcoders#-recommended-videoamp) — ideal first choice  
 2️⃣ **UMSA (Ultimate SCART Adapter)** from Arcade Forge  
 3️⃣ **VGA2SCART Sync Converter** from Retro Upgrades
 
@@ -171,7 +171,7 @@ This guide is based on practical modding references:
 
 - 🔗 [CRTDatabase: RGB MUX Modding](https://crtdatabase.com/modding/rgb-via-mux)
 - 🔗 [Sector Guide: RGB MUX Boards & Theory](https://sector.sunthar.com/guides/crt-rgb-mod/)
-- 🔗 [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+- 🔗 [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 
 ---
 
@@ -201,7 +201,7 @@ Perfect — then you don’t need the adapter to supply blanking at all. A simpl
 
 ## ✅ Related
 
-- 👉 [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+- 👉 [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 
 ---
 

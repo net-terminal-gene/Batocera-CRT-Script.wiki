@@ -6,7 +6,7 @@ Useful links:
 - [Switchres (What is it?)](https://github.com/antonioginer/switchres?tab=readme-ov-file#what-is-switchres)
 - [RetroArch CRTSwitchRes guide](https://docs.libretro.com/guides/crtswitchres/)
 - [Batocera CRT Script](https://github.com/ZFEbHVUE/Batocera-CRT-Script)
-- [Recommended Emulator Settings (CRT Script Wiki)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Emulator-Settings)
+- [Recommended Emulator Settings (CRT Script Wiki)](Recommended-Emulator-Settings)
 
 
 ---
@@ -41,7 +41,7 @@ A typical “best practice” setup looks like this:
 
 - **Games (per-system/per-game):**
   - Let **Switchres API** (GroovyMAME / RetroArch) switch to the correct mode automatically
-  - In Batocera settings, this means **[VideoMode = AUTO](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Emulator-Settings#%EF%B8%8F-libretro-retroarch-systems)**  for the systems using Switchres API
+  - In Batocera settings, this means **[VideoMode = AUTO](Recommended-Emulator-Settings#%EF%B8%8F-libretro-retroarch-systems)**  for the systems using Switchres API
 Why this matters:
 - If you force a mode globally, you can cause unnecessary mode switching (ES switches, then the emulator switches again)
 - AUTO keeps the workflow clean: menu uses a stable mode, games use accurate per-title modes
@@ -97,18 +97,18 @@ Why people use them:
 The CRT Script aims to make mode switching “just work” by:
 - preconfiguring **RetroArch + GroovyMAME** to use the **Switchres API**
 - providing monitor profiles and resolution lists for other emulators and use cases
-- encouraging **[VideoMode = AUTO](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Emulator-Settings#%EF%B8%8F-libretro-retroarch-systems)** where Switchres API is responsible for the switching
+- encouraging **[VideoMode = AUTO](Recommended-Emulator-Settings#%EF%B8%8F-libretro-retroarch-systems)** where Switchres API is responsible for the switching
 
 Related pages:
-- [Recommended Emulator Settings](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Emulator-Settings)
-- [switchres.ini Override](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/switchres.ini-Override)
-- [Adding resolutions in videomodes.conf](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Adding-resolutions-in-videomodes.conf)
+- [Recommended Emulator Settings](Recommended-Emulator-Settings)
+- [switchres.ini Override](switchres.ini-Override)
+- [Adding resolutions in videomodes.conf](Adding-resolutions-in-videomodes.conf)
 
 ---
 
 ## Quick checklist (if switching doesn’t behave as expected)
 
-- Are you launching the system with **[VideoMode = AUTO](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Emulator-Settings#%EF%B8%8F-libretro-retroarch-systems)** (for the systems that should use Switchres API)?
+- Are you launching the system with **[VideoMode = AUTO](Recommended-Emulator-Settings#%EF%B8%8F-libretro-retroarch-systems)** (for the systems that should use Switchres API)?
 - Are you using the intended emulator path?
   - Arcade: GroovyMAME (standalone) for maximum accuracy
   - Libretro cores: RetroArch CRTSwitchRes enabled/configured correctly
