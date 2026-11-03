@@ -40,7 +40,40 @@ Product recommendations: [Recommended Adapters, Sync Solutions & Transcoders](Re
 
 ---
 
-## 3. Network and SSH
+## 3. Which Batocera image to download
+
+Go to [batocera.org/download](https://batocera.org/download). The decision comes down to one question: **do you need a Wayland session on a built-in or HD display at the same time as CRT output?**
+
+### Most people: download the x86_64 image (X11)
+
+Pick **Desktop PC, Laptop, NUC** from the download page.
+
+This is the right choice if:
+- You only have a CRT — no HD screen involved.
+- You have a desktop or laptop and want CRT output on any port.
+- You have both an HD monitor and a CRT and want to switch between them. The HD/CRT Mode Switcher works on X11. You do not need Dual-Boot for that.
+
+X11 is simpler. When the script finishes, it reboots automatically.
+
+### Handheld devices that need a Wayland session: download the Zen3 image
+
+Pick **Steamdeck** from the download page. Despite the label, this image also works on a PC.
+
+This is the right choice if:
+- You have a Steam Deck, ROG Ally, or another handheld where the built-in screen needs Wayland to function correctly in HD mode.
+- You want to switch between the built-in HD display (Wayland) and a CRT (X11) using the HD/CRT Mode Switcher.
+
+If you do not need the Wayland session on a built-in display, do not use this image. It adds setup complexity for no benefit.
+
+When the Dual-Boot script finishes, the system shuts down. You power it back on yourself.
+
+### PC CRT monitor (31 kHz, not a TV or arcade monitor)
+
+Do not follow the 15 kHz steps above. Use the dedicated guide: [PC CRT's & Setup Instructions](Pc-CRT's-&-Setup-Instructions)
+
+---
+
+## 4. Network and SSH
 
 The CRT Script runs over SSH. You need your Batocera machine on the network before you run it.
 
@@ -59,23 +92,25 @@ You do not need a second monitor. SSH works headless. Full SSH setup: [Batocera 
 
 ---
 
-## 4. Which Batocera image to download
+## 5. Run the CRT Script
 
-Go to [batocera.org/download](https://batocera.org/download). Pick one:
+Once you are in an SSH session, run this command:
 
-**Standard PC (CRT only, or CRT + HD monitor):** Download the x86_64 image. This runs X11. When the script finishes it reboots automatically. Full guide: [X11 Exclusive Installation](X11-Exclusive-Installation)
+```bash
+bash <(curl -Ls https://bit.ly/batocera-crt-script | sed 's/\r$//')
+```
 
-**Steam Deck, ROG Ally, or a PC where you need Wayland on the built-in or HD display and CRT on a separate output:** Download the Zen3 (Steam Deck) image. This is Dual-Boot. When the script finishes it shuts the system down. You power it back on yourself. Full guide: [Dual-Boot Installation (Zen3 Wayland + X11)](Dual‐Boot-Installation-(Zen3-Wayland---X11))
+The script will walk you through setup interactively. For a full step-by-step walkthrough of every prompt, see [What Each Script Step Means](How-to-CRT-Script-Configuration).
 
-**PC CRT monitor (31 kHz VGA, not a TV or arcade monitor):** Do not follow the 15 kHz steps. Use: [PC CRT's & Setup Instructions](Pc-CRT's-&-Setup-Instructions)
-
-> If you only have a CRT and no HD screen, pick x86_64 and follow X11. Dual-Boot is not required for anything except needing Wayland on an HD display at the same time.
+If you want the full installation guide for your image type:
+- x86_64 image: [X11 Exclusive Installation](X11-Exclusive-Installation)
+- Zen3 image: [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))
 
 ---
 
-## 5. What the script asks you
+## 6. What the script asks you
 
-After you run the install command the script will prompt you through six steps. Here is what each one means. For full detail see [How to CRT Script Configuration](How-to-CRT-Script-Configuration).
+After you run the command the script will prompt you through six steps. Here is what each one means. For full detail see [How to CRT Script Configuration](How-to-CRT-Script-Configuration).
 
 1. **Output port** — pick the physical connector your CRT signal comes from. VGA-1, DVI-I-1, or DP-1 (via DAC). Never HDMI.
 2. **Monitor profile** — describes your CRT's timing. If you have a consumer TV or unknown monitor, start with `arcade_15`.
@@ -86,7 +121,7 @@ After you run the install command the script will prompt you through six steps. 
 
 ---
 
-## 6. When the script finishes
+## 7. When the script finishes
 
 **X11 (x86_64 image):** Press Enter when prompted. The system reboots automatically.
 
@@ -96,7 +131,7 @@ Leave the CRT off during this step.
 
 ---
 
-## 7. Turn your CRT on last
+## 8. Turn your CRT on last
 
 During BIOS post, the GPU sends a standard PC scan rate. Consumer CRTs were not designed for that signal. Feeding it to a TV or arcade monitor at BIOS time can put stress on the deflection circuits.
 
