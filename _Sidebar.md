@@ -6,7 +6,7 @@
 - [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))
 - [What Each Script Step Means](How-to-CRT-Script-Configuration)
 - [PC CRT's & Setup Instructions](Pc-CRT's-&-Setup-Instructions)
-- [Warning: Unsupported Scan Rates & CRT Hardware Safety](%E2%9A%A0%EF%B8%8F-Warning:-Unsupported-Scan-Rates-&-CRT-Hardware-Safety)
+- [Warning: Unsupported Scan Rates & CRT Hardware Safety](%E2%9A%A0%EF%B8%8F-Warning%3A-Unsupported-Scan-Rates-&-CRT-Hardware-Safety)
 
 ---
 
@@ -14,7 +14,7 @@
 
 - [Supported AMD dGPUs & APUs](Supported-AMD-dGPUs-&-APUs)
 - [Supported NVIDIA Maxwell Cards (Proprietary Driver)](Supported-NVIDIA-Maxwell-Cards-(Proprietary-Driver))
-- [Sea Islands (GCN 2.x): Interlace Unsupported on amdgpu](Sea-Islands-(GCN-2.x---DCE-8.x):-Interlace-Unsupported-on-%60amdgpu%60-%E2%80%94-Use-%60radeon%60)
+- [Sea Islands (GCN 2.x): Interlace Unsupported on amdgpu](Sea-Islands-(GCN-2.x---DCE-8.x)%3A-Interlace-Unsupported-on-%60amdgpu%60-%E2%80%94-Use-%60radeon%60)
 - [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 - [Digital to Analog (DAC)](Digital-to-Analog-(DAC))
 - [VideoAmp — VGA / Analog RGB CRT Interface](VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID)
@@ -50,7 +50,7 @@
 - [Scaling for Handheld System (Manual Setup)](Scaling-for-Handheld-system-(manual-setup))
 
 #### Signal & Display Theory
-- [Glossary: CRT Signals & Hardware Explained](Glossary:-CRT-Signals-&-Hardware-Explained)
+- [Glossary: CRT Signals & Hardware Explained](Glossary%3A-CRT-Signals-&-Hardware-Explained)
 - [RGB SCART vs RGB-Modded CRTs — How Blanking & Sync Work](RGB-SCART-vs-RGB%E2%80%90Modded-CRTs-%E2%80%94-How-Blanking-&-Sync-Work)
 - [Color Depth & Banding — Why 24-bit Matters on CRTs](Color-Depth-&-Banding-%E2%80%94-Why-24%E2%80%90bit-Matters-on-CRTs)
 - [Pseudo-Transparency (Composite Blending) Shader](Pseudo-Transparency-(Composite-Blending)-Shader)
