@@ -333,7 +333,7 @@ For these cards, the main confirmed failure is CRT interlace under `amdgpu`: int
 | FirePro W8100 / W9100 | Hawaii | DCE 8.x | Partial | ❌ Unsupported | Use `radeon`. |
 | FirePro S9100 / S9150 / S9170 | Hawaii | DCE 8.x | Partial | ❌ Unsupported | Use `radeon`. |
 
-Related page: [Sea Islands (GCN 2.x DCE 8.x): Interlace Unsupported on amdgpu — Use radeon](Sea-Islands-(GCN-2.x---DCE-8.x):-Interlace-Unsupported-on-%60amdgpu%60-%E2%80%94-Use-%60radeon%60)
+Related page: [Sea Islands (GCN 2.x DCE 8.x): Interlace Unsupported on amdgpu — Use radeon](Sea-Islands-(GCN-2.x---DCE-8.x)%3A-Interlace-Unsupported-on-%60amdgpu%60-%E2%80%94-Use-%60radeon%60)
 
 #### Forcing the legacy `radeon` driver in Batocera
 
