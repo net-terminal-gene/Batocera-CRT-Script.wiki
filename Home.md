@@ -29,6 +29,8 @@ The only outputs that can drive the CRT are **VGA**, **DVI-I**, or **DisplayPort
 
 VGA and DVI-I already output that signal. If you are using DisplayPort, put a [DAC](Digital-to-Analog-(DAC)) on it before anything else. That DAC is what turns DisplayPort into RGBHV.
 
+A [Steam Deck or ROG Ally](Handheld-&-Portable-Device-Support) has USB-C, not a DisplayPort plug. Add a USB-C DisplayPort Alt Mode hub before the DAC. The hub is what gives you DisplayPort. The DAC still comes next, and it still outputs RGBHV.
+
 Match the RGBHV signal to the CRT:
 
 | Your CRT input | What you need |
