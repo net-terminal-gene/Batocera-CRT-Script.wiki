@@ -25,23 +25,22 @@ Before anything else, confirm your GPU can output a CRT signal. If it is not on 
 
 ## 3. The signal chain
 
-> [!IMPORTANT]
-> **DisplayPort comes first.** On a GPU with no analog port, the first device in the chain is a [DisplayPort-to-VGA DAC](Digital-to-Analog-(DAC)). Plug the DAC into DisplayPort. What comes out of the DAC is **RGBHV**: red, green, blue, horizontal sync, and vertical sync.
->
-> From that RGBHV signal you have two paths. If the CRT has a VGA input, a VGA cable from the DAC is enough. If it does not, the DAC still comes first, and the next device is an encoder or a transcoder.
+The only outputs that can drive the CRT are **VGA**, **DVI-I**, or **DisplayPort**. What comes out is **RGBHV**: red, green, blue, horizontal sync, and vertical sync.
 
-A native VGA or DVI-I analog port already outputs RGBHV, so you skip the DAC and start at the same next step.
+VGA and DVI-I already output that signal. If you are using DisplayPort, put a [DAC](Digital-to-Analog-(DAC)) on it before anything else. That DAC is what turns DisplayPort into RGBHV.
 
-| After RGBHV | What you need |
+Match the RGBHV signal to the CRT:
+
+| Your CRT input | What you need |
 |---|---|
-| VGA (HD-15) | A VGA cable from the DAC, or from the VGA port. Nothing else. |
+| VGA (HD-15) | A VGA cable. Nothing else. |
 | SCART (RGB input) | A sync combiner that merges H+V sync into one wire. |
 | Component (YPbPr) | A transcoder that converts RGB to component. |
 | S-Video or Composite | An encoder that converts RGB to that format. |
 
-Every device after the DAC is analog-only. Do not use any box that says HDMI on it.
+Anything you add after RGBHV is analog-only. Do not use any box that says HDMI on it.
 
-Product recommendations: [Recommended DACs](Digital-to-Analog-(DAC)) and [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+Other hardware: [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 
 ---
 
