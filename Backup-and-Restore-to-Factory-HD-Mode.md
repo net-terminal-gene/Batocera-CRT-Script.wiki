@@ -41,7 +41,21 @@ reboot
 
 This removes the CRT script. It is not how you keep geometry. Copy the two files above first if you might want them later.
 
-Run the installer again. When it says a backup was found:
+From an SSH session, run the installer again:
+
+```bash
+bash <(curl -Ls https://bit.ly/batocera-crt-script | sed 's/\r$//')
+```
+
+If the script is already on the machine, you can run that copy instead:
+
+```bash
+cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE
+chmod 755 Batocera-CRT-Script-v43.sh
+./Batocera-CRT-Script-v43.sh
+```
+
+When it says a backup was found:
 
 - Press Enter or 1 to run the installer again.
 - Press 2 for **Restore to stock Batocera**.
