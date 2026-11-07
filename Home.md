@@ -4,11 +4,11 @@ New to CRT gaming on Batocera? Read this page first. It covers every decision yo
 
 ---
 
-## 1. HDMI does not work
+## 1. HDMI
 
-There is no HDMI-to-CRT path. No adapter, converter, or cable will make HDMI output a 15 kHz CRT signal. Do not buy one. Do not ask which one to use.
+Do not use HDMI as the CRT output. Use VGA, DVI-I, or DisplayPort.
 
-HDMI is fine for a temporary screen while you install — that is it. The signal that drives your CRT must come from VGA, DVI-I, or DisplayPort through a proper DAC.
+[Why HDMI is not used for CRT output](Why-HDMI-Is-Not-Used-for-CRT-Output)
 
 ---
 
@@ -40,7 +40,7 @@ Match the RGBHV signal to the CRT:
 | Component (YPbPr) | A transcoder that converts RGB to component. |
 | S-Video or Composite | An encoder that converts RGB to that format. |
 
-Anything you add after RGBHV is analog-only. Do not use any box that says HDMI on it.
+Anything you add after RGBHV stays analog. HDMI is covered in [Why HDMI is not used for CRT output](Why-HDMI-Is-Not-Used-for-CRT-Output).
 
 Other hardware: [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 
@@ -121,7 +121,7 @@ If you want the full installation guide for your image type:
 
 After you run the command the script will prompt you through six steps. Here is what each one means. For full detail see [How to CRT Script Configuration](How-to-CRT-Script-Configuration).
 
-1. **Output port** — pick the physical connector your CRT signal comes from. VGA-1, DVI-I-1, or DP-1 (via DAC). Never HDMI.
+1. **Output port** — pick the physical connector your CRT signal comes from. VGA-1, DVI-I-1, or DP-1 (via DAC). Not HDMI. See [Why HDMI is not used for CRT output](Why-HDMI-Is-Not-Used-for-CRT-Output).
 2. **Monitor profile** — describes your CRT's timing. If you have a consumer TV or unknown monitor, start with `arcade_15`.
 3. **Resolution** — start with 640x480. You can change it later.
 4. **Rotation** — choose None unless your tube is physically mounted sideways.

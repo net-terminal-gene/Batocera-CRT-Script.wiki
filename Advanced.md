@@ -26,7 +26,7 @@ Per-system settings, run-ahead, RetroArch geometry, and the cases where mode swi
 
 ## Signal and display theory
 
-Names for the signals, how SCART blanking and sync differ from an RGB-modded set, why 24-bit color matters, and the composite-blending shader.
+Names for the signals, how SCART blanking and sync differ from an RGB-modded set, why 24-bit color matters, and the composite-blending shader. [Why HDMI is not used for CRT output](Why-HDMI-Is-Not-Used-for-CRT-Output) is the short version of why the CRT port is VGA, DVI-I, or DisplayPort.
 
 ## Extras
 

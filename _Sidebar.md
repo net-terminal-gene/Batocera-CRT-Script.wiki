@@ -5,6 +5,7 @@
 - [Supported NVIDIA Maxwell Cards (Proprietary Driver)](Supported-NVIDIA-Maxwell-Cards-(Proprietary-Driver))
 - [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 - [Digital to Analog (DAC)](Digital-to-Analog-(DAC))
+- [Why HDMI Is Not Used for CRT Output](Why-HDMI-Is-Not-Used-for-CRT-Output)
 - [Installation Guide](Batocera-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection)
 - [X11 Exclusive Installation](X11-Exclusive-Installation)
 - [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))
@@ -60,6 +61,7 @@
 - [PSX Resolution Upscaling & Downsampling](PSX-Resolution-Upscaling-&-Downsampling)
 
 #### Signal & Display Theory
+- [Why HDMI Is Not Used for CRT Output](Why-HDMI-Is-Not-Used-for-CRT-Output)
 - [Glossary: CRT Signals & Hardware Explained](Glossary%3A-CRT-Signals-&-Hardware-Explained)
 - [RGB SCART vs RGB-Modded CRTs — How Blanking & Sync Work](RGB-SCART-vs-RGB%E2%80%90Modded-CRTs-%E2%80%94-How-Blanking-&-Sync-Work)
 - [Color Depth & Banding — Why 24-bit Matters on CRTs](Color-Depth-&-Banding-%E2%80%94-Why-24%E2%80%90bit-Matters-on-CRTs)
