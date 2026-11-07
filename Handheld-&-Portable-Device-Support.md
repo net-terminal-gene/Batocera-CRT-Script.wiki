@@ -180,6 +180,17 @@ A slight delay during resolution changes is normal and expected.
 - **DO NOT** select eDP-1 for your CRT output during installation
 - eDP-1 is always your built-in screen; it cannot be redirected to USB-C
 
+### Two outputs at the same time
+
+On the Zen3 image, v44 turns the Steam Deck's built-in screen off when the CRT adapter is plugged in. Setting **VIDEO OUTPUT** to **eDP-1** does not stop that. Before you plug in the second output, SSH in and run:
+
+```bash
+batocera-settings-set display.handheld.eDP-1 0
+batocera-es-swissknife --restart
+```
+
+This applies to the LCD Deck (`Jupiter`) and the OLED Deck (`Galileo`). The full install order is in [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)).
+
 ---
 
 ## Troubleshooting

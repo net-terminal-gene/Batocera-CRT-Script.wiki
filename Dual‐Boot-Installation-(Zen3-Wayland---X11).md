@@ -58,15 +58,26 @@ See the [pre-installation checklist](Batocera-CRT-Script-Installation-Guide-%E2%
 
 ## Step 2: Disable Black-Out Screen
 
+Do this before the CRT is plugged in. The Zen3 image is still on the built-in or HD screen.
+
 1. Once Batocera has fully booted and you see the **Emulation Station** main page, press **START** to go into **Main Menu**
-   - For PC users and not Steam Deck go to **SYSTEM SETTINGS > MULTISCREENS > BACKGLASS > VIDEO OUTPUT** and assign it to **NONE**
+   - For a PC, go to **SYSTEM SETTINGS > MULTISCREENS > BACKGLASS > VIDEO OUTPUT** and assign it to **NONE**
    - Exit back to the **Emulation Station** main page
 
 2. Go to **SYSTEM SETTINGS > VIDEO OUTPUT** and assign it to your **HD Output**
    - For Steam Deck users, this is **eDP-1** (the built-in display)
    - You will see the screen blink and come back
 
-3. Exit back to the **Emulation Station** main page
+3. On a Steam Deck, setting VIDEO OUTPUT to **eDP-1** is not enough. v44 still treats the built-in panel as a handheld screen. When the CRT adapter connects, that panel turns off. There is no menu for this. From SSH, before you plug the CRT in:
+
+   ```bash
+   batocera-settings-set display.handheld.eDP-1 0
+   batocera-es-swissknife --restart
+   ```
+
+   The LCD Deck (`Jupiter`) and the OLED Deck (`Galileo`) both use `eDP-1`. After EmulationStation comes back, the built-in screen stays on when the second output is connected.
+
+4. Exit back to the **Emulation Station** main page
    - Now you will be able to plug in the output to your CRT without the screen turning black
 
 ---
@@ -203,15 +214,16 @@ After shutdown, power on your device. It will now boot in **X11 mode**. Follow t
 
 1. Flash Zen3 image and power on WITHOUT CRT connected
 2. Set VIDEO OUTPUT to HD output (eDP-1 for Steam Deck) in Emulation Station
-3. Plug in CRT output (now safe without blacking out HD screen)
-4. Run CRT Script via SSH
-5. Choose Option A (download) or Option B (transfer) for x86_64 X11 extraction
-6. Let script extract X11 boot files to `/boot/crt/` and shutdown (Phase 1)
-7. Power back on in X11 mode, run CRT Script again
-8. Select CRT output (DP-1 for Steam Deck) and configuration profile (Phase 2)
-9. Reboot when script completes
-10. Verify VIDEO OUTPUT & VIDEO MODE are set
-11. Emulation Station should appear on your CRT
+3. On a Steam Deck, run `batocera-settings-set display.handheld.eDP-1 0` and restart EmulationStation before plugging in the CRT
+4. Plug in CRT output (now safe without blacking out HD screen)
+5. Run CRT Script via SSH
+6. Choose Option A (download) or Option B (transfer) for x86_64 X11 extraction
+7. Let script extract X11 boot files to `/boot/crt/` and shutdown (Phase 1)
+8. Power back on in X11 mode, run CRT Script again
+9. Select CRT output (DP-1 for Steam Deck) and configuration profile (Phase 2)
+10. Reboot when script completes
+11. Verify VIDEO OUTPUT & VIDEO MODE are set
+12. Emulation Station should appear on your CRT
 
 ---
 
@@ -219,7 +231,7 @@ After shutdown, power on your device. It will now boot in **X11 mode**. Follow t
 
 ### Black Screen on HD Display After Plugging in CRT
 
-You skipped Step 2. Go back and set **VIDEO OUTPUT** to your HD output (eDP-1 on Steam Deck) before connecting the CRT cable.
+You skipped Step 2. Go back and set **VIDEO OUTPUT** to your HD output (eDP-1 on Steam Deck) before connecting the CRT cable. On a Steam Deck, also run `batocera-settings-set display.handheld.eDP-1 0` and restart EmulationStation. VIDEO OUTPUT alone does not keep the built-in screen on.
 
 ### Stuck in Black Screen (Handheld, CRT Mode, No CRT Connected)
 
