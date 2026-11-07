@@ -30,9 +30,6 @@
 
 - [Advanced](Advanced)
 
-#### Backup and Restore
-- [Backup and Restore](Backup-and-Restore)
-
 #### Tools
 - [CRT Tools Guide](CRT-Tools-Guide)
 - [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher)
@@ -73,3 +70,6 @@
 - [Forcing Vsync for Flatpak Apps](Forcing-Vsync-for-Flatpak-Apps)
 - [VNC Remote Access](VNC-remote-access)
 - [Multimedia Keys](Multimedia-Keys)
+
+#### Backup and Restore
+- [Backup and Restore](Backup-and-Restore)
