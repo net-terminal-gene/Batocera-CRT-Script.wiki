@@ -55,7 +55,7 @@ Pick **Desktop PC, Laptop, NUC** from the download page.
 This is the right choice if any one of these is your setup. You do not need all of them.
 - You only have a CRT.
 - You have a desktop or laptop and want CRT output on VGA, DVI-I, or DisplayPort.
-- You have both an HD monitor and a CRT and want to switch between them. The HD/CRT Mode Switcher does that on this image. You do not need the Zen3 image for that.
+- You have both an HD monitor and a CRT and want to switch between them. The [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher) does that on this image.
 
 When the script finishes, it reboots automatically.
 
