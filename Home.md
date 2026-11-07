@@ -50,10 +50,6 @@ Other hardware: [Recommended Adapters, Sync Solutions & Transcoders](Recommended
 
 Go to [batocera.org/download](https://batocera.org/download).
 
-If you are not going to switch back to an HD screen, you do not need Wayland. Download the x86_64 image.
-
-Wayland is only there so the [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher) can bring you back to HD mode.
-
 ### Most people: download the x86_64 image
 
 Pick **Desktop PC, Laptop, NUC** from the download page.
