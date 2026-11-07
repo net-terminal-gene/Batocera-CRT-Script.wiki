@@ -26,15 +26,12 @@
 
 ---
 
-### Backup and Restore
-
-- [Backup and Restore](Backup-and-Restore)
-
----
-
 ### Advanced
 
 - [Advanced](Advanced)
+
+#### Backup and Restore
+- [Backup and Restore](Backup-and-Restore)
 
 #### Tools
 - [CRT Tools Guide](CRT-Tools-Guide)

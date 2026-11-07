@@ -89,4 +89,4 @@ es.customsargs=--screensize 650 470 --screenoffset -5 5
 
 # Important Notes  
 
-The file `/userdata/system/es.arg.override` will be deleted every time the CRT script is executed. Switchres geometry in `/etc/switchres.ini` is replaced by a Batocera update. Copy both before you update or run the script again: [Backup and Restore](Backup-and-Restore).  
+The file `/userdata/system/es.arg.override` will be deleted every time the CRT script is executed. To avoid losing your changes, make a backup of the file before running the script.  
