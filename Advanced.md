@@ -32,6 +32,6 @@ Names for the signals, how SCART blanking and sync differ from an RGB-modded set
 
 Optional: MAME INI overrides, Flatpak vsync, VNC, and multimedia keys.
 
-## Backup and Restore
+## Backup and Restore to Factory HD Mode
 
-[Backup and Restore](Backup-and-Restore) is where the geometry files live, and how to copy them before a Batocera update. The same page explains how to remove the CRT script and restore stock Batocera.
+[Backup and Restore to Factory HD Mode](Backup-and-Restore-to-Factory-HD-Mode) is where the geometry files live, and how to copy them before a Batocera update. The same page explains how to remove the CRT script and restore stock Batocera.

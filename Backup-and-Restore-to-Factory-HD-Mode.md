@@ -1,4 +1,4 @@
-# Backup and Restore
+# Backup and Restore to Factory HD Mode
 
 The geometry tools write two files. Nothing in the docs told you to copy both of them before a Batocera update. This page is that.
 

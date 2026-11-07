@@ -141,6 +141,6 @@ This is critical because:
 📝 Bottom line:  
 **Do the heavy lifting in the service menu using the grid overlay. Only then use software tools for minor tweaks.**
 
-The geometry those tools save is not kept for you across a Batocera update. Copy it first: [Backup and Restore](Backup-and-Restore).
+The geometry those tools save is not kept for you across a Batocera update. Copy it first: [Backup and Restore to Factory HD Mode](Backup-and-Restore-to-Factory-HD-Mode).
 
 ***
