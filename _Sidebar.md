@@ -4,6 +4,7 @@
 - [Supported AMD dGPUs & APUs](Supported-AMD-dGPUs-&-APUs)
 - [Supported NVIDIA Maxwell Cards (Proprietary Driver)](Supported-NVIDIA-Maxwell-Cards-(Proprietary-Driver))
 - [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+- [Digital to Analog (DAC)](Digital-to-Analog-(DAC))
 - [Installation Guide](Batocera-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection)
 - [X11 Exclusive Installation](X11-Exclusive-Installation)
 - [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))
@@ -27,8 +28,20 @@
 
 ### Advanced
 
-#### Mode Switcher & Modes
+- [Advanced](Advanced)
+
+#### Tools
+- [CRT Tools Guide](CRT-Tools-Guide)
 - [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher)
+- [How to Adjust Geometry Manually](How-to-adjust-the-Geometry-manually)
+- [Emulation Station Scaling and Centering](Emulation-Station-scaling-and-centering)
+- [GunCon2 Calibration Guide](GunCon2-Calibration-Guide)
+- [GunCon2 Micro-Calibrations Guide](GunCon2-Micro%E2%80%90Calibrations-Guide)
+- [GunCon2 Shader for RetroArch & GroovyMAME](GunCon2-Shader-for-Retroarch-&-GroovyMame-guide)
+- [Scaling and Overlays Tool for Handheld Systems](Scaling-and-Overlays-Tool-for-handheld-systems)
+- [Scaling for Handheld System (Manual Setup)](Scaling-for-Handheld-system-(manual-setup))
+
+#### Mode Switcher & Modes
 - [How Mode Switching Works (Switchres, RetroArch, GroovyMAME)](How-Mode-Switching-Works-(Switchres,-RetroArch,-GroovyMAME))
 - [Interlace Support with amdgpu Driver](Interlace-Support-with-amdgpu-Driver)
 
@@ -40,17 +53,11 @@
 - [Switchres.ini Overrides for RetroArch](Switchres.ini-Overrides-for-RetroArch)
 
 #### Geometry & Resolution
-- [How to Adjust Geometry Manually](How-to-adjust-the-Geometry-manually)
 - [Geometry Adjustments for videomodes.conf](Geometry-Adjustments-for-videomodes.conf)
 - [Adding Resolutions in videomodes.conf](Adding-resolutions-in-videomodes.conf)
-- [Emulation Station Scaling and Centering](Emulation-Station-scaling-and-centering)
 - [In-Game Resolution Switching for Wine (Windows) or Steam](In%E2%80%90Game-resolution-switching-for-Wine-(Windows)-or-Steam)
 - [3DS Resolution Switching](3DS-Resolution-Switching)
 - [PSX Resolution Upscaling & Downsampling](PSX-Resolution-Upscaling-&-Downsampling)
-
-#### Handheld / Portable
-- [Scaling and Overlays Tool for Handheld Systems](Scaling-and-Overlays-Tool-for-handheld-systems)
-- [Scaling for Handheld System (Manual Setup)](Scaling-for-Handheld-system-(manual-setup))
 
 #### Signal & Display Theory
 - [Glossary: CRT Signals & Hardware Explained](Glossary%3A-CRT-Signals-&-Hardware-Explained)
@@ -58,12 +65,8 @@
 - [Color Depth & Banding — Why 24-bit Matters on CRTs](Color-Depth-&-Banding-%E2%80%94-Why-24%E2%80%90bit-Matters-on-CRTs)
 - [Pseudo-Transparency (Composite Blending) Shader](Pseudo-Transparency-(Composite-Blending)-Shader)
 
-#### CRT Tools & Extras
-- [CRT Tools Guide](CRT-Tools-Guide)
+#### Extras
 - [MAME INI Override Files (Work in Progress)](MAME-INI-Override-Files-(Batocera)-WORK-IN-PROGRESS!)
-- [GunCon2 Calibration Guide](GunCon2-Calibration-Guide)
-- [GunCon2 Micro-Calibrations Guide](GunCon2-Micro%E2%80%90Calibrations-Guide)
-- [GunCon2 Shader for RetroArch & GroovyMAME](GunCon2-Shader-for-Retroarch-&-GroovyMame-guide)
 - [Forcing Vsync for Flatpak Apps](Forcing-Vsync-for-Flatpak-Apps)
 - [VNC Remote Access](VNC-remote-access)
 - [Multimedia Keys](Multimedia-Keys)

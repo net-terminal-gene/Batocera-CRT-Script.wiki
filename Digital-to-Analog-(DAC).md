@@ -1,6 +1,8 @@
 ## 🔌 What is a DAC?
 
-A **DAC** (Digital-to-Analog Converter) is a device that converts **digital video signals** (such as those from DisplayPort) into **analog signals** suitable for CRT displays. These are often used to connect modern GPUs that no longer feature native analog outputs to CRTs via **VGA**, **SCART**, **component**, **RGBS** [et cetera](https://dictionary.cambridge.org/dictionary/english/et-cetera).
+A **DAC** (Digital-to-Analog Converter) plugs into **DisplayPort** and outputs analog **RGBHV**: red, green, blue, horizontal sync, and vertical sync. That is a VGA signal. It does not make SCART, component, S-Video, or composite.
+
+The DAC is the first device in the chain. After it, a VGA cable can go straight to a VGA CRT. Anything else is a second device: a sync combiner for SCART, a transcoder for component, or an encoder for S-Video or composite.
 
 One commonly recommended DAC is the **CableDeconn DP to VGA adapter**, known to work reliably with AMD GPUs and APUs.
 

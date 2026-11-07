@@ -25,47 +25,51 @@ Before anything else, confirm your GPU can output a CRT signal. If it is not on 
 
 ## 3. The signal chain
 
-Your PC outputs **RGBHV** — five wires: red, green, blue, horizontal sync, vertical sync. That comes out of VGA, DVI-I (analog pins), or DisplayPort via a compatible DP-to-VGA DAC. Match that to your CRT input:
+> [!IMPORTANT]
+> **DisplayPort comes first.** On a GPU with no analog port, the first device in the chain is a [DisplayPort-to-VGA DAC](Digital-to-Analog-(DAC)). Plug the DAC into DisplayPort. What comes out of the DAC is **RGBHV**: red, green, blue, horizontal sync, and vertical sync.
+>
+> From that RGBHV signal you have two paths. If the CRT has a VGA input, a VGA cable from the DAC is enough. If it does not, the DAC still comes first, and the next device is an encoder or a transcoder.
 
-| Your CRT input | What you need |
+A native VGA or DVI-I analog port already outputs RGBHV, so you skip the DAC and start at the same next step.
+
+| After RGBHV | What you need |
 |---|---|
-| VGA (HD-15) | A VGA cable. Nothing else. |
+| VGA (HD-15) | A VGA cable from the DAC, or from the VGA port. Nothing else. |
 | SCART (RGB input) | A sync combiner that merges H+V sync into one wire. |
 | Component (YPbPr) | A transcoder that converts RGB to component. |
-| S-Video or Composite | A transcoder that converts RGB to that format. |
+| S-Video or Composite | An encoder that converts RGB to that format. |
 
-If your monitor does not accept RGBHV directly, every device in that chain is analog-only. Do not use any box that says HDMI on it.
+Every device after the DAC is analog-only. Do not use any box that says HDMI on it.
 
-Product recommendations: [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+Product recommendations: [Recommended DACs](Digital-to-Analog-(DAC)) and [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 
 ---
 
 ## 4. Which Batocera image to download
 
-Go to [batocera.org/download](https://batocera.org/download). The decision comes down to one question: **do you need a Wayland session on a built-in or HD display at the same time as CRT output?**
+Go to [batocera.org/download](https://batocera.org/download). Pick the image that matches the screens you use. A desktop with a CRT, or a desktop with an HD monitor and a CRT, uses the standard image. A handheld whose built-in screen has to keep working uses the other one.
 
-### Most people: download the x86_64 image (X11)
+### Most people: download the x86_64 image
 
 Pick **Desktop PC, Laptop, NUC** from the download page.
 
 This is the right choice if:
-- You only have a CRT — no HD screen involved.
-- You have a desktop or laptop and want CRT output on any port.
-- You have both an HD monitor and a CRT and want to switch between them. The HD/CRT Mode Switcher works on X11. You do not need Dual-Boot for that.
+- You only have a CRT.
+- You have a desktop or laptop and want CRT output on VGA, DVI-I, or DisplayPort.
+- You have both an HD monitor and a CRT and want to switch between them. The HD/CRT Mode Switcher does that on this image. You do not need the Zen3 image for that.
 
-X11 is simpler. When the script finishes, it reboots automatically.
+When the script finishes, it reboots automatically.
 
-### Handheld devices that need a Wayland session: download the Zen3 image
+### Handheld with a built-in screen: download the Zen3 image
 
-Pick **Steamdeck** from the download page. Despite the label, this image also works on a PC.
+Pick **Steamdeck** from the download page. Despite the label, this file also boots on a PC. A PC does not need it.
 
-This is the right choice if:
-- You have a Steam Deck, ROG Ally, or another handheld where the built-in screen needs Wayland to function correctly in HD mode.
-- You want to switch between the built-in HD display (Wayland) and a CRT (X11) using the HD/CRT Mode Switcher.
+This is the right choice only if:
+- You have a Steam Deck, ROG Ally, or another handheld, and the built-in screen has to keep working while you also switch to a CRT.
 
-If you do not need the Wayland session on a built-in display, do not use this image. It adds setup complexity for no benefit.
+The Zen3 image is what keeps that built-in screen on its normal HD session. The CRT side still runs under X11, and the HD/CRT Mode Switcher moves between them. If you do not have that built-in screen, stay on x86_64. Zen3 adds setup steps and no benefit.
 
-When the Dual-Boot script finishes, the system shuts down. You power it back on yourself.
+When the script finishes, the system shuts down. You power it back on yourself.
 
 ### PC CRT monitor (31 kHz, not a TV or arcade monitor)
 
@@ -143,4 +147,4 @@ For a detailed safety note: [Warning: Unsupported Scan Rates & CRT Hardware Safe
 
 ## Done with Quick Start?
 
-Geometry adjustments, per-system emulator tweaks, shaders, lightgun setup, mode-switching internals, and everything else are in the **Advanced** section of the sidebar.
+Geometry, emulator settings, lightgun setup, and the rest are grouped in the sidebar under **Advanced**. [What each Advanced section is for](Advanced) is the map. The [CRT Tools Guide](CRT-Tools-Guide) is the first thing to open after this page.
