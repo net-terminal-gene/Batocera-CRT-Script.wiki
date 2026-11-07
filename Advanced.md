@@ -2,6 +2,10 @@
 
 Quick Start gets the CRT signal on screen. The sidebar sections below are everything after that. Open [CRT Tools Guide](CRT-Tools-Guide) first if the picture is on but the size or position is off.
 
+## Backup and Restore
+
+[Backup and Restore](Backup-and-Restore) is where the geometry files live, and how to copy them before a Batocera update. The same page explains how to remove the CRT script and restore stock Batocera.
+
 ## Tools
 
 Pages for the things you run from EmulationStation or the desktop after install.
