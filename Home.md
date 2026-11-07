@@ -71,6 +71,9 @@ Use this when you want the mode switcher to return you to HD. On a handheld, tha
 
 A PC can use it for the same reason: you want to switch back to an HD Wayland session. If you do not, stay on x86_64.
 
+> [!WARNING]
+> **Using a PC?** Make sure the PC is Wayland compatible before you download this image. The CPU needs to be Intel Haswell or newer, or AMD Zen, and the graphics need to be AMD or Intel. A desktop NVIDIA card should stay on the x86_64 image.
+
 The other handhelds on the Batocera download list have their own image. This download is only the x86 one.
 
 When the script finishes, the system shuts down. You power it back on yourself.
