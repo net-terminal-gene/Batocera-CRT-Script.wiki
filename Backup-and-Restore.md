@@ -1,0 +1,49 @@
+# Backup and Restore
+
+The geometry tools write two files. Nothing in the docs told you to copy both of them before a Batocera update. This page is that.
+
+## Back up your geometry
+
+Switchres geometry is saved to:
+
+`/etc/switchres.ini`
+
+That file lives in the Batocera system overlay. A Batocera update replaces it. Copy it onto userdata first:
+
+```bash
+cp /etc/switchres.ini /userdata/system/switchres.ini.backup
+```
+
+If you edited `switchres.ini` yourself, run `batocera-save-overlay` before that copy. Otherwise the copy can be an older saved version.
+
+EmulationStation geometry is saved to:
+
+`/userdata/system/es.arg.override`
+
+A normal Batocera update leaves userdata in place, so this file usually survives. Running the CRT script again deletes it. Copy it before you run the script again:
+
+```bash
+cp /userdata/system/es.arg.override /userdata/system/es.arg.override.backup
+```
+
+## Put the backups back
+
+Do this after the update, once the CRT script is installed again:
+
+```bash
+cp /userdata/system/switchres.ini.backup /etc/switchres.ini
+batocera-save-overlay
+cp /userdata/system/es.arg.override.backup /userdata/system/es.arg.override
+reboot
+```
+
+## Restore to stock
+
+This removes the CRT script. It is not how you keep geometry. Copy the two files above first if you might want them later.
+
+Run the installer again. When it says a backup was found:
+
+- Press Enter or 1 to run the installer again.
+- Press 2 for **Restore to stock Batocera**.
+
+Press 2. The installer puts back the boot files it saved on the first install and removes the CRT script. Games and save files are not deleted. `es.arg.override` is deleted. Reboot when it asks.
