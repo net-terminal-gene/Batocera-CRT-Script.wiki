@@ -6,7 +6,7 @@ Quick Start gets the CRT signal on screen. The sidebar sections below are everyt
 
 Pages for the things you run from EmulationStation or the desktop after install.
 
-- **[CRT Tools Guide](CRT-Tools-Guide)** covers the grid, geometry, and EmulationStation centering tools, and the order to use them. **[Backup and Restore](Backup-and-Restore)** is where those saved files live, and how to remove the script.
+- **[CRT Tools Guide](CRT-Tools-Guide)** covers the grid, geometry, and EmulationStation centering tools, and the order to use them.
 - **[HD/CRT Mode Switcher](HD-CRT-Mode-Switcher)** switches between an HD display and the CRT.
 - **Geometry and centering** pages are the manual versions of those CRT tools: [How to Adjust Geometry Manually](How-to-adjust-the-Geometry-manually) and [Emulation Station Scaling and Centering](Emulation-Station-scaling-and-centering).
 - **GunCon2** pages calibrate that lightgun, then cover micro-calibration and the shader.

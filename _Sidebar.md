@@ -26,13 +26,18 @@
 
 ---
 
+### Backup and Restore
+
+- [Backup and Restore](Backup-and-Restore)
+
+---
+
 ### Advanced
 
 - [Advanced](Advanced)
 
 #### Tools
 - [CRT Tools Guide](CRT-Tools-Guide)
-- [Backup and Restore](Backup-and-Restore)
 - [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher)
 - [How to Adjust Geometry Manually](How-to-adjust-the-Geometry-manually)
 - [Emulation Station Scaling and Centering](Emulation-Station-scaling-and-centering)
