@@ -46,7 +46,11 @@ Other hardware: [Recommended Adapters, Sync Solutions & Transcoders](Recommended
 
 ## 4. Which Batocera image to download
 
-Go to [batocera.org/download](https://batocera.org/download). Pick the image that matches the screens you use. A desktop with a CRT, or a desktop with an HD monitor and a CRT, uses the standard image. A handheld whose built-in screen has to keep working uses the other one.
+Go to [batocera.org/download](https://batocera.org/download).
+
+If you are not going to switch back to an HD screen, you do not need Wayland. Download the x86_64 image.
+
+Wayland is only there so the [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher) can bring you back to HD mode.
 
 ### Most people: download the x86_64 image
 
@@ -59,14 +63,15 @@ This is the right choice if any one of these is your setup. You do not need all 
 
 When the script finishes, it reboots automatically.
 
-### Handheld with a built-in screen: download the Zen3 image
+### Handheld mode: download the Zen3 image
 
-Pick **Steamdeck** from the download page. Despite the label, this file also boots on a PC. A PC does not need it.
+Pick **Steamdeck** from the download page. This is the Wayland dual-boot image. The same file also boots on a PC.
 
-This is the right choice only if:
-- You have a Steam Deck, ROG Ally, or another handheld, and the built-in screen has to keep working while you also switch to a CRT.
+Use this when you want the mode switcher to return you to HD. On a handheld, that HD mode is the built-in screen. If you want to keep using the device as a handheld and also switch to a CRT, use this image. That is the setup we recommend for a Steam Deck, ROG Ally, or other x86 handheld.
 
-The Zen3 image is what keeps that built-in screen on its normal HD session. The CRT side still runs under X11, and the HD/CRT Mode Switcher moves between them. If you do not have that built-in screen, stay on x86_64. Zen3 adds setup steps and no benefit.
+A PC can use it for the same reason: you want to switch back to an HD Wayland session. If you do not, stay on x86_64.
+
+The other handhelds on the Batocera download list have their own image. This download is only the x86 one.
 
 When the script finishes, the system shuts down. You power it back on yourself.
 
