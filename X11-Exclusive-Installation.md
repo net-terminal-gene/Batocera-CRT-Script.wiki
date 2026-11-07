@@ -1,7 +1,7 @@
 > New here? Start with the [Quick Start](Home) before continuing.
 
 > [!IMPORTANT]
-> **This guide is for the standard x86_64 Batocera v43 image.**
+> **This guide is for the standard x86_64 Batocera v44 image.**
 >
 > Use [Dual-Boot Installation](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)) **only** if you need the **Zen3 Wayland** image for an HD monitor (e.g. Steam Deck built-in display or supported PC Monitor Combo) **and** you plan to use the [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher) to switch between HD and CRT. Otherwise, stay on this X11 path.
 
@@ -21,7 +21,7 @@ You're no longer locked to the connector used during installation. The installer
 
 ---
 
-## Step 1: Flash Batocera v43
+## Step 1: Flash Batocera v44
 
 1. Download **Desktop PC, Laptop, NUC and Intel-based Apple Computers (download)** [batocera.org/download](https://batocera.org/download)
 
@@ -90,8 +90,8 @@ Use this if installing via file transfer over the network:
 6. In SSH terminal, run:
    ```bash
    cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE
-   chmod 755 Batocera-CRT-Script-v43.sh
-   ./Batocera-CRT-Script-v43.sh
+   chmod 755 Batocera-CRT-Script-v44.sh
+   ./Batocera-CRT-Script-v44.sh
    ```
 
 7. Follow the same onscreen prompts as Option A-4
@@ -101,8 +101,8 @@ Use this if installing via file transfer over the network:
 >
 > 1. Run the installer once then reboot when asked.
 > 2. Manually run `cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE
-chmod 755 Batocera-CRT-Script-v43.sh
-./Batocera-CRT-Script-v43.sh` and complete CRT setup.
+chmod 755 Batocera-CRT-Script-v44.sh
+./Batocera-CRT-Script-v44.sh` and complete CRT setup.
 
 ---
 

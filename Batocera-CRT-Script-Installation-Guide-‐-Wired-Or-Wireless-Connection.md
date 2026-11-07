@@ -11,9 +11,9 @@
 > - Keep the CRT **powered off** or switched to another input during BIOS/boot sequences
 > - Avoid feeding **non-CRT-safe signals** until Batocera has properly initialized safe modelines via Switchres
 
-## What's New in v43 (vs v42)
+## What's New in v44 (vs v42)
 
-| Feature | v42 | v43 |
+| Feature | v42 | v44 |
 |---------|-----|-----|
 | X11 exclusive | Yes | Yes |
 | Zen3 Wayland/X11 dual-boot | No | Yes |
@@ -43,7 +43,7 @@ Confirm your GPU/APU and adapters are supported before flashing or running the i
 
 ### Pre-installation checklist
 
-- [ ] **Batocera v43** image downloaded from [batocera.org/download](https://batocera.org/download)
+- [ ] **Batocera v44** image downloaded from [batocera.org/download](https://batocera.org/download)
   - For X11 Exclusive: Desktop PC, Laptop, NUC and Intel-based Apple Computers (download)
   - For Dual Boot Zen3 Wayland:
     - Steam Deck (download)
@@ -86,8 +86,8 @@ Pick **one** guide below. Each includes flash steps, the curl installer (two equ
 
 | Path | Batocera image | Use when |
 |------|----------------|----------|
-| **[X11 Exclusive Installation](X11-Exclusive-Installation)** | v43 **x86_64** | CRT-only PC, or HD + CRT on x86_64 with the HD/CRT Mode Switcher |
-| **[Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))** | v43 **Zen3** | You need **Zen3 Wayland on the HD display** (e.g. Steam Deck screen) **and** CRT via X11, with the HD/CRT Mode Switcher |
+| **[X11 Exclusive Installation](X11-Exclusive-Installation)** | v44 **x86_64** | CRT-only PC, or HD + CRT on x86_64 with the HD/CRT Mode Switcher |
+| **[Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))** | v44 **Zen3** | You need **Zen3 Wayland on the HD display** (e.g. Steam Deck screen) **and** CRT via X11, with the HD/CRT Mode Switcher |
 
 ---
 
@@ -97,8 +97,8 @@ Pick **one** guide below. Each includes flash steps, the curl installer (two equ
 
 ```bash
 cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE
-chmod 755 Batocera-CRT-Script-v43.sh
-./Batocera-CRT-Script-v43.sh
+chmod 755 Batocera-CRT-Script-v44.sh
+./Batocera-CRT-Script-v44.sh
 ```
 
 Select the new port when prompted, then reboot.

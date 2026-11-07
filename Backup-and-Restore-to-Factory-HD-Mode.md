@@ -51,8 +51,8 @@ If the script is already on the machine, you can run that copy instead:
 
 ```bash
 cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE
-chmod 755 Batocera-CRT-Script-v43.sh
-./Batocera-CRT-Script-v43.sh
+chmod 755 Batocera-CRT-Script-v44.sh
+./Batocera-CRT-Script-v44.sh
 ```
 
 When it says a backup was found:

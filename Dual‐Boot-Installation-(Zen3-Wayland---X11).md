@@ -40,7 +40,7 @@ See the [pre-installation checklist](Batocera-CRT-Script-Installation-Guide-%E2%
 
 ---
 
-## Step 1: Flash Batocera v43
+## Step 1: Flash Batocera v44
 
 1. Download **Steamdeck (download)** [batocera.org/download](https://batocera.org/download)
     - Yes, you can use this on a PC as well
@@ -111,8 +111,8 @@ See the [pre-installation checklist](Batocera-CRT-Script-Installation-Guide-%E2%
    **OPTION B - Transfer the x86_64 X11 image yourself**
    - Download both files from [Batocera Linux](https://batocera.org/download):
      - **Desktop PC, Laptop, NUC and Intel-based Apple Computers** (download & md5)
-       - `batocera-x86_64-43-*.img.gz`
-       - `batocera-x86_64-43-*.img.gz.md5`
+       - `batocera-x86_64-44-*.img.gz`
+       - `batocera-x86_64-44-*.img.gz.md5`
    - Transfer both files to `/userdata` on your Batocera device
    - The script will verify the MD5 checksum and then extract the image for dual-boot
    - [![Install Video Demo](https://img.youtube.com/vi/wBMKV1cuVOY/0.jpg)](https://youtu.be/wBMKV1cuVOY)
@@ -131,8 +131,8 @@ If you prefer to manually transfer the CRT Script files instead of using SSH:
 4. Then proceed with SSH to run the script:
    ```bash
    cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE
-   chmod 755 Batocera-CRT-Script-v43.sh
-   ./Batocera-CRT-Script-v43.sh
+   chmod 755 Batocera-CRT-Script-v44.sh
+   ./Batocera-CRT-Script-v44.sh
    ```
 
 **Note:** The dual-boot process will still use OPTION A or OPTION B (from Step 3 above) to obtain the x86_64 X11 image and MD5 file. This manual transfer is only for the CRT Script itself.
@@ -170,8 +170,8 @@ After shutdown, power on your device. It will now boot in **X11 mode**. Follow t
 2. Run the CRT Script again:
    ```bash
    cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE
-   chmod 755 Batocera-CRT-Script-v43.sh
-   ./Batocera-CRT-Script-v43.sh
+   chmod 755 Batocera-CRT-Script-v44.sh
+   ./Batocera-CRT-Script-v44.sh
    ```
 
 > [!IMPORTANT]

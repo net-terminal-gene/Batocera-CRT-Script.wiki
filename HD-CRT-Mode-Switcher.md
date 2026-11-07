@@ -41,7 +41,7 @@ The Mode Switcher manages:
 
 ## Prerequisites
 
-1. **Batocera v43+** installed and running
+1. **Batocera v44+** installed and running
 2. **CRT Script installed**
 4. **SSH access** enabled on your Batocera system
 5. **At least 2 video outputs connected** - **REQUIRED**
@@ -56,7 +56,7 @@ The Mode Switcher manages:
 
 ## Installation
 
-The **HD/CRT Mode Switcher** is automatically installed when you run the **Batocera v43 CRT Script installation**. After installation completes and you reboot, the Mode Switcher will be available in EmulationStation's CRT tools menu.
+The **HD/CRT Mode Switcher** is automatically installed when you run the **Batocera v44 CRT Script installation**. After installation completes and you reboot, the Mode Switcher will be available in EmulationStation's CRT tools menu.
 
 ---
 
@@ -262,7 +262,7 @@ If the Deck boots in **CRT Mode** while you are **away from a CRT**, the built-i
 **When it applies**
 
 - **Hardware:** Steam Deck (handheld screen counts as the HD display; same dual-output idea as elsewhere in this guide).
-- **Service:** The blind switch only works if **`crt_mode_switch_watcher`** is installed and **enabled** with the rest of the v43 CRT Script media-keys deploy (same installer pass that ships the watcher and `crt-mode-switch-combo`).
+- **Service:** The blind switch only works if **`crt_mode_switch_watcher`** is installed and **enabled** with the rest of the v44 CRT Script media-keys deploy (same installer pass that ships the watcher and `crt-mode-switch-combo`).
 - **One-time setup through the switcher:** This combo is only meaningful after you have already used the **HD/CRT Mode Switcher** at least once in both directions: **CRT Mode → HD Mode**, then **HD Mode → CRT Mode** again. That round trip creates and validates the HD-side backups the blind script expects. If you have never completed that cycle, stick to **CRT TOOLS → HD/CRT Mode Switcher** for switching to HD.
 
 > [!IMPORTANT]

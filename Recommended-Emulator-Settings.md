@@ -149,7 +149,7 @@ Crop mode: All Borders
   - **Integer Scale Factor: ON**
 ---
 > ❗ Note: Sadly Integer Scale Factor is not saved on exit and has to be done everytime.
-> Will look into a fix for v43.
+> Will look into a fix for v44.
 
 
 ---

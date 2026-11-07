@@ -1,4 +1,4 @@
-This guide provides detailed information about each step in the Batocera CRT Script v43 configuration process. Use this when you need to understand what each option means or troubleshoot configuration choices.
+This guide provides detailed information about each step in the Batocera CRT Script v44 configuration process. Use this when you need to understand what each option means or troubleshoot configuration choices.
 
 ---
 
@@ -173,7 +173,7 @@ Example: `640x480@60Hz` means:
 - **480** = vertical pixels (height)  
 - **60Hz** = refresh rate (60 times per second)
 
-### Common v43 EDID Resolutions
+### Common v44 EDID Resolutions
 
 #### 15kHz CRTs (Arcade/Consumer Arcade-Style Displays)
 
@@ -414,7 +414,7 @@ If you see:
 You can rerun the CRT Script at any time to change these settings:
 
 ```bash
-/userdata/system/Batocera-CRT-Script/Batocera_ALLINONE/./Batocera-CRT-Script-v43.sh
+/userdata/system/Batocera-CRT-Script/Batocera_ALLINONE/./Batocera-CRT-Script-v44.sh
 ```
 
 When you rerun it, you can:
@@ -467,9 +467,9 @@ After rerunning and making selections, reboot to apply changes.
 
 ---
 
-## v43 Configuration Steps Summary
+## v44 Configuration Steps Summary
 
-v43 includes these interactive configuration steps:
+v44 includes these interactive configuration steps:
 
 1. ✅ **Output Selection** — Choose your CRT output port
 2. ✅ **Monitor Profile Selection** — Select your CRT type (arcade_15, ms929, etc.)
@@ -480,11 +480,11 @@ v43 includes these interactive configuration steps:
 
 ---
 
-## v43-Specific Notes
+## v44-Specific Notes
 
 **What changed from v42:**
 
-- v43 **automatically disables 240p boot resolutions** due to lack of official Emulation Station theme support
-- v43 **automatically sets VIDEO OUTPUT and VIDEO MODE** during installation, so you no longer need the manual post-installation steps that were required in v42 (verify only)
+- v44 **automatically disables 240p boot resolutions** due to lack of official Emulation Station theme support
+- v44 **automatically sets VIDEO OUTPUT and VIDEO MODE** during installation, so you no longer need the manual post-installation steps that were required in v42 (verify only)
 
 ---
