@@ -182,14 +182,17 @@ A slight delay during resolution changes is normal and expected.
 
 ### Two outputs at the same time
 
-On the Zen3 image, v44 turns the Steam Deck's built-in screen off when the CRT adapter is plugged in. Setting **VIDEO OUTPUT** to **eDP-1** does not stop that. Before you plug in the second output, SSH in and run:
+Leave the second output unplugged until both of these are done:
+
+1. In EmulationStation, set **VIDEO OUTPUT** to **eDP-1**. On a PC, also set **MULTISCREENS > BACKGLASS > VIDEO OUTPUT** to **NONE**.
+2. On a Steam Deck, in the SSH session you use to start the CRT script, run the commands below and wait until EmulationStation is back.
 
 ```bash
 batocera-settings-set display.handheld.eDP-1 0
 batocera-es-swissknife --restart
 ```
 
-This applies to the LCD Deck (`Jupiter`) and the OLED Deck (`Galileo`). The full install order is in [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)).
+Setting **VIDEO OUTPUT** to **eDP-1** does not keep the built-in screen on. v44 still turns that screen off when the CRT adapter is connected. Plug the second output in only after EmulationStation has restarted. This applies to the LCD Deck (`Jupiter`) and the OLED Deck (`Galileo`). The full install order is in [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)).
 
 ---
 
