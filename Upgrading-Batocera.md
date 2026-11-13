@@ -2,12 +2,12 @@
 
 Flash a new image. Leave **EmulationStation > MAIN MENU > UPDATES & DOWNLOADS** alone.
 
-This page is the path from v43 to v44. The same steps apply the next time you move to a newer image.
+This page is for any Batocera older than v44. The same steps apply the next time you move to a newer image.
 
 > [!CAUTION]
 > Never turn on **EmulationStation > MAIN MENU > UPDATES & DOWNLOADS > ARCHITECTURE UPDATE (X86-64-V3)**, even if you are already on that Batocera version. That update enables Wayland, disables all CRT usage, and can cause problems reinstalling the CRT Script.
 
-The easy way to keep your games is a second drive for ROMs. v43 and v44 both include [Batocera Storage Manager](https://wiki.batocera.org/storage_manager). It uses MergerFS to show every merged drive as one `/userdata/roms` library. Flashing the Batocera drive does not touch the ROM drive.
+The easy way to keep your games is a second drive for ROMs. v43 and v44 include [Batocera Storage Manager](https://wiki.batocera.org/storage_manager). It uses MergerFS to show every merged drive as one `/userdata/roms` library. Flashing the Batocera drive does not touch the ROM drive. On a version older than v43, copy the ROM folders onto the second drive yourself. The merge prompt is there after v44 boots.
 
 Storage Manager covers ROMs only. BIOS files, saves, themes, and `/userdata/system` stay on the Batocera drive. `/etc/switchres.ini` is on the system overlay, so a flash removes that too. Copy those aside before you flash.
 
@@ -17,7 +17,7 @@ Use this when you can plug in a USB disk, SSD, or a second internal drive.
 
 ### Put the games on the other drive
 
-1. Boot the v43 system. Plug in the ROM drive.
+1. Boot the system you have now. Plug in the ROM drive.
 2. A blank disk can be prepared with **Format & Merge**. That erases the disk you select. It creates a `roms` folder and the system folders. It does not copy your games.
 3. A drive that already has files must have this layout. `roms` sits at the root of the drive:
 
@@ -69,7 +69,7 @@ Geometry details are on [Backup and Restore to Factory HD Mode](Backup-and-Resto
 
 The flash erases that drive, including ROMs, BIOS files, saves, and the CRT script.
 
-1. From the v43 system, copy these to a computer:
+1. From the system you have now, copy these to a computer:
    - `/userdata/roms`
    - `/userdata/bios`
    - `/userdata/saves`
