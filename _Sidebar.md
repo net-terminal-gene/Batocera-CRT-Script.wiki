@@ -1,6 +1,7 @@
 ### Start Here
 
 - [Quick Start](Home)
+- [Upgrading Batocera](Upgrading-Batocera)
 - [Supported AMD dGPUs & APUs](Supported-AMD-dGPUs-&-APUs)
 - [Supported NVIDIA Maxwell Cards (Proprietary Driver)](Supported-NVIDIA-Maxwell-Cards-(Proprietary-Driver))
 - [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
