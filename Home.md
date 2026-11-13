@@ -116,7 +116,11 @@ Once you are in an SSH session, run this command:
 bash <(curl -Ls https://bit.ly/batocera-crt-script | sed 's/\r$//')
 ```
 
-The script will walk you through setup interactively. For a full step-by-step walkthrough of every prompt, see [What Each Script Step Means](How-to-CRT-Script-Configuration).
+The script will walk you through setup interactively.
+
+On the x86_64 image, every prompt is a CRT configuration question. The full list is [What Each Script Step Means](How-to-CRT-Script-Configuration).
+
+On the Zen3 image, the first run is Phase 1. It asks where to get the X11 image, then shuts down. Stay on [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)) for that run. Power on into X11, run the script again, and use the configuration page for that second run.
 
 If you want the full installation guide for your image type:
 - x86_64 image: [X11 Exclusive Installation](X11-Exclusive-Installation)
@@ -126,14 +130,20 @@ If you want the full installation guide for your image type:
 
 ## 7. What the script asks you
 
-After you run the command the script will prompt you through six steps. Here is what each one means. For full detail see [How to CRT Script Configuration](How-to-CRT-Script-Configuration).
+These are the CRT configuration questions. On Zen3 they start on the second run, after Phase 1. Full detail: [How to CRT Script Configuration](How-to-CRT-Script-Configuration).
 
-1. **Output port** — pick the physical connector your CRT signal comes from. VGA-1, DVI-I-1, or DP-1 (via DAC). Not HDMI. See [Why HDMI is not used for CRT output](Why-HDMI-Is-Not-Used-for-CRT-Output).
-2. **Monitor profile** — describes your CRT's timing. If you have a consumer TV or unknown monitor, start with `arcade_15`.
-3. **Resolution** — start with 640x480. You can change it later.
-4. **Rotation** — choose None unless your tube is physically mounted sideways.
-5. **Advanced Configuration** — skip this. Press Enter to accept defaults.
-6. **GunCon2 Calibration** — skip unless you own that specific lightgun.
+1. **Welcome.** Press Enter to accept the terms.
+2. **Graphics card.** Asked only when more than one card is present. An NVIDIA card then asks for the driver. Pick `true` unless you know you need a legacy driver.
+3. **Output port.** The connector the CRT uses. VGA, DVI-I, or DisplayPort. Not HDMI. See [Why HDMI is not used for CRT output](Why-HDMI-Is-Not-Used-for-CRT-Output).
+4. **Monitor.** If a custom geometry profile is already saved, you can keep it. Otherwise pick a profile. An unknown consumer tube starts at `arcade_15`.
+5. **Boot resolution.** Start with 640x480. 240p cannot be selected for boot or EmulationStation.
+6. **Rotation.** None, unless the tube is physically turned. Then pick the matching EmulationStation orientation.
+7. **Advanced.** Press Enter to skip. That keeps the default dotclock and super-resolution.
+8. **USB polling.** Press Enter to keep Batocera's default.
+9. **USB encoders.** Press Enter unless you need a named encoder layout.
+10. **GunCon2.** Press Enter unless you own that light gun.
+11. **Menu position.** Asked only when the EmulationStation menu was already moved. Keep it, or reset it.
+12. **Confirm and save.** This is the first point that writes the install. Change answers asks the questions again. Cancel leaves the boot partition unchanged.
 
 ---
 
@@ -141,7 +151,7 @@ After you run the command the script will prompt you through six steps. Here is 
 
 **X11 (x86_64 image):** Press Enter when prompted. The system reboots automatically.
 
-**Dual-Boot (Zen3 image):** The system shuts down. Power it back on yourself. Wait about one minute for it to fully initialize in X11 mode before turning on your CRT.
+**Dual-Boot (Zen3 image), Phase 1:** The system shuts down. Power it back on yourself. Wait about one minute for it to fully initialize in X11 mode before turning on your CRT. Then run the script again. That second run is Phase 2, and confirming it shuts the machine down once more.
 
 Leave the CRT off during this step.
 
