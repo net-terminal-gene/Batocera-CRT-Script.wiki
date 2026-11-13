@@ -11,20 +11,6 @@
 > - Keep the CRT **powered off** or switched to another input during BIOS/boot sequences
 > - Avoid feeding **non-CRT-safe signals** until Batocera has properly initialized safe modelines via Switchres
 
-## What's New in v44 (vs v42)
-
-| Feature | v42 | v44 |
-|---------|-----|-----|
-| X11 exclusive | Yes | Yes |
-| Zen3 Wayland/X11 dual-boot | No | Yes |
-| HD/CRT Mode Switcher app | No | Yes (X11 Exclusive and Dual-Boot) |
-| Port selection at install | Choose any port (including disconnected) | Same |
-| Port changes after install | Rerun script | Same |
-| Post-install VIDEO OUTPUT/MODE | Manual | **Automatic** (verify only) |
-| 240p boot/ES resolution | Available | **Disabled** (no official theme support) |
-
----
-
 ## Before You Install
 
 ### Hardware compatibility

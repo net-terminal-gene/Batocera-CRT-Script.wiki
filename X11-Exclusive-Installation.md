@@ -5,7 +5,7 @@
 >
 > Use [Dual-Boot Installation](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)) **only** if you need the **Zen3 Wayland** image for an HD monitor (e.g. Steam Deck built-in display or supported PC Monitor Combo) **and** you plan to use the [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher) to switch between HD and CRT. Otherwise, stay on this X11 path.
 
-## Important Information (Same as v42)
+## Important Information
 
 You're no longer locked to the connector used during installation. The installer lets you **choose the CRT output port** (including ports that appear "disconnected"). You can also **change the port later** by rerunning the script and selecting a different output.
 
@@ -108,7 +108,7 @@ chmod 755 Batocera-CRT-Script-v44.sh
 
 ## Step 3: After Reboot — Verify Settings
 
-The script **automatically configures** VIDEO OUTPUT and VIDEO MODE during installation. Unlike v42, you no longer need to manually set these in Emulation Station.
+The script **automatically configures** VIDEO OUTPUT and VIDEO MODE during installation. After reboot, verify them in EmulationStation.
 
 After rebooting:
 

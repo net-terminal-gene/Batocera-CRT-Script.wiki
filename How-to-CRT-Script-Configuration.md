@@ -482,9 +482,7 @@ v44 includes these interactive configuration steps:
 
 ## v44-Specific Notes
 
-**What changed from v42:**
-
-- v44 **automatically disables 240p boot resolutions** due to lack of official Emulation Station theme support
-- v44 **automatically sets VIDEO OUTPUT and VIDEO MODE** during installation, so you no longer need the manual post-installation steps that were required in v42 (verify only)
+- **240p boot resolutions are disabled.** EmulationStation has no official theme support for them.
+- **VIDEO OUTPUT and VIDEO MODE are set during installation.** After reboot, verify them in EmulationStation.
 
 ---
