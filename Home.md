@@ -49,9 +49,11 @@ Other hardware: [Recommended Adapters, Sync Solutions & Transcoders](Recommended
 ## 4. Which Batocera image to download
 
 > [!CAUTION]
-> **On an older version of Batocera and trying to upgrade?** Do not use **EmulationStation > MAIN MENU > UPDATES & DOWNLOADS**. Flash a fresh image. Follow [Upgrading Batocera](Upgrading-Batocera).
+> **On an older version of Batocera and trying to upgrade?** Do not use **EmulationStation > MAIN MENU > UPDATES & DOWNLOADS**. Flash a fresh image.
 >
 > Never turn on **EmulationStation > MAIN MENU > UPDATES & DOWNLOADS > ARCHITECTURE UPDATE (X86-64-V3)**, even if you are already on this same Batocera version. That update enables Wayland, disables all CRT usage, and can cause problems reinstalling the CRT Script.
+>
+> Follow [Upgrading Batocera](Upgrading-Batocera).
 
 Go to [batocera.org/download](https://batocera.org/download).
 
