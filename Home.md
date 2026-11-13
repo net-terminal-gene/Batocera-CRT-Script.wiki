@@ -49,7 +49,7 @@ Other hardware: [Recommended Adapters, Sync Solutions & Transcoders](Recommended
 ## 4. Which Batocera image to download
 
 > [!WARNING]
-> Upgrading from the EmulationStation menu is not recommended. Start from a fresh install of the image below.
+> **On an older version of Batocera and trying to upgrade?** Do not use the EmulationStation menu. Flash a fresh install of the image below.
 
 Go to [batocera.org/download](https://batocera.org/download).
 
