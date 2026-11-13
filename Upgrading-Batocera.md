@@ -61,7 +61,7 @@ Geometry details are on [Backup and Restore to Factory HD Mode](Backup-and-Resto
 3. Use the v44 image from [Which Batocera image to download](Home#4-which-batocera-image-to-download).
 4. Boot with the ROM drive still unplugged.
 5. Install the CRT script again. x86_64 uses [X11 Exclusive Installation](X11-Exclusive-Installation). Zen3 uses [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)).
-6. Put `switchres.ini` and `es.arg.override` back, using the restore steps on the [backup page](Backup-and-Restore-to-Factory-HD-Mode).
+6. Put `switchres.ini` and `es.arg.override` back only after the CRT script has finished. The script replaces both files during that run. Restore steps are on the [backup page](Backup-and-Restore-to-Factory-HD-Mode).
 7. Copy `bios` and `saves` back to `/userdata/bios` and `/userdata/saves`.
 8. Plug in the ROM drive and accept the merge. The games show up again.
 
@@ -77,5 +77,5 @@ The flash erases that drive, including ROMs, BIOS files, saves, and the CRT scri
    - `/userdata/system/es.arg.override`
 2. Shut down and flash the v44 image from [Which Batocera image to download](Home#4-which-batocera-image-to-download).
 3. Boot and install the CRT script again. x86_64 uses [X11 Exclusive Installation](X11-Exclusive-Installation). Zen3 uses [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)).
-4. Put the two geometry files back. Steps are on [Backup and Restore to Factory HD Mode](Backup-and-Restore-to-Factory-HD-Mode).
+4. Put the two geometry files back only after the CRT script has finished. The script replaces both files during that run. Steps are on [Backup and Restore to Factory HD Mode](Backup-and-Restore-to-Factory-HD-Mode).
 5. Copy `roms`, `bios`, and `saves` back into `/userdata`.

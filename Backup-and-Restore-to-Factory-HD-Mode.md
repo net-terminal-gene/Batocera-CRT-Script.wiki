@@ -28,6 +28,9 @@ cp /userdata/system/es.arg.override /userdata/system/es.arg.override.backup
 
 ## Put the backups back
 
+> [!CAUTION]
+> Wait until the CRT script has finished. Copying these files back before that run does not stick. The script replaces `/etc/switchres.ini` and `/userdata/system/es.arg.override` while it installs.
+
 Do this after the update, once the CRT script is installed again:
 
 ```bash
