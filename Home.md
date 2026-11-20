@@ -59,9 +59,11 @@ Other hardware: [Recommended Adapters, Sync Solutions & Transcoders](Recommended
 
 Go to [batocera.org/download](https://batocera.org/download).
 
-### Most people: download the x86_64 image
+### Most people: download the X11 image
 
-Pick **Desktop PC, Laptop, NUC** from the download page.
+On the download page, choose **x86-64-v1+: Old Desktop/Laptop**. That is the X11 image this guide uses.
+
+**x86-64-v3+: Desktop PC, Laptop** is a different download. For X11, use **Old Desktop/Laptop**.
 
 This is the right choice if any one of these is your setup. You do not need all of them.
 - You only have a CRT.

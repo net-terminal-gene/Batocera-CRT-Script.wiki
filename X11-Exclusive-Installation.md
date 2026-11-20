@@ -23,7 +23,7 @@ You're no longer locked to the connector used during installation. The installer
 
 ## Step 1: Flash Batocera v44
 
-1. Download **Desktop PC, Laptop, NUC and Intel-based Apple Computers (download)** [batocera.org/download](https://batocera.org/download)
+1. Download **x86-64-v1+: Old Desktop/Laptop** from [batocera.org/download](https://batocera.org/download). That row is the X11 image. Do not download **x86-64-v3+: Desktop PC, Laptop** for this guide.
 
 2. Flash the image using [BalenaEtcher](https://etcher.balena.io/) or similar
 

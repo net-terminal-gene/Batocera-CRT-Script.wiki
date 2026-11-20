@@ -113,7 +113,7 @@ The second output stays unplugged for this whole step. The Zen3 image is still o
 
    **OPTION B - Transfer the x86_64 X11 image yourself**
    - Download both files from [Batocera Linux](https://batocera.org/download):
-     - **Desktop PC, Laptop, NUC and Intel-based Apple Computers** (download & md5)
+     - **x86-64-v1+: Old Desktop/Laptop** (download & md5). That is the X11 image. Do not download **x86-64-v3+: Desktop PC, Laptop**.
        - `batocera-x86_64-44-*.img.gz`
        - `batocera-x86_64-44-*.img.gz.md5`
    - Transfer both files to `/userdata` on your Batocera device
