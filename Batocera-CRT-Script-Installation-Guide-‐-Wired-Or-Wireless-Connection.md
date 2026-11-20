@@ -31,8 +31,10 @@ Confirm your GPU/APU and adapters are supported before flashing or running the i
 
 - [ ] **Batocera v44** image downloaded from [batocera.org/download](https://batocera.org/download)
   - For X11 Exclusive: **x86-64-v1+: Old Desktop/Laptop** (download). That is the X11 image. Do not download **x86-64-v3+: Desktop PC, Laptop** for this path.
-  - For Dual Boot Zen3 Wayland:
-    - Steam Deck (download)
+  - For Dual Boot Zen3 Wayland, download the matching Wayland image:
+    - **Steam Deck LCD**
+    - **Steam Deck OLED**
+    - **x86-64-v3+: Desktop PC, Laptop** for a desktop or laptop
     - Optional X11 image: **x86-64-v1+: Old Desktop/Laptop** (download & md5) ***These can also be downloaded from within the Batocera-CRT-Script if you care not to manually install both those files***
 - [ ] USB drive or SSD flashed with that image
 - [ ] CRT display with correct cables/adapters (VGA, DVI-I, or DP with a proper DAC)

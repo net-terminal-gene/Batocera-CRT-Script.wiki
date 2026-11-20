@@ -42,8 +42,10 @@ See the [pre-installation checklist](Batocera-CRT-Script-Installation-Guide-%E2%
 
 ## Step 1: Flash Batocera v44
 
-1. Download **Steamdeck (download)** [batocera.org/download](https://batocera.org/download)
-    - Yes, you can use this on a PC as well
+1. Download the Wayland image that matches the machine from [batocera.org/download](https://batocera.org/download):
+    - **Steam Deck LCD**
+    - **Steam Deck OLED**
+    - **x86-64-v3+: Desktop PC, Laptop** for a desktop or laptop that should boot Wayland on the HD monitor
 
 2. Flash the **Zen3 image** using [BalenaEtcher](https://etcher.balena.io/) or similar
 

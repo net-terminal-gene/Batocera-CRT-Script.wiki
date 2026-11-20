@@ -63,7 +63,7 @@ Go to [batocera.org/download](https://batocera.org/download).
 
 On the download page, choose **x86-64-v1+: Old Desktop/Laptop**. That is the X11 image this guide uses.
 
-**x86-64-v3+: Desktop PC, Laptop** is a different download. For X11, use **Old Desktop/Laptop**.
+**x86-64-v3+: Desktop PC, Laptop** is the Wayland image for a desktop or laptop. For X11, use **Old Desktop/Laptop**.
 
 This is the right choice if any one of these is your setup. You do not need all of them.
 - You only have a CRT.
@@ -72,18 +72,22 @@ This is the right choice if any one of these is your setup. You do not need all 
 
 When the script finishes, it reboots automatically.
 
-### Handheld mode: download the Zen3 image
+### Wayland: return to an HD display
 
-Pick **Steamdeck** from the download page. This is the Wayland dual-boot image. The same file also boots on a PC.
+Use a Wayland image when the mode switcher should return you to HD. On a handheld, that HD display is the built-in screen.
 
-Use this when you want the mode switcher to return you to HD. On a handheld, that HD mode is the built-in screen. If you want to keep using the device as a handheld and also switch to a CRT, use this image. That is the setup we recommend for a Steam Deck, ROG Ally, or other x86 handheld.
+Download the row that matches the machine:
 
-A PC can use it for the same reason: you want to switch back to an HD Wayland session. If you do not, stay on x86_64.
+- **Steam Deck LCD**
+- **Steam Deck OLED**
+- **x86-64-v3+: Desktop PC, Laptop** for a desktop or laptop that should boot Wayland on the HD monitor
+
+Stay on **x86-64-v1+: Old Desktop/Laptop** if you do not need to switch back to a Wayland session.
 
 > [!WARNING]
-> **Using a PC?** Make sure the PC is Wayland compatible before you download this image. The CPU needs to be Intel Haswell or newer, or AMD Zen, and the graphics need to be AMD or Intel. A desktop NVIDIA card should stay on the x86_64 image.
+> **Using a desktop or laptop?** Confirm it can run Wayland before you download **x86-64-v3+: Desktop PC, Laptop**. The CPU needs to be Intel Haswell or newer, or AMD Zen, and the graphics need to be AMD or Intel. A desktop NVIDIA card should stay on **x86-64-v1+: Old Desktop/Laptop**.
 
-The other handhelds on the Batocera download list have their own image. This download is only the x86 one.
+Other handhelds on the download list have their own row. Use that row.
 
 When the script finishes, the system shuts down. You power it back on yourself.
 
