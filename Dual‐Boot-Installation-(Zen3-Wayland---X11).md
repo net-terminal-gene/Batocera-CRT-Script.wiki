@@ -107,6 +107,13 @@ The second output stays unplugged for this whole step. The Zen3 image is still o
 
    This downloads that branch, extracts it, and runs `Batocera-CRT-Script-v44.sh`.
 
+   > [!CAUTION]
+   > **Use this `curl` command only once (Phase 1, Wayland / HD).** It replaces the entire `/userdata/system/Batocera-CRT-Script` folder.
+   >
+   > **Do not run it again after Phase 1.** Phase 1 also deploys `batocera-save-crt-overlay`, which lives in that folder. A second `curl` install deletes that file and Phase 2 can fail at overlay save.
+   >
+   > For **Phase 2 (X11)**, always start the installer manually (see Step 5). Do not use `curl`, and do not use the wiki `main` one-liner.
+
 4. The script will detect that your system is **Zen3 Wayland** and present two options:
 
    **OPTION A - Let this script download the x86_64 X11 image**
@@ -135,9 +142,7 @@ If you prefer to manually transfer the CRT Script files instead of using SSH:
 
 4. SSH in and run the script. The second output is still unplugged. On a Steam Deck, run the Step 3 commands first and wait until EmulationStation is back. Then plug in the second output and run:
    ```bash
-   cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE
-   chmod 755 Batocera-CRT-Script-v44.sh
-   ./Batocera-CRT-Script-v44.sh
+   cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-CRT-Script-v44.sh && ./Batocera-CRT-Script-v44.sh
    ```
 
 **Note:** The dual-boot process will still use OPTION A or OPTION B (from Step 3 above) to obtain the x86_64 X11 image and MD5 file. This manual transfer is only for the CRT Script itself.
@@ -167,17 +172,24 @@ The script will now extract the x86_64 X11 boot configuration. Follow the onscre
 
 After shutdown, power on your device. It will now boot in **X11 mode**. Follow these steps:
 
+> [!IMPORTANT]
+> **Phase 2: manual installer only. No `curl`.**
+>
+> Do **not** run the beta bootstrap `curl` again (`install-feat-v44-install-review.sh` or the wiki `bit.ly` / Pastebin install). Those commands wipe and replace the CRT Script tree and remove the Phase 1 overlay helper unless you use a branch that explicitly preserves it.
+>
+> SSH in and run **`Batocera-CRT-Script-v44.sh` directly** from the folder already on the device.
+
 1. SSH back into your Batocera system:
    ```bash
    ssh root@batocera.local
    ```
 
-2. Run the CRT Script again:
+2. Run the CRT Script again (**manual path only**):
    ```bash
-   cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE
-   chmod 755 Batocera-CRT-Script-v44.sh
-   ./Batocera-CRT-Script-v44.sh
+   cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-CRT-Script-v44.sh && ./Batocera-CRT-Script-v44.sh
    ```
+
+   If the installer says **"A backup was found"**, press **Enter** or **1** to continue (not **2** Restore) unless you want to undo the CRT Script install.
 
 > [!IMPORTANT]
 > 3. Follow the onscreen instructions for configuring your CRT output: See [How to CRT Script Configuration](How-to-CRT-Script-Configuration)
@@ -213,7 +225,7 @@ After shutdown, power on your device. It will now boot in **X11 mode**. Follow t
 5. Run the CRT Script in that same SSH session
 6. Choose Option A (download) or Option B (transfer) for x86_64 X11 extraction
 7. Let script extract X11 boot files to `/boot/crt/` and shutdown (Phase 1)
-8. Power back on in X11 mode, run CRT Script again
+8. Power back on in X11 mode, run CRT Script again (**manual `cd` + `./Batocera-CRT-Script-v44.sh` only; no `curl`**)
 9. Select CRT output (DP-1 for Steam Deck) and configuration profile (Phase 2)
 10. Reboot when script completes
 11. Verify VIDEO OUTPUT & VIDEO MODE are set
@@ -236,6 +248,10 @@ The second output was plugged in too early. Unplug it. Set **MULTISCREENS > BACK
 ### DP-1 Not Listed During Script
 
 On Steam Deck and similar handhelds, `DP-1` only appears when a display is plugged into the USB-C port. Connect your adapter chain before running the script in Phase 2.
+
+### Phase 2 Stops at "CRT overlay saver missing" or Overlay Save Failed
+
+You likely ran the **`curl` install a second time** after Phase 1. Use Step 5 (manual installer only). Refresh the script tree only if needed (beta bootstrap with overlay preserve, or re-copy the zip), then run `./Batocera-CRT-Script-v44.sh` again and complete Confirm through power-off.
 
 ---
 
