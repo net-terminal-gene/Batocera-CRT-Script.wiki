@@ -62,7 +62,7 @@ SSH is the fastest way to run the installer. You do not need a second PC; a phon
 
 ## Choose Your Installation Path
 
-Pick **one** guide below. Each includes flash steps, the curl installer (two equivalent URLs), script prompts, and post-install verification.
+Pick **one** guide below. Each includes flash steps, the beta curl installer, script prompts, and post-install verification.
 
 > [!IMPORTANT]
 > Do not use Zen3 Dual-Boot unless you know your device supports and you plan on switching between an HD(PC or Handheld device) & CRT monitors using the [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher) app. Keep in mind the **HD/CRT Mode Switcher** app also works in **X11 Exclusive**.

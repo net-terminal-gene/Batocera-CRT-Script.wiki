@@ -45,26 +45,16 @@ You're no longer locked to the connector used during installation. The installer
    ```
    (Default password: `linux`)
 
-3. Install the CRT Script via SSH using **either** command below:
+3. Install the CRT Script. Copy this into the SSH session:
 
-   You can install the script using **either** of the commands below.  
-   They are functionally identical — just different URLs pointing to the same script.
+   > [!CAUTION]
+   > **Beta testing only.** This installs the `feat/v44-install-review` branch. It is not the release on `main`.
 
-   - **Option 1 – bit.ly (short link):** copy and paste into your SSH session:
-     ```bash
-     bash <(curl -Ls https://bit.ly/batocera-crt-script | sed 's/\r$//')
-     ```
+   ```bash
+   bash <(curl -Ls https://raw.githubusercontent.com/net-terminal-gene/Batocera-CRT-Script/feat/v44-install-review/scripts/install-feat-v44-install-review.sh | sed 's/\r$//')
+   ```
 
-   - **Option 2 – Pastebin (direct link):** copy and paste into your SSH session:
-     ```bash
-     bash <(curl -s https://pastebin.com/raw/iC21J0W6 | sed 's/\r$//')
-     ```
-
-   **Optional:** scan the QR code on your phone to open the script link:
-
-   ![QR Code for Mobile Installation](https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/bit.ly_batocera-crt-script_small.png)
-
-   > This command chain downloads the latest version, extracts its contents, moves the folder, sets script permissions, preserves backups (if any), and runs the installer.
+   This downloads that branch, extracts it, and runs `Batocera-CRT-Script-v44.sh`.
  
 > [!IMPORTANT]
 > 4. Follow the onscreen instructions for configuring your CRT output: See [How to CRT Script Configuration](How-to-CRT-Script-Configuration)
@@ -75,9 +65,9 @@ You're no longer locked to the connector used during installation. The installer
 
 Use this if installing via file transfer over the network:
 
-1. Press the **Code** button on the GitHub repo and choose **Download ZIP**
+1. Download the beta branch zip: [feat/v44-install-review.zip](https://github.com/net-terminal-gene/Batocera-CRT-Script/archive/refs/heads/feat/v44-install-review.zip)
 
-2. Extract `Batocera-CRT-Script-main.zip` into a temporary folder on your PC
+2. Extract `Batocera-CRT-Script-feat-v44-install-review.zip`. The script folder is `userdata/system/Batocera-CRT-Script` inside that archive.
 
 3. Access Batocera over your network:
    [📎 Batocera Network File Transfer Guide](https://wiki.batocera.org/add_games_bios?s[]=transfer#add_games_bios_files_to_batocera)

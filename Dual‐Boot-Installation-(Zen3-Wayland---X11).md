@@ -94,26 +94,16 @@ The second output stays unplugged for this whole step. The Zen3 image is still o
 
    Wait until EmulationStation is back on the built-in screen. **Now** you can plug in the second output. A PC can plug it in once Step 2 is done. Do not plug it in before that.
 
-3. Install the CRT Script via SSH using **either** command below:
+3. Install the CRT Script. Copy this into the SSH session. The second output is still unplugged.
 
-   You can install the script using **either** of the commands below.  
-   They are functionally identical — just different URLs pointing to the same script.
+   > [!CAUTION]
+   > **Beta testing only.** This installs the `feat/v44-install-review` branch. It is not the release on `main`.
 
-   - **Option 1 – bit.ly (short link):** copy and paste into your SSH session:
-     ```bash
-     bash <(curl -Ls https://bit.ly/batocera-crt-script | sed 's/\r$//')
-     ```
+   ```bash
+   bash <(curl -Ls https://raw.githubusercontent.com/net-terminal-gene/Batocera-CRT-Script/feat/v44-install-review/scripts/install-feat-v44-install-review.sh | sed 's/\r$//')
+   ```
 
-   - **Option 2 – Pastebin (direct link):** copy and paste into your SSH session:
-     ```bash
-     bash <(curl -s https://pastebin.com/raw/iC21J0W6 | sed 's/\r$//')
-     ```
-
-   **Optional:** scan the QR code on your phone to open the script link:
-
-   ![QR Code for Mobile Installation](https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/bit.ly_batocera-crt-script_small.png)
-
-   > This command chain downloads the latest version, extracts its contents, moves the folder, sets script permissions, preserves backups (if any), and runs the installer.
+   This downloads that branch, extracts it, and runs `Batocera-CRT-Script-v44.sh`.
 
 4. The script will detect that your system is **Zen3 Wayland** and present two options:
 
@@ -134,7 +124,7 @@ The second output stays unplugged for this whole step. The Zen3 image is still o
 
 If you prefer to manually transfer the CRT Script files instead of using SSH:
 
-1. Download the CRT Script via the bash command on a PC, or extract from the GitHub repository
+1. Download the beta branch zip, [feat/v44-install-review.zip](https://github.com/net-terminal-gene/Batocera-CRT-Script/archive/refs/heads/feat/v44-install-review.zip), and take the `userdata/system/Batocera-CRT-Script` folder out of `Batocera-CRT-Script-feat-v44-install-review`
 
 2. Access Batocera over your network via SMB:
    [📎 Batocera Network File Transfer Guide](https://wiki.batocera.org/add_games_bios?s%5B%5D=transfer#add_games_bios_files_to_batocera)

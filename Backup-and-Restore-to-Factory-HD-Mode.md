@@ -46,8 +46,11 @@ This removes the CRT script. It is not how you keep geometry. Copy the two files
 
 From an SSH session, run the installer again:
 
+> [!CAUTION]
+> **Beta testing only.** This installs the `feat/v44-install-review` branch. It is not the release on `main`.
+
 ```bash
-bash <(curl -Ls https://bit.ly/batocera-crt-script | sed 's/\r$//')
+bash <(curl -Ls https://raw.githubusercontent.com/net-terminal-gene/Batocera-CRT-Script/feat/v44-install-review/scripts/install-feat-v44-install-review.sh | sed 's/\r$//')
 ```
 
 If the script is already on the machine, you can run that copy instead:
