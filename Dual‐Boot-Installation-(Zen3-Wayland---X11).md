@@ -66,7 +66,7 @@ The second output stays unplugged for this whole step. The Zen3 image is still o
    - For a PC, go to **SYSTEM SETTINGS > MULTISCREENS > BACKGLASS > VIDEO OUTPUT** and assign it to **NONE**
    - Exit all the way back to the **Emulation Station** main page. That is what saves the change. Do not set **VIDEO OUTPUT** in this same trip.
 
-2. From the main page, go back into **SYSTEM SETTINGS > VIDEO OUTPUT** and assign it to your **HD Output**
+2. From the main page, go back into **SYSTEM SETTINGS > VIDEO OUTPUT** and pick your HD output.
    - For Steam Deck users, this is **eDP-1** (the built-in display)
    - You will see the screen blink and come back
 
