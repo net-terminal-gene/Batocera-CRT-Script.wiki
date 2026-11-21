@@ -45,9 +45,10 @@ You're no longer locked to the connector used during installation. The installer
    ```
    (Default password: `linux`)
 
-3. In EmulationStation, before the installer, set the display:
-   - On a PC, set **MAIN MENU > SYSTEM SETTINGS > MULTISCREENS > BACKGLASS > VIDEO OUTPUT** to **NONE**
-   - Set **VIDEO OUTPUT** to the CRT port you will use
+3. In EmulationStation, before the installer, set the display in this order:
+   1. On a PC, set **MAIN MENU > SYSTEM SETTINGS > MULTISCREENS > BACKGLASS > VIDEO OUTPUT** to **NONE**
+   2. Exit all the way back to the EmulationStation main screen so that change is saved
+   3. Go back into **SYSTEM SETTINGS > VIDEO OUTPUT** and set it to the CRT port you will use
 
 4. Install the CRT Script. Copy this into the SSH session:
 

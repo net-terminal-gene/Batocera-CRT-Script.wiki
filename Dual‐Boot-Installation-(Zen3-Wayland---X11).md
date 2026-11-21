@@ -64,9 +64,9 @@ The second output stays unplugged for this whole step. The Zen3 image is still o
 
 1. Once Batocera has fully booted and you see the **Emulation Station** main page, press **START** to go into **Main Menu**
    - For a PC, go to **SYSTEM SETTINGS > MULTISCREENS > BACKGLASS > VIDEO OUTPUT** and assign it to **NONE**
-   - Exit back to the **Emulation Station** main page
+   - Exit all the way back to the **Emulation Station** main page. That is what saves the change. Do not set **VIDEO OUTPUT** in this same trip.
 
-2. Go to **SYSTEM SETTINGS > VIDEO OUTPUT** and assign it to your **HD Output**
+2. From the main page, go back into **SYSTEM SETTINGS > VIDEO OUTPUT** and assign it to your **HD Output**
    - For Steam Deck users, this is **eDP-1** (the built-in display)
    - You will see the screen blink and come back
 
@@ -219,7 +219,7 @@ After shutdown, power on your device. It will now boot in **X11 mode**. Follow t
 ## Summary: Dual-Boot at a Glance
 
 1. Flash Zen3 image and power on with the second output unplugged
-2. In EmulationStation, set Multiscreen Backglass to NONE on a PC, and set VIDEO OUTPUT to the HD output (eDP-1 for Steam Deck)
+2. On a PC, set **MULTISCREENS > BACKGLASS > VIDEO OUTPUT** to **NONE**, exit all the way to the EmulationStation main screen so it saves, then set **VIDEO OUTPUT** to the HD output (**eDP-1** on a Steam Deck)
 3. Keep the second output unplugged. On a Steam Deck, SSH in, run `batocera-settings-set display.handheld.eDP-1 0`, and restart EmulationStation
 4. Plug in the second output only after Step 2 and those commands are done and EmulationStation is back
 5. Run the CRT Script in that same SSH session
@@ -237,7 +237,7 @@ After shutdown, power on your device. It will now boot in **X11 mode**. Follow t
 
 ### Black Screen on HD Display After Plugging in CRT
 
-The second output was plugged in too early. Unplug it. Set **MULTISCREENS > BACKGLASS > VIDEO OUTPUT** to **NONE** on a PC, and set **VIDEO OUTPUT** to the HD output (eDP-1 on Steam Deck). On a Steam Deck, also run `batocera-settings-set display.handheld.eDP-1 0` and restart EmulationStation. Plug the second output back in only after EmulationStation is back. Video Output alone does not keep the built-in screen on.
+The second output was plugged in too early. Unplug it. On a PC, set **MULTISCREENS > BACKGLASS > VIDEO OUTPUT** to **NONE**, exit all the way to the EmulationStation main screen so it saves, then set **VIDEO OUTPUT** to the HD output (**eDP-1** on a Steam Deck). On a Steam Deck, also run `batocera-settings-set display.handheld.eDP-1 0` and restart EmulationStation. Plug the second output back in only after EmulationStation is back. Video Output alone does not keep the built-in screen on.
 
 ### Stuck in Black Screen (Handheld, CRT Mode, No CRT Connected)
 

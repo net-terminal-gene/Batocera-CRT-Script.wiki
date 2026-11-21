@@ -184,7 +184,7 @@ A slight delay during resolution changes is normal and expected.
 
 Leave the second output unplugged until both of these are done:
 
-1. In EmulationStation, set **VIDEO OUTPUT** to **eDP-1**. On a PC, also set **MULTISCREENS > BACKGLASS > VIDEO OUTPUT** to **NONE**.
+1. On a PC, set **MULTISCREENS > BACKGLASS > VIDEO OUTPUT** to **NONE** first. Exit all the way back to the EmulationStation main screen so that change is saved. Then go back into **SYSTEM SETTINGS** and set **VIDEO OUTPUT** to **eDP-1**. Do not set **VIDEO OUTPUT** before backglass is saved.
 2. On a Steam Deck, in the SSH session you use to start the CRT script, run the commands below and wait until EmulationStation is back.
 
 ```bash

@@ -101,7 +101,11 @@ Do not follow the 15 kHz steps above. Use the dedicated guide: [PC CRT's & Setup
 
 Once the image is flashed onto the drive, turn the PC on. Plug in **only the HD output**. Do not plug the CRT in yet.
 
-Then disable the extra output in EmulationStation. On a PC, set **EmulationStation > MAIN MENU > SYSTEM SETTINGS > MULTISCREENS > BACKGLASS > VIDEO OUTPUT** to **NONE**. Then set **VIDEO OUTPUT** to the output for this boot. On Wayland that is the HD output. On X11 that is the CRT output.
+Then disable the extra output in EmulationStation. Do backglass first, then Video Output. Setting both in one trip through the menu does not save.
+
+1. On a PC, set **EmulationStation > MAIN MENU > SYSTEM SETTINGS > MULTISCREENS > BACKGLASS > VIDEO OUTPUT** to **NONE**.
+2. Exit all the way back to the EmulationStation main screen. That is what saves the change.
+3. Go back into **SYSTEM SETTINGS > VIDEO OUTPUT** and set it to the output for this boot. On Wayland that is the HD output. On X11 that is the CRT output.
 
 > [!CAUTION]
 > **Steam Deck:** Setting **VIDEO OUTPUT** to **eDP-1** does not keep the built-in screen on. From the SSH session in the next section, before you plug the CRT in, run these two commands and wait until EmulationStation is back. This applies to the LCD Deck and the OLED Deck.
