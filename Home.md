@@ -95,17 +95,36 @@ When the script finishes, the system shuts down. You power it back on yourself.
 
 Do not follow the 15 kHz steps above. Use the dedicated guide: [PC CRT's & Setup Instructions](Pc-CRT's-&-Setup-Instructions)
 
-### Turn the PC on
+---
 
-Before the network steps, turn the PC on. If you have an HD display and a CRT, plug in **only the HD output**. Do not have both connected. The CRT stays unplugged until the display setup later in this guide is finished.
+## 5. Turn the PC on
+
+Once the image is flashed onto the drive, turn the PC on. Plug in **only the HD output**. Do not plug the CRT in yet.
+
+Then disable the extra output in EmulationStation. On a PC, set **EmulationStation > MAIN MENU > SYSTEM SETTINGS > MULTISCREENS > BACKGLASS > VIDEO OUTPUT** to **NONE**. Then set **VIDEO OUTPUT** to the output for this boot. On Wayland that is the HD output. On X11 that is the CRT output.
+
+> [!CAUTION]
+> **Steam Deck:** Setting **VIDEO OUTPUT** to **eDP-1** does not keep the built-in screen on. From the SSH session in the next section, before you plug the CRT in, run these two commands and wait until EmulationStation is back. This applies to the LCD Deck and the OLED Deck.
+>
+> ```bash
+> batocera-settings-set display.handheld.eDP-1 0
+> batocera-es-swissknife --restart
+> ```
+
+A Steam Deck runs those commands first. Then plug in the CRT output. If the picture stays up, continue.
+
+The full menu path is in the guide for your image:
+
+- X11: [X11 Exclusive Installation](X11-Exclusive-Installation)
+- Wayland: [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))
 
 ---
 
-## 5. Network and SSH
+## 6. Network and SSH
 
 The CRT Script runs over SSH. You need your Batocera machine on the network before you run it.
 
-1. Boot Batocera and connect to Wi-Fi or plug in Ethernet.
+1. The PC is already on. Connect it to Wi-Fi or plug in Ethernet.
 2. From another device (phone, laptop, desktop) open a terminal and type:
    ```
    ssh root@batocera.local
@@ -120,29 +139,9 @@ You do not need a second monitor. SSH works headless. Full SSH setup: [Batocera 
 
 ---
 
-## 6. Run the CRT Script
+## 7. Run the CRT Script
 
-> [!CAUTION]
-> Do not have the CRT and the HD display plugged in at the same time for this setup. Start with **only the HD display** connected. Leave the CRT unplugged. Run the steps below. Plug the CRT in only after those steps are finished.
-
-Finish the display setup in EmulationStation before you run the script. X11 and Wayland both have this step. Do not skip it and go straight to the command.
-
-On a PC, set **EmulationStation > MAIN MENU > SYSTEM SETTINGS > MULTISCREENS > BACKGLASS > VIDEO OUTPUT** to **NONE**. Then set **VIDEO OUTPUT** to the output for this boot. On Wayland that is the HD output. On X11 that is the CRT output.
-
-> [!CAUTION]
-> **Steam Deck:** Setting **VIDEO OUTPUT** to **eDP-1** does not keep the built-in screen on. In the same SSH session, before the installer, run these two commands and wait until EmulationStation is back. The CRT stays unplugged until then. This applies to the LCD Deck and the OLED Deck.
->
-> ```bash
-> batocera-settings-set display.handheld.eDP-1 0
-> batocera-es-swissknife --restart
-> ```
-
-The full menu path is in the guide for your image:
-
-- X11: [X11 Exclusive Installation](X11-Exclusive-Installation)
-- Wayland: [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))
-
-Plug in the CRT. Then, from the SSH session, run this command:
+The PC is on, the extra output is disabled, and the CRT output is plugged in. If the picture stayed up, run this command from the SSH session:
 
 > [!CAUTION]
 > **Beta testing only.** This installs the `feat/v44-install-review` branch. It is not the release on `main`.
@@ -163,7 +162,7 @@ If you want the full installation guide for your image type:
 
 ---
 
-## 7. What the script asks you
+## 8. What the script asks you
 
 These are the CRT configuration questions. On Zen3 they start on the second run, after Phase 1. Full detail: [How to CRT Script Configuration](How-to-CRT-Script-Configuration).
 
@@ -182,7 +181,7 @@ These are the CRT configuration questions. On Zen3 they start on the second run,
 
 ---
 
-## 8. When the script finishes
+## 9. When the script finishes
 
 **X11 (x86_64 image):** Press Enter when prompted. The system reboots automatically.
 
@@ -192,7 +191,7 @@ Leave the CRT off during this step.
 
 ---
 
-## 9. Turn your CRT on last
+## 10. Turn your CRT on last
 
 During BIOS post, the GPU sends a standard PC scan rate. Consumer CRTs were not designed for that signal. Feeding it to a TV or arcade monitor at BIOS time can put stress on the deflection circuits.
 
