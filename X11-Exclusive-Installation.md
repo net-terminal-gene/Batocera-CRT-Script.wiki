@@ -45,7 +45,11 @@ You're no longer locked to the connector used during installation. The installer
    ```
    (Default password: `linux`)
 
-3. Install the CRT Script. Copy this into the SSH session:
+3. In EmulationStation, before the installer, set the display:
+   - On a PC, set **MAIN MENU > SYSTEM SETTINGS > MULTISCREENS > BACKGLASS > VIDEO OUTPUT** to **NONE**
+   - Set **VIDEO OUTPUT** to the CRT port you will use
+
+4. Install the CRT Script. Copy this into the SSH session:
 
    > [!CAUTION]
    > **Beta testing only.** This installs the `feat/v44-install-review` branch. It is not the release on `main`.
@@ -57,9 +61,9 @@ You're no longer locked to the connector used during installation. The installer
    This downloads that branch, extracts it, and runs `Batocera-CRT-Script-v44.sh`.
  
 > [!IMPORTANT]
-> 4. Follow the onscreen instructions for configuring your CRT output: See [How to CRT Script Configuration](How-to-CRT-Script-Configuration)
+> 5. Follow the onscreen instructions for configuring your CRT output: See [How to CRT Script Configuration](How-to-CRT-Script-Configuration)
 
-5. When prompted, press **Enter** to reboot
+6. When prompted, press **Enter** to reboot
 
 ### Option B: Manual Installation
 
@@ -77,14 +81,16 @@ Use this if installing via file transfer over the network:
 5. Connect via SSH:
    [📎 Batocera SSH Guide](https://wiki.batocera.org/access_the_batocera_via_ssh)
 
-6. In SSH terminal, run:
+6. Do the EmulationStation display setup in Option A step 3 before you start the script.
+
+7. In SSH terminal, run:
    ```bash
    cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE
    chmod 755 Batocera-CRT-Script-v44.sh
    ./Batocera-CRT-Script-v44.sh
    ```
 
-7. Follow the same onscreen prompts as Option A-4
+8. Follow the same onscreen prompts as Option A-5
 
 > [!TIP]
 > **AMD R9 380 and similar (analog not detected)**
