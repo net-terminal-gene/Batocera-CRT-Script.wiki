@@ -122,6 +122,14 @@ Finish the display setup in EmulationStation before you run the script. X11 and 
 
 On a PC, set **EmulationStation > MAIN MENU > SYSTEM SETTINGS > MULTISCREENS > BACKGLASS > VIDEO OUTPUT** to **NONE**. Then set **VIDEO OUTPUT** to the output for this boot. On Wayland that is the HD output. On X11 that is the CRT output.
 
+> [!CAUTION]
+> **Steam Deck:** Setting **VIDEO OUTPUT** to **eDP-1** does not keep the built-in screen on. In the same SSH session, before the installer, run these two commands and wait until EmulationStation is back. Leave the second output unplugged until then. This applies to the LCD Deck and the OLED Deck.
+>
+> ```bash
+> batocera-settings-set display.handheld.eDP-1 0
+> batocera-es-swissknife --restart
+> ```
+
 The rest of that setup, including when a second screen can be plugged in, is in the guide for your image:
 
 - X11: [X11 Exclusive Installation](X11-Exclusive-Installation)
