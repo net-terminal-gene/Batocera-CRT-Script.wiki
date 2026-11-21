@@ -105,7 +105,7 @@ Then disable the extra output in EmulationStation. Do backglass first, then Vide
 
 1. On a PC, set **EmulationStation > MAIN MENU > SYSTEM SETTINGS > MULTISCREENS > BACKGLASS > VIDEO OUTPUT** to **NONE**.
 2. Exit all the way back to the EmulationStation main screen. That is what saves the change.
-3. Go back into **SYSTEM SETTINGS > VIDEO OUTPUT** and pick your HD output.
+3. Go back into **SYSTEM SETTINGS > VIDEO OUTPUT** and pick your HD output. On a Steam Deck, that is **eDP-1**.
 
 > [!CAUTION]
 > **Steam Deck:** Setting **VIDEO OUTPUT** to **eDP-1** does not keep the built-in screen on. From the SSH session in the next section, before you plug the CRT in, run these two commands and wait until EmulationStation is back. This applies to the LCD Deck and the OLED Deck.
