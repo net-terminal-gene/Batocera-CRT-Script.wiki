@@ -95,6 +95,10 @@ When the script finishes, the system shuts down. You power it back on yourself.
 
 Do not follow the 15 kHz steps above. Use the dedicated guide: [PC CRT's & Setup Instructions](Pc-CRT's-&-Setup-Instructions)
 
+### Turn the PC on
+
+Before the network steps, turn the PC on. If you have an HD display and a CRT, plug in **only the HD output**. Do not have both connected. The CRT stays unplugged until the display setup later in this guide is finished.
+
 ---
 
 ## 5. Network and SSH
