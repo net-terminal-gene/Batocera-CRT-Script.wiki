@@ -4,9 +4,11 @@ Short answers to problems people run into after the CRT Script is installed. Eac
 
 ---
 
-## Storage and multiple drives
+## Why don't I see my CRT Tools?
 
-### CRT Tools, Kodi, or my own ROMs disappeared after I removed a drive
+CRT Tools should appear as its own system in EmulationStation after the CRT Script finishes. If it is missing, the most common cause is a second drive that was merged into Batocera and then removed.
+
+### I used a second drive, then removed it
 
 **What you see:** You used a second drive with Batocera, then removed it. After the next boot, CRT Tools is gone from EmulationStation. Kodi and Steam entries in Ports may be gone too. The default systems (Mega Drive, Super NES, PC Engine and so on) still show up, so it looks like only your own files were lost.
 
