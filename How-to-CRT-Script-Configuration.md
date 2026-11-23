@@ -2,7 +2,13 @@ This guide is the CRT configuration questions. Read it when the script is asking
 
 On the x86_64 image, those are the questions in the only run.
 
-On the Zen3 Wayland image, do not use this page for the first run. That run is Phase 1. It asks where to get the X11 image, then shuts down. Those questions are in [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)). Power on, run the script again from X11, and then use this page. That second run is Phase 2.
+On the Zen3 Wayland image, do not use this page for the first run. That run is Phase 1. It asks where to get the X11 image, then shuts down. Those questions are in [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)). Power on into X11, run the following command, and then use this page.
+
+```
+cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-CRT-Script-v44.sh && ./Batocera-CRT-Script-v44.sh
+```
+
+That second run is Phase 2.
 
 Nothing you pick here is saved until the last question, **Confirm and save**. Cancel leaves the boot partition unchanged.
 

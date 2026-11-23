@@ -158,7 +158,11 @@ The script will walk you through setup interactively.
 
 On the x86_64 image, every prompt is a CRT configuration question. The full list is [What Each Script Step Means](How-to-CRT-Script-Configuration).
 
-On the Zen3 image, the first run is Phase 1. It asks where to get the X11 image, then shuts down. Stay on [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)) for that run. Power on into X11, run the script again, and use the configuration page for that second run.
+On the Zen3 image, the first run is Phase 1. It asks where to get the X11 image, then shuts down. Stay on [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)) for that run. Power on into X11, then run the following command and use the configuration page for that second run.
+
+```
+cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-CRT-Script-v44.sh && ./Batocera-CRT-Script-v44.sh
+```
 
 If you want the full installation guide for your image type:
 - x86_64 image: [X11 Exclusive Installation](X11-Exclusive-Installation)
@@ -189,7 +193,13 @@ These are the CRT configuration questions. On Zen3 they start on the second run,
 
 **X11 (x86_64 image):** Press Enter when prompted. The system reboots automatically.
 
-**Dual-Boot (Zen3 image), Phase 1:** The system shuts down. Power it back on yourself. Wait about one minute for it to fully initialize in X11 mode before turning on your CRT. Then run the script again. That second run is Phase 2, and confirming it shuts the machine down once more.
+**Dual-Boot (Zen3 image), Phase 1:** The system shuts down. Power it back on yourself. Wait about one minute for it to fully initialize in X11 mode before turning on your CRT. Then run the following command.
+
+```
+cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-CRT-Script-v44.sh && ./Batocera-CRT-Script-v44.sh
+```
+
+That second run is Phase 2, and confirming it shuts the machine down once more.
 
 Leave the CRT off during this step.
 
