@@ -74,5 +74,8 @@
 - [VNC Remote Access](VNC-remote-access)
 - [Multimedia Keys](Multimedia-Keys)
 
+#### Troubleshooting
+- [Troubleshooting FAQ](Troubleshooting-FAQ)
+
 #### Backup and Restore to Factory HD Mode
 - [Backup and Restore to Factory HD Mode](Backup-and-Restore-to-Factory-HD-Mode)

@@ -205,6 +205,12 @@ For a detailed safety note: [Warning: Unsupported Scan Rates & CRT Hardware Safe
 
 ---
 
+## Something went wrong?
+
+Common problems and their fixes are collected in the [Troubleshooting FAQ](Troubleshooting-FAQ).
+
+---
+
 ## Done with Quick Start?
 
 Geometry, emulator settings, lightgun setup, and the rest are grouped in the sidebar under **Advanced**. [What each Advanced section is for](Advanced) is the map. The [CRT Tools Guide](CRT-Tools-Guide) is the first thing to open after this page.
