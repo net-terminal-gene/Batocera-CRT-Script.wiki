@@ -1,47 +1,66 @@
 # Upgrading Batocera
 
+This page is for any Batocera older than v44. The same steps apply the next time you move to a newer image.
+
 > [!CAUTION]
 > Flash a new image. Leave **EmulationStation > MAIN MENU > UPDATES & DOWNLOADS** alone.
 >
 > Never turn on **EmulationStation > MAIN MENU > UPDATES & DOWNLOADS > ARCHITECTURE UPDATE (X86-64-V3)**, even if you are already on that Batocera version. That update enables Wayland, disables all CRT usage, and can cause problems reinstalling the CRT Script.
 
-This page is for any Batocera older than v44. The same steps apply the next time you move to a newer image.
+Since we do not recommend taking a pre-existing Batocera build and updating to a newer version, it is recommended to start keeping your ROMS on a second drive. v43 and v44 include [Batocera Storage Manager](https://wiki.batocera.org/storage_manager). It uses MergerFS to show every merged drive as one `/userdata/roms` library. Utilizing two drives will make it so that you can flash the latest version of batocera on your main drive while your ROMs are untouched on your secondary drive.
 
-The easy way to keep your games is a second drive for ROMs. v43 and v44 include [Batocera Storage Manager](https://wiki.batocera.org/storage_manager). It uses MergerFS to show every merged drive as one `/userdata/roms` library. Flashing the Batocera drive does not touch the ROM drive. On a version older than v43, copy the ROM folders onto the second drive yourself. The merge prompt is there after v44 boots.
+Plan on formatting your drive to btrfs(preferred for larger file sizes), ext4 or exfat.
 
 Storage Manager covers ROMs only. BIOS files, saves, themes, and `/userdata/system` stay on the Batocera drive. `/etc/switchres.ini` is on the system overlay, so a flash removes that too. Copy those aside before you flash.
 
 ## Two drives
 
-Use this when you can plug in a USB disk, SSD, or a second internal drive.
+Use this when you can plug in a USB disk, SSD, or a second internal drive
 
-### Put the games on the other drive
+### How to put the games on the other drive
 
-1. Boot the system you have now. Plug in the ROM drive.
-2. A blank disk can be prepared with **Format & Merge**. That erases the disk you select. It creates a `roms` folder and the system folders. It does not copy your games.
-3. A drive that already has files must have this layout. `roms` sits at the root of the drive:
+1. Boot the Batocera system you have now. Plug in your secondary ROM drive.
+  - If you are mounting a blank disk, it will detect and ask if you'd like to **Format & Merge**. That erases the disk you select. It creates a `roms` folder and the system folders. It does not copy your games.
+  - If you mounted a drive that does not need formatting, it must have this layout. `roms` sits at the root of the drive and all nested folders must match the exact same naming convention for each game system.
 
 ```
-Drive
-└── roms
-    ├── nes
-    ├── snes
-    └── psx
+roms
+├── nes
+├── snes
+├── psx
+└── ...
 ```
 
-`Drive/Batocera/roms` is not picked up. When Batocera sees a root `roms` folder, it asks to merge the drive.
+**Batocera must see a root `roms` folder with at least 1 single system that contains a rom. Only then will it ask to merge the drive.**
 
-4. Copy the games onto that drive. After the first merge, the games that were already on the Batocera disk live in `/userdata/.roms_base`. The second drive is mounted under `/media`, using its label. Copy from the internal folder to the second drive:
+4. Now you can copy the games onto that drive.
+  - If you are on v43 or newer, after the first merge, the games that were already on the Batocera disk live in `/userdata/.roms_base`. If you are using the F1 Batocera menu, within the Share folder you will need to go to `View` and check `Show Hidden` in order to see .roms_base. 
+  - If you have not merged yet or on a version pre-v43, the internal games are still in `/userdata/roms`.
+  - The second drive is always mounted under `/media`, using its label.
 
+**Now you can copy your internal roms to the second drive**
+
+> [!TIP]
+> If you are on v43 or above, try copying only one single rom first to see if your drive
+> can properly merge that into your games list. This will ensure no complications and
+> confidence to copy all your roms over.
+
+To copy everything you can run:
+
+v43 or newer & drive is merged
 ```bash
 rsync -a /userdata/.roms_base/ /media/YOUR_LABEL/roms/
 ```
 
-Replace `YOUR_LABEL` with the name you see under `/media`. If you have not merged yet, the internal games are still in `/userdata/roms`. Copy that folder instead.
+or
 
-5. In EmulationStation, confirm a game from the second drive launches. Then the copies still sitting in `/userdata/.roms_base` can be removed. Those copies die with the flash.
+```bash
+rsync -a /userdata/roms/ /media/YOUR_LABEL/roms/
+```
 
-Format & Merge and the merge prompt are documented on the [Storage Manager page](https://wiki.batocera.org/storage_manager).
+Replace `YOUR_LABEL` with the name you see under `/media`.
+
+5. In EmulationStation, confirm a game from the second drive launches.
 
 ### Copy what the flash will erase
 
