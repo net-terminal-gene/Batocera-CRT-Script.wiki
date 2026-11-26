@@ -15,13 +15,13 @@ Storage Manager covers ROMs only. BIOS files, saves, themes, and `/userdata/syst
 
 ## Two drives
 
-Use this when you can plug in a USB disk, SSD, or a second internal drive
+Use this when you can plug in a USB disk, SSD, or a second internal drive.
 
 ### How to put the games on the other drive
 
 1. Boot the Batocera system you have now. Plug in your secondary ROM drive.
-  - If you are mounting a blank disk, it will detect and ask if you'd like to **Format & Merge**. That erases the disk you select. It creates a `roms` folder and the system folders. It does not copy your games.
-  - If you mounted a drive that does not need formatting, it must have this layout. `roms` sits at the root of the drive and all nested folders must match the exact same naming convention for each game system.
+   - If you are mounting a blank disk, it will detect and ask if you'd like to **Format & Merge**. That erases the disk you select. It creates a `roms` folder and the system folders. It does not copy your games.
+   - If you mounted a drive that does not need formatting, it must have this layout. `roms` sits at the root of the drive and all nested folders must match the exact same naming convention for each game system.
 
 ```
 roms
@@ -33,10 +33,10 @@ roms
 
 **Batocera must see a root `roms` folder with at least 1 single system that contains a rom. Only then will it ask to merge the drive.**
 
-4. Now you can copy the games onto that drive.
-  - If you are on v43 or newer, after the first merge, the games that were already on the Batocera disk live in `/userdata/.roms_base`. If you are using the F1 Batocera menu, within the Share folder you will need to go to `View` and check `Show Hidden` in order to see .roms_base. 
-  - If you have not merged yet or on a version pre-v43, the internal games are still in `/userdata/roms`.
-  - The second drive is always mounted under `/media`, using its label.
+2. Now you can copy the games onto that drive.
+   - If you are on v43 or newer, after the first merge, the games that were already on the Batocera disk live in `/userdata/.roms_base`. If you are using the F1 Batocera menu, within the Share folder you will need to go to `View` and check `Show Hidden` in order to see .roms_base. 
+   - If you have not merged yet or on a version pre-v43, the internal games are still in `/userdata/roms`.
+   - The second drive is always mounted under `/media`, using its label.
 
 **Now you can copy your internal roms to the second drive**
 
@@ -60,7 +60,7 @@ rsync -a /userdata/roms/ /media/YOUR_LABEL/roms/
 
 Replace `YOUR_LABEL` with the name you see under `/media`.
 
-5. In EmulationStation, confirm a game from the second drive launches.
+3. In EmulationStation, confirm a game from the second drive launches.
 
 ### Copy what the flash will erase
 
@@ -83,6 +83,9 @@ Geometry details are on [Backup and Restore to Factory HD Mode](Backup-and-Resto
 6. Put `switchres.ini` and `es.arg.override` back only after the CRT script has finished. The script replaces both files during that run. Restore steps are on the [backup page](Backup-and-Restore-to-Factory-HD-Mode).
 7. Copy `bios` and `saves` back to `/userdata/bios` and `/userdata/saves`.
 8. Plug in the ROM drive and accept the merge. The games show up again.
+
+> [!WARNING]
+> CRT Tools can go missing when a merged drive is removed while the PC is powered off. See [Why don't I see my CRT Tools?](Troubleshooting-FAQ#why-dont-i-see-my-crt-tools) in the Troubleshooting FAQ to learn why it happens and how to avoid it.
 
 ## One drive
 
