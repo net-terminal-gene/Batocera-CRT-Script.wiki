@@ -7,7 +7,7 @@ This page is for any Batocera older than v44. The same steps apply the next time
 >
 > Never turn on **EmulationStation > MAIN MENU > UPDATES & DOWNLOADS > ARCHITECTURE UPDATE (X86-64-V3)**, even if you are already on that Batocera version. That update enables Wayland, disables all CRT usage, and can cause problems reinstalling the CRT Script.
 
-Since we do not recommend taking a pre-existing Batocera build and updating to a newer version, it is recommended to start keeping your ROMS on a second drive. v43 and v44 include [Batocera Storage Manager](https://wiki.batocera.org/storage_manager). It uses MergerFS to show every merged drive as one `/userdata/roms` library. Utilizing two drives will make it so that you can flash the latest version of batocera on your main drive while your ROMs are untouched on your secondary drive.
+Since we do not recommend taking a pre-existing Batocera build and updating to a newer version, it is recommended to start keeping your ROMS on a second drive. v43 and v44 include [Batocera Storage Manager](https://wiki.batocera.org/storage_manager). It uses MergerFS to show every merged drive as one `/userdata/roms` library. Utilizing two drives will make it so that you can always flash the latest version of Batocera on your main drive while your ROMs are untouched on your secondary drive.
 
 Plan on formatting your drive to btrfs(preferred for larger file sizes), ext4 or exfat.
 
