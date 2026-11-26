@@ -59,11 +59,11 @@ Other hardware: [Recommended Adapters, Sync Solutions & Transcoders](Recommended
 
 Go to [batocera.org/download](https://batocera.org/download).
 
-### Most people: download the X11 image
+### Most people: download the PC Older image
 
-On the download page, choose **x86-64-v1+: Old Desktop/Laptop**. That is the X11 image this guide uses.
+On the download page, under **PC**, choose **PC Older** (x86_64 image, X11 session; the row that says "PC or laptop, or if you're not sure"). That is the X11 image this guide uses.
 
-**x86-64-v3+: Desktop PC, Laptop** is the Wayland image for a desktop or laptop. For X11, use **Old Desktop/Laptop**.
+**PC Recent** (Zen3 image, Wayland session) is the download for a desktop or laptop. For X11, use **PC Older**.
 
 This is the right choice if any one of these is your setup. You do not need all of them.
 - You only have a CRT.
@@ -72,20 +72,20 @@ This is the right choice if any one of these is your setup. You do not need all 
 
 When the script finishes, it reboots automatically.
 
-### Wayland: return to an HD display
+### Zen3: return to an HD display
 
-Use a Wayland image when the mode switcher should return you to HD. On a handheld, that HD display is the built-in screen.
+Use the Zen3 image when the mode switcher should return you to HD. On a handheld, that HD display is the built-in screen.
 
 Download the row that matches the machine:
 
-- **Steam Deck LCD**
-- **Steam Deck OLED**
-- **x86-64-v3+: Desktop PC, Laptop** for a desktop or laptop that should boot Wayland on the HD monitor
+- **Valve Steam Deck LCD**
+- **Valve Steam Deck OLED**
+- **PC Recent** for a desktop or laptop that should boot Zen3 on the HD monitor
 
-Stay on **x86-64-v1+: Old Desktop/Laptop** if you do not need to switch back to a Wayland session.
+Stay on **PC Older** if you do not need to switch back to the Zen3 image.
 
 > [!WARNING]
-> **Using a desktop or laptop?** Confirm it can run Wayland before you download **x86-64-v3+: Desktop PC, Laptop**. The CPU needs to be Intel Haswell or newer, or AMD Zen, and the graphics need to be AMD or Intel. A desktop NVIDIA card should stay on **x86-64-v1+: Old Desktop/Laptop**.
+> **Using a desktop or laptop?** Confirm it can run the Zen3 image before you download **PC Recent**. The CPU needs to be Intel Haswell or newer, or AMD Zen, and the graphics need to be AMD or Intel. A desktop NVIDIA card should stay on **PC Older**.
 
 Other handhelds on the download list have their own row. Use that row.
 

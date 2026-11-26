@@ -42,10 +42,10 @@ See the [pre-installation checklist](Batocera-CRT-Script-Installation-Guide-%E2%
 
 ## Step 1: Flash Batocera v44
 
-1. Download the Wayland image that matches the machine from [batocera.org/download](https://batocera.org/download):
-    - **Steam Deck LCD**
-    - **Steam Deck OLED**
-    - **x86-64-v3+: Desktop PC, Laptop** for a desktop or laptop that should boot Wayland on the HD monitor
+1. Download the Zen3 image that matches the machine from [batocera.org/download](https://batocera.org/download):
+    - **Valve Steam Deck LCD**
+    - **Valve Steam Deck OLED**
+    - **PC Recent** (Zen3 image, Wayland session) for a desktop or laptop that should boot Zen3 on the HD monitor
 
 2. Flash the **Zen3 image** using [BalenaEtcher](https://etcher.balena.io/) or similar
 
@@ -121,7 +121,7 @@ The second output stays unplugged for this whole step. The Zen3 image is still o
 
    **OPTION B - Transfer the x86_64 X11 image yourself**
    - Download both files from [Batocera Linux](https://batocera.org/download):
-     - **x86-64-v1+: Old Desktop/Laptop** (download & md5). That is the X11 image. Do not download **x86-64-v3+: Desktop PC, Laptop**.
+     - **PC Older** (x86_64 image, X11 session; download & md5). That is the X11 image. Do not download **PC Recent**.
        - `batocera-x86_64-44-*.img.gz`
        - `batocera-x86_64-44-*.img.gz.md5`
    - Transfer both files to `/userdata` on your Batocera device
