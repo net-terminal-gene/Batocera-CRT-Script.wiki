@@ -1,6 +1,6 @@
 # Batocera CRT Script — Quick Start
 
-New to CRT gaming on Batocera? Read this page first. It covers every decision you need to make before running the script. Every topic has one short paragraph and a link to the full page.
+New to CRT gaming on Batocera? Read this page first. It covers every decision you need to make before running the script.
 
 Already on an older Batocera and trying to upgrade? Start with [Upgrading Batocera](Upgrading-Batocera).
 
