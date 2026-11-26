@@ -19,6 +19,8 @@ There are many VGA-to-SCART adapters and sync solutions available, each with the
   - [🎯 Component (YPbPr) Transcoders](#-component-ypbpr-transcoders)
     - [🟢 GreenAntz RGB to Component Transcoder](#-greenantz-rgb-to-component-transcoder)
   - [📺 Composite / S-Video Transcoders](#-composite--s-video-transcoders)
+    - [Preferred encoder: njz3 AD723](#preferred-encoder-njz3-ad723)
+    - [Antonio Villena VGA to Composite / S-Video: No Longer Recommended](#antonio-villena-vga-to-composite--s-video-no-longer-recommended)
 
 - [📝 Encoder Chip Comparison](#-encoder-chip-comparison)
 
@@ -197,23 +199,54 @@ These are useful when your CRT or capture device only supports one of those inpu
 
 | Device | Signal | Notes |
 |--------|--------|-------|
-| **VGA → Composite / S-Video**<br>by **Antonio Villena** | VGA (RGBHV) → Composite / S-Video | [Product page](https://antoniovillena.com/product/vga-composite-s-video/). 🟢 **Best overall quality**. Uses **AD723 encoder** for superior composite sharpness.<br>⚠️ Be sure to choose the **version with sync combiner** if using RGBHV (VGA). |
-| **RGB VGA to NTSC S-Video / Composite**<br>by **linuxbot3000** | VGA (RGBHV) → Composite / S-Video | Available on [eBay](https://www.ebay.com/itm/174151197805). Uses **CXA2075 encoder**. Lower quality than Villena’s AD723-based model, but functional and reliable. |
-| **AxunWorks RGB to Composite & S-Video v2.0** | SCART (RGBS) → Composite / S-Video | [Product page](https://www.axunworks.com/product-p341706.html). Accepts SCART RGBS. Solid performer for consumer TVs needing legacy video inputs. |
+| **VGA to S-Video / CVBS Encoder**<br>by **njz3** | VGA (RGBHV or RGBS) → S-Video / Composite | 🟢 **Preferred recommendation.** AD723-based encoder with a proper Composite Luma Trap, separate PAL and NTSC frequency tuning capacitors, configurable sync and input termination. See the dedicated [VGA to S-Video and CVBS Encoder (njz3)](VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29) Wiki page. |
+| **RGB VGA to NTSC S-Video / Composite**<br>by **linuxbot3000** | VGA (RGBHV) → Composite / S-Video | Available via [eBay](https://www.ebay.com/itm/174151197805). Uses the **CXA2075** encoder. An alternative for compatible NTSC setups. |
+| **AxunWorks RGB to Composite & S-Video v2.0** | SCART (RGBS) → Composite / S-Video | [Product page](https://www.axunworks.com/product-p341706.html). Accepts SCART RGBS. Check the input sync and colour standard for your setup. |
+| **VGA to Composite / S-Video**<br>by **Antonio Villena** | VGA (RGBHV with sync-combiner version) → Composite / S-Video | ❌ **No longer recommended for new purchases.** Retained here for reference and existing owners. See the reliability notes below. |
+
+#### Preferred encoder: njz3 AD723
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/njz3-AD723-Encoder-PCB-Front.jpg" alt="njz3 AD723 VGA to S-Video and CVBS encoder" width="500" />
+</p>
+
+Developed with PC-based CRT gaming in mind, this encoder accepts native 15 kHz analog RGB and provides S-Video and Composite without digital scaling or frame buffering. The Composite Luma Trap reduces cross-colour artifacts, while separate PAL and NTSC frequency tuning capacitors allow fine adjustment of visible dot crawl. RGBHV and RGBS are supported with the appropriate configuration.
+
+For specifications, power options, jumpers, PAL/NTSC timing requirements, tuning instructions and availability, see the dedicated Wiki page:
+
+➡️ [VGA to S-Video and CVBS Encoder (njz3)](VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29)
+
+#### Antonio Villena VGA to Composite / S-Video: No Longer Recommended
+
+> [!WARNING]
+> This encoder was previously recommended for its AD723-based video output. Due to recurring reports of defective units and inconsistent operation from CRT community members, it is no longer recommended for new Batocera CRT setups. The njz3 AD723 encoder is now the preferred solution.
+
+Community reports from June to November 2026 include:
+
+- Units reportedly arriving non-functional or requiring replacement.
+- Colour flickering or chroma instability, particularly near the top of the picture, including reports involving replacement units.
+- Vertical picture instability or jumping in some setups.
+- An intermittent S-Video connection that temporarily improved when pressure was applied near the connector solder joints, suggesting a possible assembly or connection issue.
+
+Some customers reported receiving replacement units or troubleshooting assistance from the seller. A functioning unit can still produce a good picture, but the recurring reports raise concerns about consistency and quality control. The cause of every reported fault has not been established, and these reports do not establish a defect rate across all units.
+
+If you already own a working unit, there is no need to replace it solely because the recommendation has changed. If you experience problems, verify the source timings, sync, power supply, cables and television input, and contact the seller if a hardware fault is suspected. Do not apply pressure to a powered PCB or modify the board as a troubleshooting shortcut.
 
 ---
 
-📝 **Encoder Chip Comparison**  
-- **AD723 (Antonio Villena)**: Sharper image and cleaner color burst. Considered one of the best analog encoders for RGB → Composite/S-Video.
-- **CXA2075 (linuxbot3000)**: Cheaper Sony chip, still decent but less crisp; more color bleeding.
+## 📝 Encoder Chip Comparison
 
-⚠️ If you're converting from **VGA (RGBHV)** to Composite/S-Video, make sure the adapter includes a **sync combiner** to generate CSync from H+V.
+- **AD723 (njz3):** A well-suited RGB-to-TV encoder for native 15 kHz PC output. The njz3 implementation includes a Composite Luma Trap and adjustable PAL/NTSC oscillator tuning.
+- **CXA2075 (linuxbot3000):** A Sony analog video encoder used in alternative designs. Image quality depends on the implementation, sync conditioning, filtering, source timings and television decoder.
+
+The encoder IC alone does not determine picture quality or reliability. The surrounding circuit, assembly quality, power and timing compatibility also matter.
+
+⚠️ If converting from **VGA (RGBHV)** to Composite/S-Video, choose hardware that explicitly accepts separate HSync and VSync or use a compatible sync solution when required. An RGBS-only encoder requires suitable combined sync and electrical levels.
 
 ---
 
 📝 Note:  
-These transcoders **do not upscale or digitize** the signal. They maintain analog output at the same horizontal refresh rates and resolutions (e.g. 15kHz 240p).  
-Be mindful of sync levels and color phase if mixing SCART/VGA sources into YPbPr workflows.
+These analog encoders do not upscale or digitize the signal. They preserve compatible input timings, including native 15 kHz progressive and interlaced modes. Be mindful of sync levels, colour standards and source timing requirements.
 
 ---
 
@@ -429,21 +462,23 @@ Despite its flaws, the Bitfunx unit remains widely available and budget-friendly
 
 ### 🏆 Recommended Composite / S-Video Transcoders
 
-1. **VGA → Composite / S-Video**  
-   by **Antonio Villena**  
-   Uses the **AD723** encoder — widely regarded as producing the **cleanest composite output** among modern adapters.  
-   🔧 Be sure to select the version **with sync combiner** if converting from RGBHV.  
-   🔗 [Product page](https://antoniovillena.com/product/vga-composite-s-video/)
+1. **VGA to S-Video / CVBS Encoder**  
+   by **njz3**  
+   **Preferred recommendation** for Batocera CRT setups requiring S-Video or Composite. Based on the AD723 with a proper Luma Trap, separate PAL/NTSC frequency tuning capacitors and support for appropriately configured RGBHV or RGBS input.  
+   🔗 [VGA to S-Video and CVBS Encoder (njz3)](VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29)
 
 2. **RGB VGA to NTSC S-Video / Composite**  
    by **linuxbot3000**  
-   Based on the **CXA2075** encoder chip. Offers decent image quality and is widely available via eBay.  
-   🔗 [eBay listing](https://www.ebay.com/itm/174166352619) *(availability may vary)*
+   Based on the **CXA2075** encoder chip. An alternative for compatible NTSC setups.  
+   🔗 [eBay listing](https://www.ebay.com/itm/174151197805) *(availability may vary)*
 
 3. **RGB to Composite & S-Video Ver2.0**  
    by **AxunWorks**  
-   Also uses the **CXA2075** (same chip as linuxbot3000’s design), in a more enclosed and polished form factor.  
+   An alternative for compatible RGBS sources, rather than a direct replacement for every RGBHV setup.  
    🔗 [AxunWorks product page](https://www.axunworks.com/product-p341706.html)
+
+> [!NOTE]
+> Antonio Villena's VGA to Composite / S-Video encoder has been removed from the recommended list due to recurring community reports of reliability issues. See the [No Longer Recommended section](#antonio-villena-vga-to-composite--s-video-no-longer-recommended) above.
 
 ---
 
@@ -452,30 +487,23 @@ These are useful when converting 15kHz RGBHV or RGBS into **legacy display forma
 ---
 ## 🔍 AD723 vs. CXA2075 – Why the AD723 *Can* Look Better for VGA → Composite/S-Video
 
-| Feature                 | **AD723 (Antonio Villena)**                        | **CXA2075 (linuxbot3000)**                          |
-|------------------------|----------------------------------------------------|-----------------------------------------------------|
-| Target use             | VGA (RGBHV) sources at 15 kHz                      | Console RGB (RGBS), not optimized for VGA          |
-| Clock input            | Accepts digital 4FSC clock                         | Requires analog subcarrier (sine wave)             |
-| Input compatibility    | Handles VGA 15 kHz directly                        | Needs sync conditioning for VGA (or may distort)   |
-| Built-in filters       | Has luminance trap (Y-TRAP) for dot crawl         | Has chroma trap and flicker filter (for 240p RGBS) |
-| Output quality         | Clean, soft, stable for PC/VGA to CRT             | Sharper but more prone to artifacts when misused   |
-| Real-world results     | Smoother picture, fewer artifacts with VGA input  | Higher sharpness, but can show flicker, color bleed |
+| Feature | **AD723 (njz3)** | **CXA2075 (linuxbot3000)** |
+| --- | --- | --- |
+| Input on the referenced device | VGA RGBHV or RGBS with appropriate configuration | Compatible VGA/RGB source as specified by the adapter |
+| Colour standards on the referenced device | Selectable PAL / NTSC | NTSC |
+| Composite filtering | External Luma Trap implemented using the AD723 YTRAP connection | Depends on the encoder circuit implementation |
+| Frequency tuning | Separate PAL and NTSC trimmer capacitors | No equivalent tuning feature documented on this page |
+| Video output | S-Video and Composite | S-Video and Composite |
+| Input timing | Native compatible 15 kHz modes | Compatible NTSC-family 15 kHz modes |
 
 ---
+
 ### 🧠 Why AD723 Looks Better in Practice
 
-Although the **CXA2075** is technically more advanced (wider bandwidth, sharper output), it was designed for clean RGBS signals from **consoles**, not VGA sources. It expects proper sync levels, analog subcarrier input, and ideal signal conditions—something VGA doesn’t always provide directly.
+For PC-based CRT setups, the AD723 implementation by njz3 is particularly attractive because it combines a proper Composite Luma Trap with adjustable colour subcarrier frequency and configurable input sync. The Luma Trap reduces false colours by attenuating luminance detail near the colour subcarrier. Frequency tuning can help reduce the visibility of dot crawl. These are distinct functions.
 
-The **AD723**, by contrast, was made for **VGA to TV output**. It accepts RGBHV, includes dot crawl reduction via a Y-trap filter, and provides smooth, stable composite and S-Video out with fewer compatibility issues.
+The CXA2075 remains a viable alternative in a suitable circuit. Neither chip alone guarantees better image quality, timing compatibility or reliability. The television's decoder and the surrounding encoder circuit are also important.
 
-In summary:
+➡️ For native 15 kHz RGB to S-Video or Composite, the preferred choice is the dedicated [VGA to S-Video and CVBS Encoder (njz3)](VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29).
 
-- **AD723 (Antonio Villena adapter)** is better suited for **VGA sources**, resulting in cleaner, softer, and more artifact-free video on CRTs.
-- **CXA2075 (linuxbot3000 adapter)** can offer sharper detail, but **may introduce flicker, color bleed, or instability** if not paired with properly conditioned RGBS.
-
-➡️ For VGA output to CRT: **AD723 is often the better real-world choice**.
----
-These are useful when converting 15kHz RGBHV or RGBS into **legacy display formats** such as Composite or S-Video, for use with older consumer CRTs, VHS capture devices, or TVs without SCART/component inputs.
-
-
-
+For RF-only televisions, see [Wireless RF Broadcasting - Authentic Retro Gaming over Analog RF](Wireless-RF-Broadcasting-%E2%80%90-Authentic-Retro-Gaming-over-Analog-RF).

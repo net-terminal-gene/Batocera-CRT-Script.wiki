@@ -275,7 +275,7 @@ RDNA 1 dGPUs are considered confirmed for native CRT mode output.
 |---|---|
 | Radeon RX 6400 / 6500 XT | Entry-level Navi 2x. |
 | Radeon RX 6600 / 6600 XT / 6650 XT | Navi 2x. |
-| Radeon RX 6700 XT / 6750 XT | Navi 2x. |
+| Radeon RX 6700 / 6700 XT / 6750 XT | Navi 2x. |
 | Radeon RX 6800 / 6800 XT / 6900 XT | Navi 2x. |
 | Radeon Pro W6400 / W6600 / W6800 | Workstation variants. |
 | Radeon Pro V620 | Professional/server variant. |
