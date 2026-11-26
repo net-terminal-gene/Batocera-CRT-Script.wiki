@@ -1,11 +1,11 @@
 # Upgrading Batocera
 
-Flash a new image. Leave **EmulationStation > MAIN MENU > UPDATES & DOWNLOADS** alone.
+> [!CAUTION]
+> Flash a new image. Leave **EmulationStation > MAIN MENU > UPDATES & DOWNLOADS** alone.
+>
+> Never turn on **EmulationStation > MAIN MENU > UPDATES & DOWNLOADS > ARCHITECTURE UPDATE (X86-64-V3)**, even if you are already on that Batocera version. That update enables Wayland, disables all CRT usage, and can cause problems reinstalling the CRT Script.
 
 This page is for any Batocera older than v44. The same steps apply the next time you move to a newer image.
-
-> [!CAUTION]
-> Never turn on **EmulationStation > MAIN MENU > UPDATES & DOWNLOADS > ARCHITECTURE UPDATE (X86-64-V3)**, even if you are already on that Batocera version. That update enables Wayland, disables all CRT usage, and can cause problems reinstalling the CRT Script.
 
 The easy way to keep your games is a second drive for ROMs. v43 and v44 include [Batocera Storage Manager](https://wiki.batocera.org/storage_manager). It uses MergerFS to show every merged drive as one `/userdata/roms` library. Flashing the Batocera drive does not touch the ROM drive. On a version older than v43, copy the ROM folders onto the second drive yourself. The merge prompt is there after v44 boots.
 
