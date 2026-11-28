@@ -46,6 +46,8 @@ Anything you add after RGBHV stays analog. HDMI is covered in [Why HDMI is not u
 
 Other hardware: [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 
+Njz3 DP2VGA (DisplayPort to VGA DAC): [DP2VGA - DisplayPort to VGA DAC (njz3)](DP2VGA-‐-DisplayPort-to-VGA-DAC-(njz3))
+
 ---
 
 ## 4. Which Batocera image to download
