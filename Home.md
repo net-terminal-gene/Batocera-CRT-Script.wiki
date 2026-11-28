@@ -33,6 +33,8 @@ VGA and DVI-I already output that signal. If you are using DisplayPort, put a [D
 
 A [Steam Deck or ROG Ally](Handheld-&-Portable-Device-Support) has USB-C, not a DisplayPort plug. Add a USB-C DisplayPort Alt Mode hub before the DAC. The hub is what gives you DisplayPort. The DAC still comes next, and it still outputs RGBHV.
 
+Anything you add after RGBHV stays analog. HDMI is covered in [Why HDMI is not used for CRT output](Why-HDMI-Is-Not-Used-for-CRT-Output).
+
 Match the RGBHV signal to the CRT:
 
 | Your CRT input | What you need |
@@ -42,11 +44,13 @@ Match the RGBHV signal to the CRT:
 | Component (YPbPr) | A transcoder that converts RGB to component. |
 | S-Video or Composite | An encoder that converts RGB to that format. |
 
-Anything you add after RGBHV stays analog. HDMI is covered in [Why HDMI is not used for CRT output](Why-HDMI-Is-Not-Used-for-CRT-Output).
+See [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders) for a list of supported devices.
 
-Other hardware: [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
-
-Njz3 DP2VGA (DisplayPort to VGA DAC): [DP2VGA - DisplayPort to VGA DAC (njz3)](DP2VGA-‐-DisplayPort-to-VGA-DAC-(njz3))
+> [!WARNING]
+> Devices that are not on this list will be deemed as **⚠️ Purchase at your own risk** and will
+> be experimental only.
+>
+> If you have any questions on a non supported device, reach out to our [Discord ##crt-x86_64](https://discord.com/invite/JXhfRTr)
 
 ---
 
