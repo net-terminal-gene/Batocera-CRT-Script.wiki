@@ -21,6 +21,7 @@ The main question this page answers is:
 - [Important Notes Before Buying](#important-notes-before-buying)
   - [What “native CRT mode support” means here](#what-native-crt-mode-support-means-here)
   - [Supported CRT output paths — do not use HDMI](#supported-crt-output-paths-do-not-use-hdmi)
+  - [Recommended DisplayPort-to-VGA DACs](#recommended-displayport-to-vga-dacs)
   - [Super resolutions are not a universal workaround](#super-resolutions-are-not-a-universal-workaround)
   - [AMD Linux 15 kHz / interlaced patches and CRT Emudriver](#amd-linux-15-khz-interlaced-patches-and-crt-emudriver)
   - [Older `radeon` cards are still useful](#older-radeon-cards-are-still-useful)
@@ -119,13 +120,13 @@ Use one of these paths instead:
 Native VGA output -> CRT / CRT interface
 DVI-I analog output -> passive DVI-I to VGA adapter -> CRT / CRT interface
 AMD DisplayPort output -> supported DisplayPort-to-VGA DAC -> CRT / CRT interface
-USB-C DP Alt Mode output -> supported DisplayPort-to-VGA DAC -> CRT / CRT interface
+USB-C DP Alt Mode output -> compatible USB-C to DisplayPort adapter or dock -> supported DisplayPort-to-VGA DAC -> CRT / CRT interface
 ```
 
 For modern AMD dGPUs and APUs without native analog output, the recommended path is:
 
 ```text
-AMD DisplayPort output -> supported DisplayPort-to-VGA DAC -> VideoAmp / VGA-to-SCART / transcoder -> CRT
+AMD DisplayPort output -> njz3 DP2VGA or supported alternative -> CRT / suitable CRT interface
 ```
 
 Do **not** use these paths for the supported AMD Linux CRT workflow:
@@ -138,12 +139,30 @@ DisplayPort -> HDMI -> VGA -> CRT
 
 HDMI may appear to work in some isolated cases, but it is not considered a supported success path for this project. HDMI is poorly suited to proper low-resolution analog CRT output on PC because of pixel-clock and timing limitations. In practice, HDMI often pushes the setup toward super resolutions, doubled modes, or non-interlaced workarounds instead of clean native 15 kHz / 31 kHz modelines.
 
-The recommended DAC page for this project is:
+### Recommended DisplayPort-to-VGA DACs
+
+For supported AMD dGPUs and APUs without native analog output, the **[njz3 DP2VGA (Realtek RTD2166-CG)](DP2VGA-%E2%80%90-DisplayPort-to-VGA-DAC-%28njz3%29)** is the preferred DAC recommendation for Batocera CRT Script. Native VGA or DVI-I analog output remains a suitable choice where available.
+
+| DAC | Recommendation |
+|---|---|
+| njz3 DP2VGA (RTD2166-CG) | **Preferred** |
+| CableDeconn (RTD2166/2168, documented non-4K model without audio output) | Supported alternative |
+| Cable Matters 102026 (RTD2166/2168) | Supported alternative |
+| biaze ZH277 (RTD2166) | Supported alternative |
+
+The DP2VGA supports low pixel clocks, progressive and interlaced video, and EDID passthrough from compatible downstream VGA equipment. It requires a separate 5 V USB-C power supply in its normal configuration; this USB-C connector is for power only, not video input. Commercial DACs may vary by hardware revision or firmware, even when sold under the same model name.
+
+**GPU compatibility and DAC compatibility are separate requirements.** A DAC converts digital video into analog RGBHV; it does not generate CRT modelines, convert scan rates, or remove restrictions in the GPU, display engine or Linux driver. It cannot make an unsupported GPU/APU support interlaced output, and does not change any of the compatibility statuses listed on this page. The available pixel clocks, scan rates and interlaced modes depend on the complete output chain.
+
+When using VideoAmp, the DP2VGA can pass its optional hardware EDID back to the GPU. Batocera CRT Script can still apply its own EDID and monitor profile. EDID passthrough is not frequency protection. VideoAmp can provide additional frequency protection on all outputs when enabled and correctly configured for the connected CRT.
+
+> [!WARNING]
+> Always select timings supported by your CRT, including during boot. Neither a supported GPU nor a recommended DAC guarantees that every output mode is safe. See [Warning: Unsupported Scan Rates & CRT Hardware Safety](%E2%9A%A0%EF%B8%8F-Warning:-Unsupported-Scan-Rates-&-CRT-Hardware-Safety).
+
+For full adapter specifications, power requirements and downstream connection options, see:
 
 - [Digital to Analog (DAC)](Digital-to-Analog-(DAC))
-
-The recommended AMD Linux output path is also documented here:
-
+- [DP2VGA - DisplayPort to VGA DAC (njz3)](DP2VGA-%E2%80%90-DisplayPort-to-VGA-DAC-%28njz3%29)
 - [VideoAmp — Batocera / GroovyArcade AMD Linux Output Path](VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID#batocera--groovyarcade-amd-linux-output-path)
 
 ### Super resolutions are not a universal workaround
@@ -217,7 +236,7 @@ These are discrete AMD GPUs where native CRT mode output is considered supported
 | FirePro S4000X / S7000 / S9000 / S10000 | Server/workstation variants. |
 | Embedded Radeon E8860 | Embedded variant. |
 
-**Practical note:** avoid models with **DisplayPort-only output** unless you already have a tested DAC/conversion chain.
+**Practical note:** where native VGA or DVI-I analog output is unavailable, a DisplayPort-only card requires a compatible DAC and output chain. See the [recommended DACs](#recommended-displayport-to-vga-dacs) above. Verify that the selected card and driver can generate the required CRT timings; the DAC does not remove driver restrictions.
 
 ---
 
@@ -333,7 +352,7 @@ For these cards, the main confirmed failure is CRT interlace under `amdgpu`: int
 | FirePro W8100 / W9100 | Hawaii | DCE 8.x | Partial | ❌ Unsupported | Use `radeon`. |
 | FirePro S9100 / S9150 / S9170 | Hawaii | DCE 8.x | Partial | ❌ Unsupported | Use `radeon`. |
 
-Related page: [Sea Islands (GCN 2.x DCE 8.x): Interlace Unsupported on amdgpu — Use radeon](Sea-Islands-(GCN-2.x---DCE-8.x)%3A-Interlace-Unsupported-on-%60amdgpu%60-%E2%80%94-Use-%60radeon%60)
+Related page: [Sea Islands (GCN 2.x DCE 8.x): Interlace Unsupported on amdgpu — Use radeon](Sea-Islands-(GCN-2.x---DCE-8.x):-Interlace-Unsupported-on-%60amdgpu%60-%E2%80%94-Use-%60radeon%60)
 
 #### Forcing the legacy `radeon` driver in Batocera
 
@@ -380,11 +399,14 @@ Batocera version:
 Kernel version:
 Mesa version:
 CRT output path: Native VGA / DVI-I analog / DisplayPort-to-VGA DAC / USB-C DP Alt Mode to DisplayPort-to-VGA DAC
-DAC / adapter model:
+DAC / adapter model and hardware revision (if known):
+DAC firmware version (if known):
+GPU output connector / USB-C adapter or dock (if applicable):
 If HDMI was used: mark the result as unsupported output path and retest with native analog or DisplayPort
 Cable path: VGA / SCART / Component / other
 switchres.ini monitor profile:
 Mode tested: 240p / 288p / 480i / 576i / 480p
+Actual modeline, pixel clock and scan/refresh rates (if available):
 Result:
 ```
 
@@ -595,6 +617,10 @@ Strix Point APUs are considered native CRT mode capable via the `amdgpu` driver.
 | ASUS ROG Xbox Ally X | Ryzen AI Z2 Extreme | Zen 5 + RDNA 3.5 | ✅ Supported by APU family | Strix Point-class APU. |
 | MSI Claw A8 | Ryzen Z2 Extreme | Zen 5 + RDNA 3.5 | ✅ Supported by APU family | Strix Point-class APU. |
 
+For handhelds with USB-C DisplayPort Alt Mode, use a compatible USB-C to DisplayPort adapter or dock followed by a supported DAC. The DP2VGA is the preferred general DAC recommendation, but this does not establish compatibility with every handheld, dock or USB-C adapter combination. The handheld status labels above refer to the documented device or APU family, not to every possible output chain.
+
+See [Handheld & Portable Device Support](Handheld-%26-Portable-Device-Support) for the documented adapter chains, power requirements and setup instructions.
+
 ---
 
 ## Testing and Reporting Results
@@ -609,11 +635,15 @@ Kernel version:
 Mesa version:
 Driver in use: amdgpu / radeon
 CRT output path: Native VGA / DVI-I analog / DisplayPort-to-VGA DAC / USB-C DP Alt Mode to DisplayPort-to-VGA DAC
-DAC / adapter / transcoder:
+DAC / adapter / transcoder (model and hardware revision, if known):
+DAC firmware version (if known):
+GPU output connector / USB-C adapter or dock (if applicable):
+EDID source: CRT / DAC / VideoAmp / software override / unknown
 If HDMI was used: mark the result as unsupported output path and retest with native analog or DisplayPort
 CRT type: 15 kHz TV / PVM / arcade monitor / PC CRT / tri-sync
 switchres.ini monitor profile:
 Mode tested: 240p / 288p / 480i / 576i / 480p
+Actual modeline, pixel clock and scan/refresh rates (if available):
 Result:
 ```
 
@@ -631,7 +661,7 @@ cat /var/log/Xorg.0.log
 
 - Native CRT mode support depends on the GPU architecture, display engine, driver, kernel/Mesa behavior, and output chain.
 - A GPU with driver-level CRT mode support may still fail if the DAC, adapter, or display path rejects the timing.
-- For modern AMD dGPUs and APUs, use native analog output where available or a supported DisplayPort-to-VGA DAC.
+- For modern AMD dGPUs and APUs, use native analog output where available or a supported DisplayPort-to-VGA DAC. The [njz3 DP2VGA](DP2VGA-%E2%80%90-DisplayPort-to-VGA-DAC-%28njz3%29) is the preferred general DAC; the documented commercial alternatives remain supported.
 - HDMI is not a supported CRT output path for the Batocera / GroovyArcade AMD Linux native CRT mode workflow.
 - Super resolutions are useful for GroovyMAME and RetroArch, but they are not a universal fix for EmulationStation, standalone emulators, ports, native Linux games, Wine, Proton, Flatpak apps, or general frontend scaling.
 - Embedded, OEM, PRO, and workstation variants usually inherit behavior from the same underlying silicon, but they should still be tested when possible.
@@ -647,3 +677,6 @@ cat /var/log/Xorg.0.log
 - [AMD Official GPU Specifications](https://www.amd.com/en/products/specifications/graphics.html)
 - [Batocera CRT Script Wiki — Digital to Analog (DAC)](Digital-to-Analog-(DAC))
 - [Batocera CRT Script Wiki — VideoAmp AMD Linux Output Path](VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID#batocera--groovyarcade-amd-linux-output-path)
+- [Batocera CRT Script Wiki - DP2VGA (njz3)](DP2VGA-%E2%80%90-DisplayPort-to-VGA-DAC-%28njz3%29)
+- [Batocera CRT Script Wiki - Handheld & Portable Device Support](Handheld-%26-Portable-Device-Support)
+- [Batocera CRT Script Wiki - CRT Hardware Safety](%E2%9A%A0%EF%B8%8F-Warning:-Unsupported-Scan-Rates-&-CRT-Hardware-Safety)
