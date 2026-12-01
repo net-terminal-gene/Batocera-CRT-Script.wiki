@@ -14,6 +14,7 @@ This guide covers the built-in CRT Tools available from the **Main Menu in Emula
   - [2. CRT Geometry Adjustments](#2-crt-geometry-adjustments)
   - [🖼️ Grid Comparison (Before and After)](#️-grid-comparison-before-and-after)
   - [3. ES Centering & Scaling Tool](#3-es-centering--scaling-tool)
+  - [PCManFM Centering & Scaling Tool](#pcmanfm-centering--scaling-tool)
 - [⚠️ Important Notes About Geometry](#️-important-notes-about-geometry)
   - [Always Follow This Order](#always-follow-this-order)
   - [Why This Matters](#why-this-matters)
@@ -106,6 +107,19 @@ It's helpful when:
 
 > 🎯 You can also get a **visual explanation of how each value affects the screen** by referring to the dedicated reference page:  
 > 🔗 [EmulationStation Scaling and Centering – Value Guide](Emulation-Station-scaling-and-centering)
+
+***
+
+### PCManFM Centering & Scaling Tool
+
+Use this tool to center and scale **PCManFM**, the file manager that opens when you press **F1**.
+It shows a **live preview** of the real window and works with a **keyboard or gamepad**.
+
+- Settings are saved **for each CRT output and mode**
+- They apply the next time you press **F1**, with **no reboot needed**
+- It's separate from the three geometry steps, so you can run it whenever the F1 window doesn't fit your screen
+
+> 🔗 [PCManFM Centering & Scaling – Full Guide](PCManFM-Centering-and-Scaling)
 
 ***
 

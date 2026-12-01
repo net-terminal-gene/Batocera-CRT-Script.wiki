@@ -39,6 +39,7 @@
 - [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher)
 - [How to Adjust Geometry Manually](How-to-adjust-the-Geometry-manually)
 - [Emulation Station Scaling and Centering](Emulation-Station-scaling-and-centering)
+- [PCManFM Centering & Scaling](PCManFM-Centering-and-Scaling)
 - [GunCon2 Calibration Guide](GunCon2-Calibration-Guide)
 - [GunCon2 Micro-Calibrations Guide](GunCon2-Micro%E2%80%90Calibrations-Guide)
 - [GunCon2 Shader for RetroArch & GroovyMAME](GunCon2-Shader-for-Retroarch-&-GroovyMame-guide)
