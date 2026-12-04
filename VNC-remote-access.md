@@ -27,8 +27,9 @@ Install a VNC viewer on the computer from which you want to control Batocera. Yo
 - [TigerVNC](https://github.com/TigerVNC/tigervnc/releases)
 - [TightVNC](https://www.tightvnc.com/download.php)
 - [UltraVNC](https://uvnc.com/downloads/ultravnc.html)
+- [RealVNC Viewer](https://www.realvnc.com/en/connect/download/) (macOS)
 
-The connection examples below use TigerVNC and TightVNC.
+The connection examples below use TigerVNC, TightVNC, and RealVNC Viewer on macOS.
 
 ## 3. Connect to Batocera
 
@@ -85,6 +86,17 @@ Once connected, the Batocera screen is displayed in the viewer window:
 Once connected, the Batocera screen is displayed in the viewer window:
 
 <img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/TightVNC.JPG" width="774" alt="TightVNC connected to Batocera EmulationStation with the CRT Script"/>
+
+### RealVNC Viewer (Mac)
+
+RealVNC Viewer is a free app for macOS. You do not need an account, you do not have to pay for it, and the app keeps working after any trial period ends.
+
+1. Download RealVNC Viewer from [realvnc.com](https://www.realvnc.com/en/connect/download/) and open the installer.
+2. Open RealVNC Viewer.
+3. Type `batocera.local:5900` in the address bar at the top, then press **Enter**. If that does not connect, try `batocera.local::5900`.
+4. If authentication is requested, use the credentials configured for your VNC server.
+
+Once connected, the Batocera screen is displayed in the viewer window.
 
 ### Connecting Using the IP Address
 
