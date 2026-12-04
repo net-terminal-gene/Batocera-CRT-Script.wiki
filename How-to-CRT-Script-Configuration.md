@@ -112,7 +112,7 @@ When the script says a custom monitor profile is already saved, it asks:
 
 ### What This Means
 
-`custom` means Switchres is using timing ranges that were adjusted for this tube. Those ranges are the geometry: the size and position of the picture. Keeping them leaves that work in place. The script still applies the dotclock, super-resolution, and boot resolution you choose in this run.
+`custom` means Switchres is using timing ranges that were adjusted for this tube. Those ranges are the geometry: the size and position of the picture. Keeping them leaves that work in place. The script still applies the boot resolution you choose in this run.
 
 ### How to Choose
 
@@ -262,64 +262,16 @@ For a tube turned on its side, pick the vertical entry that matches Step 7. **Co
 
 ---
 
-## Step 9: Advanced configuration
+## Minimum dotclock and super-resolution
 
-When the script asks: **"Do you want to enter the advanced configuration menu?"**
+The installer does not ask about these two settings.
 
-### What This Means
-
-This menu changes the minimum dotclock and the super-resolution. Both have working defaults. The script tells you to press **ENTER** if you are not sure.
-
-| Choice | What it means |
-|--------|----------------|
-| **1 YES** | Ask the dotclock and super-resolution questions |
-| **2 NO**, or **ENTER** | Keep the defaults and skip those two questions |
-
-> [!WARNING]
-> A wrong dotclock or super-resolution can produce a black screen or unstable modes. Press **ENTER** unless you are changing one of those two values on purpose.
-
-USB polling is the next question either way. It is not inside this menu.
+- **Minimum dotclock** is set automatically from your graphics card and output. You do not choose it, and the review screen does not show it.
+- **Super-resolution** is not set for the whole system. Set it per emulator, where a game or core needs it.
 
 ---
 
-## Step 10: Minimum dotclock and super-resolution
-
-These two questions appear only if you answered **YES** to advanced configuration.
-
-### Minimum dotclock
-
-When the script asks: **"Choose a minimum dotclock threshold"**
-
-This is the lowest pixel clock, in MHz, that Switchres may use. **0** is the default and is what AMD cards and recent NVIDIA cards are set up for.
-
-| Choice | Value |
-|--------|-------|
-| **Low** | 0 MHz. Press **ENTER** for this |
-| **Mild** | 6 MHz |
-| **Medium** | 12 MHz |
-| **High** | 25 MHz |
-| **CUSTOM** | A number from 0 to 25 |
-
-Raise it only if a game launches to a black screen because the mode is too slow for that card. Leave it at 0 if you do not have that problem.
-
-### Super-resolution
-
-When the script asks: **"Select your preferred super-resolution"**
-
-This is a wide virtual width, in pixels. Switchres uses it so games can share modes instead of switching resolution as often.
-
-| Choice | Width |
-|--------|-------|
-| **1920** | The Intel default |
-| **2560** | The AMD and ATI default. Press **ENTER** to keep the default for your card |
-| **3840** | The NVIDIA default |
-| **CUSTOM** | Your own width, in pixels |
-
-There is no separate MAME dotclock or MAME super-resolution question in this version. MAME uses the same values.
-
----
-
-## Step 11: USB polling
+## Step 9: USB polling
 
 When the script asks: **"Select your USB polling rate option"**
 
@@ -336,7 +288,7 @@ Keep the default unless you have a reason to lower controller latency and you ca
 
 ---
 
-## Step 12: USB arcade encoders
+## Step 10: USB arcade encoders
 
 When the script asks you to **select your USB arcade encoder(s)**.
 
@@ -353,7 +305,7 @@ The script says to press **0** or **ENTER** unless you know you need one of the 
 
 ---
 
-## Step 13: GunCon2 calibration resolution
+## Step 11: GunCon2 calibration resolution
 
 When the script asks: **"Configure the resolution for calibrating your GunCon2 lightgun"** and then **"Make your choice"**.
 
@@ -372,7 +324,7 @@ After the install, the calibration script is available at `/userdata/system/scri
 
 ---
 
-## Step 14: EmulationStation menu position
+## Step 12: EmulationStation menu position
 
 This question appears only when a saved menu position is not centered. One of the four offsets has to be something other than zero.
 
@@ -398,13 +350,13 @@ Pick **1** if you already lined the menu up on this CRT. Pick **2** if you want 
 
 ---
 
-## Step 15: Review, then confirm, change, or cancel
+## Step 13: Review, then confirm, change, or cancel
 
 When the script shows **"Review the CRT install"**.
 
 ### What This Means
 
-This screen repeats the answers: card, driver, output, monitor profile, geometry, dotclock, super-resolution, boot resolution, rotation, EmulationStation orientation, whether you opened advanced settings, USB polling, encoders, and the GunCon2 calibration. The menu-position question in Step 14 is asked from this screen when it applies.
+This screen repeats the answers: card, driver, output, monitor profile, geometry when you kept it, boot resolution, rotation, EmulationStation orientation, USB polling, USB encoders, and the GunCon2 calibration. The menu-position question in Step 12 is asked from this screen when it applies.
 
 Nothing is written to the boot partition until you confirm.
 
@@ -451,10 +403,8 @@ You can change any answer. The new answers are written only when you confirm aga
 6. **EDID resolution** for boot and EmulationStation
 7. **Physical rotation**: None, Clockwise, or Counter-Clockwise
 8. **EmulationStation orientation**: NORMAL, TATE90, INVERTED, or TATE270
-9. **Advanced configuration**: YES, or NO / ENTER
-10. **Dotclock** and **super-resolution**, only after YES
-11. **USB polling**: activate, or keep the default
-12. **USB arcade encoders**, or ENTER to skip
-13. **GunCon2 calibration**: default 320×240 @ 60 Hz, or a custom size
-14. **Menu position**: keep or reset, only when a saved position is not centered
-15. **Confirm and save**, **Change answers**, or **Cancel**
+9. **USB polling**: activate, or keep the default
+10. **USB arcade encoders**, or ENTER to skip
+11. **GunCon2 calibration**: default 320×240 @ 60 Hz, or a custom size
+12. **Menu position**: keep or reset, only when a saved position is not centered
+13. **Confirm and save**, **Change answers**, or **Cancel**
