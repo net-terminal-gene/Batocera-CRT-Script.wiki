@@ -15,7 +15,7 @@ Once the CRT Script is installed, it shows **A previous installation was found**
 | **3** | Back up your CRT settings | When there are CRT settings to save |
 | **4** | Restore your settings from a backup | In CRT Mode, after a finished install, when a backup exists |
 
-**Upgrading from v43.1?** v43.1 has no menu 3. Use the backup command in the [Quick Start](Home#upgrading-from-v431-back-up-your-crt-settings-first).
+**Upgrading from v43.1?** v43.1 has no menu 3. Use the backup command on [Upgrading Batocera](Upgrading-Batocera#upgrading-from-v431-back-up-your-crt-settings).
 
 ---
 

@@ -1,4 +1,4 @@
-> **Not read the [Quick Start](Home) yet? Go there first.** It covers backing up from v43.1, GPU support, cables, which image to download, display setup, SSH, the install command and the questions. This page only adds what is specific to Zen3 Dual-Boot.
+> **Not read the [Quick Start](Home) yet? Go there first.** It covers GPU support, cables, which image to download, display setup, SSH, the install command and the questions. This page only adds what is specific to Zen3 Dual-Boot.
 
 > [!IMPORTANT]
 > **Use this guide only if you need the Zen3 image.**

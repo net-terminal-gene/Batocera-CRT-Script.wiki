@@ -13,15 +13,40 @@ Plan on formatting your drive to btrfs(preferred for larger file sizes), ext4 or
 
 Storage Manager covers ROMs only. Everything else on the Batocera drive is erased by a flash.
 
-## Back up your CRT settings first
+## Upgrading from v43.1: back up your CRT settings
+
+Flashing erases your CRT settings. Save them before you flash.
+
+1. SSH into your v43.1 system and close any running game:
+   ```bash
+   ssh root@batocera.local
+   ```
+   Default password: `linux`
+
+2. Run the backup command. It works in HD Mode or CRT Mode, and it only reads your system.
+
+   > [!CAUTION]
+   > **Beta testing only.** This uses the `feat/v44-install-review` branch.
+
+   ```bash
+   bash <(curl -Ls https://raw.githubusercontent.com/net-terminal-gene/Batocera-CRT-Script/feat/v44-install-review/scripts/backup-v43-feat-v44-install-review.sh | sed 's/\r$//')
+   ```
+
+3. It asks whether to include your BIOS and save files. Press **Enter** for yes. ROMs are never included.
+
+4. Copy the whole `CRT-Settings-Backup` folder to your computer. Open the Batocera network share: `\\BATOCERA\share` on Windows, `smb://batocera.local/share` on a Mac. **Check that the copy is on your computer before you flash.**
+
+> [!WARNING]
+> The backup folder holds your `batocera.conf`, which includes your Wi-Fi password. Do not post it or send it to anyone.
+
+Then follow **Two drives** or **One drive** below. What is saved, and what is not: [Backup and Restore](Backup-and-Restore-to-Factory-HD-Mode).
+
+### Upgrading from another version
 
 | You are on | Do this |
 |---|---|
-| **v43.1** | Run the backup command in the [Quick Start](Home#upgrading-from-v431-back-up-your-crt-settings-first) |
-| **v44 or newer** | Run the script and press **3** ([Backup and Restore](Backup-and-Restore-to-Factory-HD-Mode)) |
+| **v44 or newer** | Run the script and press **3**, then copy `CRT-Settings-Backup` to your computer |
 | **Older than v43.1** | The backup tool has not been tested there. Copy `/etc/switchres.ini` and `/userdata/system/es.arg.override` by hand. If you edited `switchres.ini` yourself, run `batocera-save-overlay` first |
-
-Copy the `CRT-Settings-Backup` folder to your computer before you flash. Answer yes to the BIOS and saves question and those are included.
 
 ## Two drives
 
@@ -87,7 +112,10 @@ Onto the ROM drive (outside `roms`) or onto a computer:
 3. Use the v44 image from [Which Batocera image to download](Home#4-which-batocera-image-to-download).
 4. Boot with the ROM drive still unplugged.
 5. Install the CRT script again, following the [Quick Start](Home). Pick the same monitor profile and CRT port.
-6. Copy `CRT-Settings-Backup` back into `/userdata`, run the script in CRT Mode, and press **4**.
+6. Copy `CRT-Settings-Backup` back into `/userdata`. In CRT Mode, run the script and press **4**:
+   ```bash
+   cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-CRT-Script-v44.sh && ./Batocera-CRT-Script-v44.sh
+   ```
 7. Copy back anything that was not in the backup.
 8. Plug in the ROM drive and accept the merge. The games show up again.
 

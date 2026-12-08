@@ -1,4 +1,4 @@
-> **Not read the [Quick Start](Home) yet? Go there first.** It covers backing up from v43.1, GPU support, cables, which image to download, display setup, SSH, the install command and the questions. This page only adds what is specific to the X11 install.
+> **Not read the [Quick Start](Home) yet? Go there first.** It covers GPU support, cables, which image to download, display setup, SSH, the install command and the questions. This page only adds what is specific to the X11 install.
 
 > [!IMPORTANT]
 > **This guide is for the standard x86_64 Batocera v44 image** (**PC Older** on the download page).
