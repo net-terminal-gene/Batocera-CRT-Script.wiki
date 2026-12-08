@@ -43,7 +43,7 @@ Flashing a new image erases this folder, so copy it to your computer (network sh
 
 ## Restore your settings from a backup (4)
 
-1. Install the CRT Script first, with the **same monitor profile and CRT port** as the backup
+1. Install the CRT Script first, with the **same monitor profile and CRT port** as the backup. **This is crucial:** both are in the backup folder name (`0001_2026-12-07_ms929_DP-1` means monitor `ms929`, port `DP-1`), and a different one means geometry and other settings are not restored
 2. If you flashed, copy `CRT-Settings-Backup` back into the network share
 3. In CRT Mode, run the script and press **4**
 4. Pick a backup. **Red** means it was made with a different monitor or port. The script lists what it will leave out and lets you continue, go back, or run the installer again

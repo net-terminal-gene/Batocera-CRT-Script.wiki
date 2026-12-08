@@ -58,7 +58,7 @@ Copy the whole `CRT-Settings-Backup` folder (or the two files). Use any one of t
 
 Do not put it in `/userdata/roms`. With merged drives, that folder is a combined view, and your copy could land on the disk you are about to flash.
 
-**Check that the copy is really there before you go on.**
+**Check that the copy is really there before you go on.** Note the monitor and port in the folder name (for example `0001_2026-12-07_ms929_DP-1`). You will need to pick the same ones in step 4.
 
 > [!WARNING]
 > The backup folder holds your `batocera.conf`, which includes your Wi-Fi password. Do not post it or send it to anyone.
@@ -130,7 +130,26 @@ rsync -a /userdata/roms/ /media/YOUR_LABEL/roms/
 
 ## 4. Install the CRT Script and restore
 
-1. Install the CRT Script, following the [Quick Start](Home). Pick the same monitor profile and CRT port as before.
+1. Install the CRT Script, following the [Quick Start](Home). **Pick the same monitor profile and CRT port as before.**
+
+> [!IMPORTANT]
+> **This is crucial. Your backup folder's name tells you what to pick.** Open `CRT-Settings-Backup` and read the name of the folder inside:
+>
+> ```
+> 0001_2026-12-07_ms929_DP-1
+>                 ^^^^^ ^^^^
+>               monitor  port
+> ```
+>
+> In this example, pick the monitor profile **ms929** and the CRT output **DP-1**.
+>
+> | If you pick | These are NOT restored |
+> |---|---|
+> | A different monitor profile | Video modes, screen geometry, EmulationStation centering, GunCon calibration, and game settings that use a missing video mode |
+> | A different port | Screen geometry, EmulationStation centering and GunCon calibration |
+>
+> Some DVI ports have a new name on v44. If your backup says a DVI port such as `DVI-D-2`, pick the DVI port your CRT is plugged into, even if it is now called `DVI-I-1`.
+
 2. Plug your ROM or USB drive back in. For a ROM drive, accept the merge and your games show up again.
 3. Copy `CRT-Settings-Backup` back to the top level of `/userdata`. The script can only restore your settings if the folder is there.
 4. In CRT Mode, run the script and choose **Restore your settings from a backup**:
