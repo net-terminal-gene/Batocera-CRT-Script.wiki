@@ -126,11 +126,6 @@ Then disable the extra output in EmulationStation. Do backglass first, then Vide
 
 A Steam Deck runs those commands first. Then plug in the CRT output. If the picture stays up, continue.
 
-The full menu path is in the guide for your image:
-
-- X11: [X11 Exclusive Installation](X11-Exclusive-Installation)
-- Wayland: [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))
-
 ---
 
 ## 6. Network and SSH
@@ -173,7 +168,7 @@ On the Zen3 image, the first run is Phase 1. It asks where to get the X11 image,
 cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-CRT-Script-v44.sh && ./Batocera-CRT-Script-v44.sh
 ```
 
-If you want the full installation guide for your image type:
+For anything specific to your image:
 - x86_64 image: [X11 Exclusive Installation](X11-Exclusive-Installation)
 - Zen3 image: [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))
 
