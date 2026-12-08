@@ -58,7 +58,11 @@ No VGA or DVI-I on your graphics card? You also need a [DAC](Digital-to-Analog-(
 
 <img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/njz3-AD723-Encoder-PCB-Front.jpg" alt="njz3 AD723 VGA to S-Video and CVBS encoder" width="400" />
 
-TV with only an aerial socket? See [Wireless RF Broadcasting](Wireless-RF-Broadcasting-%E2%80%90-Authentic-Retro-Gaming-over-Analog-RF).
+---
+
+## RF (TV with only an aerial socket)
+
+See [Wireless RF Broadcasting](Wireless-RF-Broadcasting-%E2%80%90-Authentic-Retro-Gaming-over-Analog-RF).
 
 ---
 
