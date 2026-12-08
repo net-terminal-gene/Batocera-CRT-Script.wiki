@@ -45,7 +45,7 @@ See [PC CRT's & Setup Instructions](Pc-CRT's-&-Setup-Instructions) and [HD CRT M
 
 The CRT Script configures the operating system's CRT output. It cannot guarantee that the GPU's BIOS/UEFI or every stage before the OS takes control uses the same timings.
 
-See the [Batocera CRT Script Installation Guide](Batocera-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection).
+See the [Quick Start](Home).
 
 ---
 

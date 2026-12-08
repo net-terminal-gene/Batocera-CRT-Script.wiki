@@ -7,7 +7,6 @@
 - [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 - [Digital to Analog (DAC)](Digital-to-Analog-(DAC))
 - [Why HDMI Is Not Used for CRT Output](Why-HDMI-Is-Not-Used-for-CRT-Output)
-- [Installation Guide](Batocera-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection)
 - [X11 Exclusive Installation](X11-Exclusive-Installation)
 - [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))
 - [What Each Script Step Means](How-to-CRT-Script-Configuration)
