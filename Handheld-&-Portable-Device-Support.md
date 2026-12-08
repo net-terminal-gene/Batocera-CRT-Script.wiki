@@ -17,21 +17,23 @@ Handheld USB-C
 
 ## 1. USB-C to DisplayPort adapter
 
-| | Adapter | Charge while playing | Extra ports |
-|---|---|---|---|
-| ✅ | [StarTech CDP2DP14UCPB](https://www.amazon.com/dp/B084DW7MJ2) | Yes | None (use Bluetooth and Wi-Fi) |
-| ✅ | [BolAAzuL Multiport Dock](https://www.amazon.com/dp/B0DK11DPCH) | Yes | USB 2.0 |
-| ✅ | [Cable Matters USB-C Multiport](https://www.amazon.com/dp/B06Y5N3YCD) | Yes | 2× USB 2.0, Ethernet |
-| ✅ | [Cable Matters 8-in-1 Dock](https://www.amazon.com/dp/B0BNW5GT6K) | Yes | USB, Ethernet, SD cards |
-| ❌ | Docks with two video outputs, such as the [Steam Deck Dock](https://store.steampowered.com/steamdeckdock) or [M.2 Steam Deck Dock](https://www.amazon.com/dp/B0C2342FBB) | | |
+Every adapter we recommend **charges the handheld while you play**.
 
-Other USB-C hubs may not pass the low-resolution signal a CRT needs. The charging port on these adapters cannot carry USB data.
+| | Adapter | Extra ports |
+|---|---|---|
+| ✅ | [StarTech CDP2DP14UCPB](https://www.amazon.com/dp/B084DW7MJ2) | None (use Bluetooth and Wi-Fi) |
+| ✅ | [BolAAzuL Multiport Dock](https://www.amazon.com/dp/B0DK11DPCH) | USB 2.0 |
+| ✅ | [Cable Matters USB-C Multiport](https://www.amazon.com/dp/B06Y5N3YCD) | 2× USB 2.0, Ethernet |
+| ✅ | [Cable Matters 8-in-1 Dock](https://www.amazon.com/dp/B0BNW5GT6K) | USB, Ethernet, SD cards |
+| ❌ | Docks with two video outputs, such as the [Steam Deck Dock](https://store.steampowered.com/steamdeckdock) or [M.2 Steam Deck Dock](https://www.amazon.com/dp/B0C2342FBB) | |
+
+Other USB-C hubs may not pass the low-resolution signal a CRT needs. The charging port on these adapters is for power only, not USB data.
 
 ## 2. DisplayPort to VGA DAC
 
 | | DAC |
 |---|---|
-| ⭐ **Preferred** | **[njz3 DP2VGA](DP2VGA-%E2%80%90-DisplayPort-to-VGA-DAC-%28njz3%29)** |
+| ⭐ **Preferred**, tested on Steam Deck | **[njz3 DP2VGA](DP2VGA-%E2%80%90-DisplayPort-to-VGA-DAC-%28njz3%29)** |
 | ✅ Tested on handhelds | [Cable Matters 102026](https://www.amazon.com/dp/B005H3Q56I) (does not power [VGA pin 9](VGA-Pin-9-Power-for-DACs)) |
 | ✅ Tested on handhelds | [CableDeconn](https://www.amazon.com/dp/B0192Y9XSE), without audio, not the 4K one |
 
