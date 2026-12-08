@@ -58,7 +58,7 @@ Copy the whole `CRT-Settings-Backup` folder (or the two files). Use any one of t
 
 Do not put it in `/userdata/roms`. With merged drives, that folder is a combined view, and your copy could land on the disk you are about to flash.
 
-**Check that the copy is really there before you go on.** Note the monitor and port in the folder name (for example `0001_2026-12-07_ms929_DP-1`). You will need to pick the same ones in step 4.
+**Check that the copy is really there before you go on.** Note the monitor and port in the folder name (for example `0001_2026-12-07_ms929_DP-1`). You will need to pick the same ones in step 4 later on this page.
 
 > [!WARNING]
 > The backup folder holds your `batocera.conf`, which includes your Wi-Fi password. Do not post it or send it to anyone.
