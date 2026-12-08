@@ -389,6 +389,8 @@ If the screen is black, the usual cause is the connector from Step 3 or a boot r
 /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE/./Batocera-CRT-Script-v44.sh
 ```
 
+It first shows **A previous installation was found**. Press **Enter** to run the installer again. The other choices are on [Backup and Restore](Backup-and-Restore-to-Factory-HD-Mode).
+
 You can change any answer. The new answers are written only when you confirm again.
 
 ---

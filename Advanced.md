@@ -36,6 +36,6 @@ Optional: MAME INI overrides, Flatpak vsync, VNC, and multimedia keys.
 
 [Troubleshooting FAQ](Troubleshooting-FAQ) lists common problems with what you see, why it happens, and the fix. It starts with storage, such as CRT Tools disappearing when a merged drive is removed.
 
-## Backup and Restore to Factory HD Mode
+## Backup and Restore
 
-[Backup and Restore to Factory HD Mode](Backup-and-Restore-to-Factory-HD-Mode) is where the geometry files live, and how to copy them before a Batocera update. The same page explains how to remove the CRT script and restore stock Batocera.
+[Backup and Restore](Backup-and-Restore-to-Factory-HD-Mode) covers saving your CRT settings, putting them back, and removing the CRT script to return to stock Batocera.

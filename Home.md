@@ -2,7 +2,44 @@
 
 New to CRT gaming on Batocera? Read this page first. It covers every decision you need to make before running the script.
 
-Already on an older Batocera and trying to upgrade? Start with [Upgrading Batocera](Upgrading-Batocera).
+---
+
+## Upgrading from v43.1? Back up your CRT settings first
+
+Flashing v44 erases your CRT settings. Save them before you flash. Not upgrading? Skip to [1. HDMI](#1-hdmi).
+
+1. SSH into your v43.1 system and close any running game:
+   ```bash
+   ssh root@batocera.local
+   ```
+   Default password: `linux`
+
+2. Run the backup command. It works in HD Mode or CRT Mode, and it only reads your system.
+
+   > [!CAUTION]
+   > **Beta testing only.** This uses the `feat/v44-install-review` branch.
+
+   ```bash
+   bash <(curl -Ls https://raw.githubusercontent.com/net-terminal-gene/Batocera-CRT-Script/feat/v44-install-review/scripts/backup-v43-feat-v44-install-review.sh | sed 's/\r$//')
+   ```
+
+3. It asks whether to include your BIOS and save files. Press **Enter** for yes. ROMs are never included.
+
+4. Copy the whole `CRT-Settings-Backup` folder to your computer. Open the Batocera network share: `\\BATOCERA\share` on Windows, `smb://batocera.local/share` on a Mac. **Check that the copy is on your computer before you flash.**
+
+5. Copy your ROMs and anything else you want to keep: [Upgrading Batocera](Upgrading-Batocera).
+
+6. Flash v44 and follow this Quick Start from the top. In the script, pick the **same monitor profile and CRT port** as before.
+
+7. When the CRT install is finished, copy `CRT-Settings-Backup` back into the network share. Then SSH in, run the script, and press **4** (Restore your settings from a backup):
+   ```bash
+   cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-CRT-Script-v44.sh && ./Batocera-CRT-Script-v44.sh
+   ```
+
+> [!WARNING]
+> The backup folder holds your `batocera.conf`, which includes your Wi-Fi password. Do not post it or send it to anyone.
+
+What is saved, and what is not: [Backup and Restore](Backup-and-Restore-to-Factory-HD-Mode).
 
 ---
 
@@ -160,6 +197,8 @@ The PC is on, the extra output is disabled, and the CRT output is plugged in. If
 bash <(curl -Ls https://raw.githubusercontent.com/net-terminal-gene/Batocera-CRT-Script/feat/v44-install-review/scripts/install-feat-v44-install-review.sh | sed 's/\r$//')
 ```
 
+Use this command to install. After that, and for Zen3 Phase 2, run the copy that is already on the machine.
+
 The script will walk you through setup interactively.
 
 On the x86_64 image, every prompt is a CRT configuration question. The full list is [What Each Script Step Means](How-to-CRT-Script-Configuration).
@@ -186,12 +225,11 @@ These are the CRT configuration questions. On Zen3 they start on the second run,
 4. **Monitor.** If a custom geometry profile is already saved, you can keep it. Otherwise pick a profile. An unknown consumer tube starts at `arcade_15`.
 5. **Boot resolution.** Start with 640x480. 240p cannot be selected for boot or EmulationStation.
 6. **Rotation.** None, unless the tube is physically turned. Then pick the matching EmulationStation orientation.
-7. **Advanced.** Press Enter to skip. That keeps the default dotclock and super-resolution.
-8. **USB polling.** Press Enter to keep Batocera's default.
-9. **USB encoders.** Press Enter unless you need a named encoder layout.
-10. **GunCon2.** Press Enter unless you own that light gun.
-11. **Menu position.** Asked only when the EmulationStation menu was already moved. Keep it, or reset it.
-12. **Confirm and save.** This is the first point that writes the install. Change answers asks the questions again. Cancel leaves the boot partition unchanged.
+7. **USB polling.** Press Enter to keep Batocera's default.
+8. **USB encoders.** Press Enter unless you need a named encoder layout.
+9. **GunCon2.** Press Enter unless you own that light gun.
+10. **Menu position.** Asked only when the EmulationStation menu was already moved. Keep it, or reset it.
+11. **Confirm and save.** This is the first point that writes the install. Change answers asks the questions again. Cancel leaves the boot partition unchanged.
 
 ---
 
@@ -208,6 +246,8 @@ cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-
 That second run is Phase 2, and confirming it shuts the machine down once more.
 
 Leave the CRT off during this step.
+
+**Have a backup to put back?** Once the CRT install is finished and you are in CRT Mode, run the script again and press **4**. See [Backup and Restore](Backup-and-Restore-to-Factory-HD-Mode).
 
 ---
 

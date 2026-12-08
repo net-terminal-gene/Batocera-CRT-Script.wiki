@@ -80,5 +80,5 @@
 #### Troubleshooting
 - [Troubleshooting FAQ](Troubleshooting-FAQ)
 
-#### Backup and Restore to Factory HD Mode
-- [Backup and Restore to Factory HD Mode](Backup-and-Restore-to-Factory-HD-Mode)
+#### Backup and Restore
+- [Backup and Restore](Backup-and-Restore-to-Factory-HD-Mode)

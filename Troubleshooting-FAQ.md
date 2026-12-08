@@ -36,4 +36,4 @@ CRT Tools should appear as its own system in EmulationStation after the CRT Scri
 ## Related pages
 
 - [CRT Tools Guide](CRT-Tools-Guide)
-- [Backup and Restore to Factory HD Mode](Backup-and-Restore-to-Factory-HD-Mode)
+- [Backup and Restore](Backup-and-Restore-to-Factory-HD-Mode)

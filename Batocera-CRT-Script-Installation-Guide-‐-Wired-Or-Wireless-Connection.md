@@ -64,7 +64,7 @@ SSH is the fastest way to run the installer. You do not need a second PC; a phon
 
 ## Choose Your Installation Path
 
-Pick **one** guide below. Each includes flash steps, the beta curl installer, script prompts, and post-install verification.
+Start with the [Quick Start](Home). Then pick **one** guide below for what is specific to your image.
 
 > [!IMPORTANT]
 > Do not use Zen3 Dual-Boot unless you know your device supports and you plan on switching between an HD(PC or Handheld device) & CRT monitors using the [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher) app. Keep in mind the **HD/CRT Mode Switcher** app also works in **X11 Exclusive**.
@@ -95,7 +95,7 @@ Select the new port when prompted, then reboot.
 
 - **No CRT picture:** wrong port selected, or digital-only output used for CRT
 - **Overlay / install did not stick:** reboot with **Enter** when the script asks; do not power off early
-- **Logs:** `tail -100 /userdata/system/logs/BUILD_15KHz_Batocera.log`
+- **Logs:** `bash /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE/crt_debug_collect.sh` collects them into one file
 - **Help:** [Discord: ##crt-x86_64](https://discord.com/invite/JXhfRTr)
 
 ---

@@ -11,7 +11,17 @@ Since we do not recommend taking a pre-existing Batocera build and updating to a
 
 Plan on formatting your drive to btrfs(preferred for larger file sizes), ext4 or exfat.
 
-Storage Manager covers ROMs only. BIOS files, saves, themes, and `/userdata/system` stay on the Batocera drive. `/etc/switchres.ini` is on the system overlay, so a flash removes that too. Copy those aside before you flash.
+Storage Manager covers ROMs only. Everything else on the Batocera drive is erased by a flash.
+
+## Back up your CRT settings first
+
+| You are on | Do this |
+|---|---|
+| **v43.1** | Run the backup command in the [Quick Start](Home#upgrading-from-v431-back-up-your-crt-settings-first) |
+| **v44 or newer** | Run the script and press **3** ([Backup and Restore](Backup-and-Restore-to-Factory-HD-Mode)) |
+| **Older than v43.1** | The backup tool has not been tested there. Copy `/etc/switchres.ini` and `/userdata/system/es.arg.override` by hand. If you edited `switchres.ini` yourself, run `batocera-save-overlay` first |
+
+Copy the `CRT-Settings-Backup` folder to your computer before you flash. Answer yes to the BIOS and saves question and those are included.
 
 ## Two drives
 
@@ -64,14 +74,11 @@ Replace `YOUR_LABEL` with the name you see under `/media`.
 
 ### Copy what the flash will erase
 
-Copy these off the Batocera disk, onto the ROM drive (outside `roms`) or onto a computer:
+Onto the ROM drive (outside `roms`) or onto a computer:
 
-- `/userdata/bios`
-- `/userdata/saves`
-- `/etc/switchres.ini`
-- `/userdata/system/es.arg.override`
-
-Geometry details are on [Backup and Restore to Factory HD Mode](Backup-and-Restore-to-Factory-HD-Mode). If you edited `switchres.ini` by hand, run `batocera-save-overlay` before copying it.
+- The `CRT-Settings-Backup` folder
+- `/userdata/bios` and `/userdata/saves`, if they are not in your backup
+- Themes and anything else of yours in `/userdata`
 
 ### Flash v44
 
@@ -79,9 +86,9 @@ Geometry details are on [Backup and Restore to Factory HD Mode](Backup-and-Resto
 2. Unplug the ROM drive. Flash only the Batocera drive. A flash writes the whole disk you point it at.
 3. Use the v44 image from [Which Batocera image to download](Home#4-which-batocera-image-to-download).
 4. Boot with the ROM drive still unplugged.
-5. Install the CRT script again. x86_64 uses [X11 Exclusive Installation](X11-Exclusive-Installation). Zen3 uses [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)).
-6. Put `switchres.ini` and `es.arg.override` back only after the CRT script has finished. The script replaces both files during that run. Restore steps are on the [backup page](Backup-and-Restore-to-Factory-HD-Mode).
-7. Copy `bios` and `saves` back to `/userdata/bios` and `/userdata/saves`.
+5. Install the CRT script again, following the [Quick Start](Home). Pick the same monitor profile and CRT port.
+6. Copy `CRT-Settings-Backup` back into `/userdata`, run the script in CRT Mode, and press **4**.
+7. Copy back anything that was not in the backup.
 8. Plug in the ROM drive and accept the merge. The games show up again.
 
 > [!WARNING]
@@ -91,13 +98,8 @@ Geometry details are on [Backup and Restore to Factory HD Mode](Backup-and-Resto
 
 The flash erases that drive, including ROMs, BIOS files, saves, and the CRT script.
 
-1. From the system you have now, copy these to a computer:
-   - `/userdata/roms`
-   - `/userdata/bios`
-   - `/userdata/saves`
-   - `/etc/switchres.ini`
-   - `/userdata/system/es.arg.override`
+1. Make the CRT backup above. Copy `CRT-Settings-Backup`, `/userdata/roms`, and anything else you want to keep to a computer.
 2. Shut down and flash the v44 image from [Which Batocera image to download](Home#4-which-batocera-image-to-download).
-3. Boot and install the CRT script again. x86_64 uses [X11 Exclusive Installation](X11-Exclusive-Installation). Zen3 uses [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)).
-4. Put the two geometry files back only after the CRT script has finished. The script replaces both files during that run. Steps are on [Backup and Restore to Factory HD Mode](Backup-and-Restore-to-Factory-HD-Mode).
-5. Copy `roms`, `bios`, and `saves` back into `/userdata`.
+3. Boot and install the CRT script again, following the [Quick Start](Home). Pick the same monitor profile and CRT port.
+4. Copy `CRT-Settings-Backup` and `roms` back into `/userdata`.
+5. In CRT Mode, run the script and press **4**.

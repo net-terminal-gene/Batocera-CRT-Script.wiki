@@ -123,11 +123,11 @@ During installation, the CRT Script adds a small change to the F1 launcher at `/
 /userdata/system/pcmanfm-filemanagerlauncher.original
 ```
 
-**Do not delete this file.** Restoring to stock needs it to put the original launcher back. If the restore can't confirm that step, it stops before removing any files.
+**Do not delete this file.** Restoring to stock uses it to put the original launcher back.
 
 ### Batocera Updates
 
-A Batocera update can replace the F1 launcher. Check [Upgrading Batocera](Upgrading-Batocera) and [Backup and Restore to Factory HD Mode](Backup-and-Restore-to-Factory-HD-Mode) before you update.
+A Batocera update can replace the F1 launcher. Check [Upgrading Batocera](Upgrading-Batocera) and [Backup and Restore](Backup-and-Restore-to-Factory-HD-Mode) before you update.
 
 If the new launcher is different from your saved copy, a later CRT Script install stops with **"Backup differs; inspect manually"**. This protects the launcher from being overwritten.
 
