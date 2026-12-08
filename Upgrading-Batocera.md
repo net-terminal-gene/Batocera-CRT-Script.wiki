@@ -37,7 +37,19 @@ Flashing erases your CRT settings. Save them before you flash.
 
 3. It asks whether to include your BIOS and save files. Press **Enter** for yes. ROMs are never included.
 
-4. Copy the whole `CRT-Settings-Backup` folder to your computer. Open the Batocera network share: `\\BATOCERA\share` on Windows, `smb://batocera.local/share` on a Mac. **Check that the copy is on your computer before you flash.**
+4. Copy the whole `CRT-Settings-Backup` folder off the Batocera drive. Use any one of these:
+
+   | Way | How |
+   |---|---|
+   | **Network share** | Copy it to your computer: `\\BATOCERA\share` on Windows, `smb://batocera.local/share` on a Mac |
+   | **USB drive** | Press **F1**, then copy the folder onto the mounted drive |
+   | **Merged ROM drive** | Press **F1**, open the drive itself (under `/media`, by its name), and copy the folder to its top level, next to `roms`, not inside it |
+
+   Do not put it in `/userdata/roms`. With merged drives, that folder is a combined view, and your copy could land on the disk you are about to flash.
+
+5. **Check that the copy is really on your computer or other drive.** Unplug that drive before you flash.
+
+After you flash and install the CRT Script again, copy `CRT-Settings-Backup` back to the top level of `/userdata`. Menu **4** only looks there.
 
 > [!WARNING]
 > The backup folder holds your `batocera.conf`, which includes your Wi-Fi password. Do not post it or send it to anyone.
