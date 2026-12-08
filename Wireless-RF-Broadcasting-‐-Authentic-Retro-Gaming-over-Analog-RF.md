@@ -294,7 +294,7 @@ For full specifications, setup, PAL/NTSC timing requirements, frequency tuning, 
 
 ➡️ [VGA to S-Video and CVBS Encoder (njz3)](VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29)
 
-The previously recommended Antonio Villena encoder is no longer recommended for new purchases due to recurring community reports of unreliable or defective units. See the [known reliability issues](Recommended-Adapters,-Sync-Solutions-%26-Transcoders#antonio-villena-vga-to-composite--s-video-no-longer-recommended) in the Recommended Adapters Wiki page for further context.
+The previously recommended Antonio Villena encoder is no longer recommended for new purchases due to recurring community reports of unreliable or defective units. See the [known reliability issues](Adapter-and-Transcoder-Notes#antonio-villena-vga-to-composite--s-video-no-longer-recommended) in the Recommended Adapters Wiki page for further context.
 
 ### Other RGB-to-Composite encoders
 

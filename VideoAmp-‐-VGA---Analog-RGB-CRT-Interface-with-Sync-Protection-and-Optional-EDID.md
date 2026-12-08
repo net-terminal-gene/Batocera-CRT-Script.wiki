@@ -1568,7 +1568,7 @@ Yes. VideoAmp improves safety, but it does not replace correct setup and CRT-saf
 ### Batocera CRT Script
 
 - [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
-- [Batocera CRT Script recommended VideoAmp section](Recommended-Adapters,-Sync-Solutions-&-Transcoders#-recommended-videoamp--videoamp)
+- [Batocera CRT Script recommended VideoAmp section](Adapter-and-Transcoder-Notes#-recommended-videoamp--videoamp)
 - [Digital to Analog (DAC)](Digital-to-Analog-(DAC))
 - [DP2VGA - DisplayPort to VGA DAC (njz3)](DP2VGA-%E2%80%90-DisplayPort-to-VGA-DAC-(njz3))
 - [VGA to S-Video and CVBS Encoder (njz3)](VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29)

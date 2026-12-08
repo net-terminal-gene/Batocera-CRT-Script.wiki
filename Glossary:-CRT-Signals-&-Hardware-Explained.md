@@ -152,7 +152,7 @@ Not every SCART input supports RGB or S-Video. Check the television documentatio
 
 🔗 Related:
 - ➡️ [SCART on Wikipedia](https://en.wikipedia.org/wiki/SCART)
-- ➡️ [Recommended SCART Adapters](Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
+- ➡️ [Recommended SCART Adapters](Adapter-and-Transcoder-Notes#-types-of-vga-to-scart-solutions)
 
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/SCART_transparent.png" width="200"/>
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/SCART_Connector_Pinout_Color.png" width="200"/>
@@ -259,7 +259,7 @@ Converts one analog video format into another, for example RGB to Component (YPb
 👉 RGB-to-S-Video/Composite devices are more specifically described as analog video encoders; they are often grouped with transcoders in hardware recommendation lists.
 
 For details on Recommended Transcoders, see:  
-- ➡️ [Recommended Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders#-transcoders-rgb--component-s-video-composite)
+- ➡️ [Recommended Transcoders](Adapter-and-Transcoder-Notes#-transcoders-rgb--component-s-video-composite)
 ---
 
 ### 🎛️ **Analog Video Encoder**
@@ -279,7 +279,7 @@ DVI-I supports both digital and analog signals. Look for the four extra analog p
 👉 Ideal for **passive VGA adapters** and CRT output on supported hardware with a functioning analog output.
 
 This port can be used with **VGA-to-SCART cables and sync combiners**, just like a VGA port.  
-- ➡️ [Recommended VGA to SCART Adapters](Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
+- ➡️ [Recommended VGA to SCART Adapters](Adapter-and-Transcoder-Notes#-types-of-vga-to-scart-solutions)
 - ➡️ [Digital Visual Interface Wikipedia](https://en.wikipedia.org/wiki/Digital_Visual_Interface)
 
 #### ✅ DVI-I (Analog + Digital)
@@ -319,7 +319,7 @@ The **VGA port** (also known as **DSUB-15** or **DE-15**) is a 15-pin analog con
   - **Composite**, which can then be fed into an **RF modulator** (e.g. VCR or standalone unit) for use with RF-only TVs
 
 For more info, see:  
-- ➡️ [Types of VGA to SCART Solutions](Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
+- ➡️ [Types of VGA to SCART Solutions](Adapter-and-Transcoder-Notes#-types-of-vga-to-scart-solutions)
 - ➡️ [VGA connector Wikipedia](https://en.wikipedia.org/wiki/VGA_connector)
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VGA_Cable.png" width="200"/>
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VGA_pinout.png" width="200"/>
@@ -342,7 +342,7 @@ Analog RGBHV video is commonly carried through the VGA connector. DDC/EDID may b
 👉 SCART RGB generally requires appropriate combined sync, signal levels and blanking. Component (YPbPr) requires color format conversion, not merely sync combining.
 
 🔗 For SCART setups, VGA is typically converted to **RGBS** using a **sync combiner** circuit. See:
-- ➡️ [Types of VGA to SCART Solutions](Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
+- ➡️ [Types of VGA to SCART Solutions](Adapter-and-Transcoder-Notes#-types-of-vga-to-scart-solutions)
 
 ---
 
