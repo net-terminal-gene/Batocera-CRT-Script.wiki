@@ -49,7 +49,7 @@ Flashing erases your CRT settings. Save them before you flash.
 
 5. **Check that the copy is really on your computer or other drive.** Unplug that drive before you flash.
 
-After you flash and install the CRT Script again, copy `CRT-Settings-Backup` back to the top level of `/userdata`. Menu **4** only looks there.
+After you flash and install the CRT Script again, copy `CRT-Settings-Backup` back to the top level of `/userdata`. The script can only restore your settings if the folder is there.
 
 > [!WARNING]
 > The backup folder holds your `batocera.conf`, which includes your Wi-Fi password. Do not post it or send it to anyone.
