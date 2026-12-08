@@ -150,7 +150,7 @@ rsync -a /userdata/roms/ /media/YOUR_LABEL/roms/
 >
 > Some DVI ports have a new name on v44. If your backup says a DVI port such as `DVI-D-2`, pick the DVI port your CRT is plugged into, even if it is now called `DVI-I-1`.
 
-2. Plug your ROM or USB drive back in. For a ROM drive, accept the merge and your games show up again.
+2. **Wait until the install is finished and you have fully booted into CRT Mode.** Only then can you restore from your backup. Now plug your ROM or USB drive back in. For a ROM drive, accept the merge and your games show up again.
 3. Copy `CRT-Settings-Backup` back to the top level of `/userdata`. The script can only restore your settings if the folder is there.
 4. In CRT Mode, run the script and choose **Restore your settings from a backup**:
    ```bash
