@@ -160,13 +160,18 @@ bash <(curl -Ls https://raw.githubusercontent.com/net-terminal-gene/Batocera-CRT
 
 The script will walk you through setup interactively.
 
+> [!IMPORTANT]
+> **Run the `curl` command only once.** It downloads the script into `/userdata/system/Batocera-CRT-Script` and starts it. Running it again while that folder still exists could cause issues.
+>
+> To run the script again, use this instead:
+>
+> ```bash
+> cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-CRT-Script-v44.sh && ./Batocera-CRT-Script-v44.sh
+> ```
+
 On the x86_64 image, every prompt is a CRT configuration question. The full list is [What Each Script Step Means](How-to-CRT-Script-Configuration).
 
-On the Zen3 image, the first run is Phase 1. It asks where to get the X11 image, then shuts down. Stay on [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)) for that run. Power on into X11, then run the following command and use the configuration page for that second run.
-
-```
-cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-CRT-Script-v44.sh && ./Batocera-CRT-Script-v44.sh
-```
+On the Zen3 image, the first run is Phase 1. It asks where to get the X11 image, then shuts down. Stay on [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)) for that run. Power on into X11, then run the script again with the command above (not `curl`) and use the configuration page for that second run.
 
 For anything specific to your image:
 - x86_64 image: [X11 Exclusive Installation](X11-Exclusive-Installation)
@@ -221,6 +226,18 @@ For a detailed safety note: [Warning: Unsupported Scan Rates & CRT Hardware Safe
 ## Something went wrong?
 
 Common problems and their fixes are collected in the [Troubleshooting FAQ](Troubleshooting-FAQ).
+
+---
+
+## Have a backup? Restore it now
+
+If you saved your CRT settings earlier, restore them once the install is finished and you have **fully booted into CRT Mode**:
+
+1. Copy the `CRT-Settings-Backup` folder to the top level of `/userdata`.
+2. Run the script again (the command in step 7, not `curl`).
+3. Press **4**, **Restore your settings from a backup**.
+
+Your settings only restore fully with the same monitor profile and CRT port as the backup. More in [Backup and Restore](Backup-and-Restore-to-Factory-HD-Mode).
 
 ---
 
