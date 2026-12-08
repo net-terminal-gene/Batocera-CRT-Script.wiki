@@ -68,63 +68,70 @@ See [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-S
 
 Go to [batocera.org/download](https://batocera.org/download).
 
-### Most people: download the PC Older image
+<details>
+<summary><strong>PC, Desktop, Laptop</strong></summary>
 
-On the download page, under **PC**, choose **PC Older** (x86_64 image, X11 session; the row that says "PC or laptop, or if you're not sure"). That is the X11 image this guide uses.
+You have two different choices here.
 
-**PC Recent** (Zen3 image, Wayland session) is the download for a desktop or laptop. For X11, use **PC Older**.
+- **PC Older PC or laptop, or if you're not sure** (aka x86_64 image, X11 session) Works on any 64-bit PC
+- **PC Recent PC or laptop (Intel Haswell+, AMD Zen)** (aka Zen3 image, Wayland session) Faster on recent PCs (2013+)
 
-This is the right choice if any one of these is your setup. You do not need all of them.
-- You only have a CRT.
-- You have a desktop or laptop and want CRT output on VGA, DVI-I, or DisplayPort.
-- You have both an HD monitor and a CRT and want to switch between them. The [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher) does that on this image.
+The only time you would pick **PC Recent** is
 
-When the script finishes, it reboots automatically.
+- You have both an HD monitor and a CRT and want to switch between them using the [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher). If you are sticking with a CRT exclusive then there is zero reason why you would utilize Wayland.
+- Your device supports Zen3 Wayland
 
-### Zen3: return to an HD display
+> [!WARNING]
+> **Using a desktop or laptop?** Confirm it can run the Zen3 image before you download **PC Recent**. The CPU needs to be Intel Haswell or newer, or AMD Zen, and the graphics need to be AMD or Intel. A desktop NVIDIA card should stay on **PC Older**
 
-Use the Zen3 image when the mode switcher should return you to HD. On a handheld, that HD display is the built-in screen.
+**PC Older** will be a majority of users and does allow you to use the [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher).
 
-Download the row that matches the machine:
+</details>
+
+<details>
+<summary><strong>Handheld Devices</strong></summary>
+
+Please see [Supported Handhelds](https://github.com/net-terminal-gene/Batocera-CRT-Script/wiki/Supported-AMD-dGPUs-&-APUs#handhelds) first.
+
+Most devices will have their own download like
 
 - **Valve Steam Deck LCD**
 - **Valve Steam Deck OLED**
-- **PC Recent** for a desktop or laptop that should boot Zen3 on the HD monitor
 
-Stay on **PC Older** if you do not need to switch back to the Zen3 image.
+The Steam Deck images for example use Zen3 Wayland and complement very well with [HD/CRT Mode Switcher](HD-CRT-Mode-Switcher) enabling you to switch between the handheld screen and your CRT.
 
-> [!WARNING]
-> **Using a desktop or laptop?** Confirm it can run the Zen3 image before you download **PC Recent**. The CPU needs to be Intel Haswell or newer, or AMD Zen, and the graphics need to be AMD or Intel. A desktop NVIDIA card should stay on **PC Older**.
+> [!TIP]
+> For all handheld devices that are CRT supported but do not have their own download, try **PC Recent** first.
 
-Other handhelds on the download list have their own row. Use that row.
+</details>
 
-When the script finishes, the system shuts down. You power it back on yourself.
-
-### PC CRT monitor (31 kHz, not a TV or arcade monitor)
+<details>
+<summary><strong>PC CRT monitor (31 kHz, not a TV or arcade monitor)</strong></summary>
 
 Do not follow the 15 kHz steps above. Use the dedicated guide: [PC CRT's & Setup Instructions](Pc-CRT's-&-Setup-Instructions)
+
+</details>
 
 ---
 
 ## 5. Turn the PC on
 
-Once the image is flashed onto the drive, turn the PC on. Plug in **only the HD output**. Do not plug the CRT in yet.
+Once the image is flashed onto the drive, turn the PC on. Plug in **only the HD output**. Do not plug the CRT in yet. Handhelds, your device screen is the **HD Output**.
 
-Then disable the extra output in EmulationStation. Do backglass first, then Video Output. Setting both in one trip through the menu does not save.
+Then disable the extra output in EmulationStation. Very important you do this in order. Do backglass first, then Video Output. Setting both in one trip through the menu does not save.
 
-1. On a PC, set **EmulationStation > MAIN MENU > SYSTEM SETTINGS > MULTISCREENS > BACKGLASS > VIDEO OUTPUT** to **NONE**.
-2. Exit all the way back to the EmulationStation main screen. That is what saves the change.
+1. Set **EmulationStation > MAIN MENU > SYSTEM SETTINGS > MULTISCREENS > BACKGLASS > VIDEO OUTPUT** to **NONE**.
+2. Exit all the way back to the EmulationStation main screen. That is what saves the change. The screen will turn black for a few seconds and then come back.
 3. Go back into **SYSTEM SETTINGS > VIDEO OUTPUT** and pick your HD output. On a Steam Deck, that is **eDP-1**.
 
 > [!CAUTION]
-> **Steam Deck:** Setting **VIDEO OUTPUT** to **eDP-1** does not keep the built-in screen on. From the SSH session in the next section, before you plug the CRT in, run these two commands and wait until EmulationStation is back. This applies to the LCD Deck and the OLED Deck.
+> **Steam Deck:** There is one more step you need. From the SSH session in the next section, before you plug the CRT Output in, run these two commands and wait until EmulationStation is back. This applies to both the LCD Deck and the OLED Deck.
 >
 > ```bash
-> batocera-settings-set display.handheld.eDP-1 0
-> batocera-es-swissknife --restart
+> batocera-settings-set display.handheld.eDP-1 0 && batocera-es-swissknife --restart
 > ```
 
-A Steam Deck runs those commands first. Then plug in the CRT output. If the picture stays up, continue.
+Now you can plug in the CRT output. The screen again will black out for a few and come back. If the picture stays up, continue.
 
 ---
 
@@ -163,7 +170,7 @@ The script will walk you through setup interactively.
 > [!IMPORTANT]
 > **Run the `curl` command only once.** It downloads the script into `/userdata/system/Batocera-CRT-Script` and starts it. Running it again while that folder still exists could cause issues.
 >
-> To run the script again, use this instead:
+> To run the script again, **ALWAYS** use this instead:
 >
 > ```bash
 > cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-CRT-Script-v44.sh && ./Batocera-CRT-Script-v44.sh
@@ -171,9 +178,9 @@ The script will walk you through setup interactively.
 
 On the x86_64 image, every prompt is a CRT configuration question. The full list is [What Each Script Step Means](How-to-CRT-Script-Configuration).
 
-On the Zen3 image, the first run is Phase 1. It asks where to get the X11 image, then shuts down. Stay on [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)) for that run. Power on into X11, then run the script again with the command above (not `curl`) and use the configuration page for that second run.
+On the Zen3 image, the first run is Phase 1. It asks where to get the X11 image, then shuts down. Power on into X11 still on your HD Monitor, then run the script again with the command above (not `curl`) and use the configuration page for the Phase 2 run. [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))
 
-For anything specific to your image:
+For more info specific to your image:
 - x86_64 image: [X11 Exclusive Installation](X11-Exclusive-Installation)
 - Zen3 image: [Dual-Boot Installation (Zen3 Wayland + X11)](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))
 
@@ -201,15 +208,7 @@ These are the CRT configuration questions. On Zen3 they start on the second run,
 
 **X11 (x86_64 image):** Press Enter when prompted. The system reboots automatically.
 
-**Dual-Boot (Zen3 image), Phase 1:** The system shuts down. Power it back on yourself. Wait about one minute for it to fully initialize in X11 mode before turning on your CRT. Then run the following command.
-
-```
-cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-CRT-Script-v44.sh && ./Batocera-CRT-Script-v44.sh
-```
-
-That second run is Phase 2, and confirming it shuts the machine down once more.
-
-Leave the CRT off during this step.
+**Dual-Boot (Zen3 image), Phase 2 Complete:** The system shuts down and requires you to manually power it on again.
 
 ---
 
