@@ -9,7 +9,10 @@ This page is for any Batocera older than v44. The same steps apply the next time
 
 Since we do not recommend taking a pre-existing Batocera build and updating to a newer version, it is recommended to start keeping your ROMS on a second drive. v43 and v44 include [Batocera Storage Manager](https://wiki.batocera.org/storage_manager). It uses MergerFS to show every merged drive as one `/userdata/roms` library. Utilizing two drives will make it so that you can always flash the latest version of Batocera on your main drive while your ROMs are untouched on your secondary drive.
 
-Plan on formatting your drive to btrfs(preferred for larger file sizes), ext4 or exfat.
+Plan on formatting that ROM drive as btrfs (preferred for larger file sizes), ext4 or exfat.
+
+> [!CAUTION]
+> **Batocera's drive (`/userdata`) must be ext4 or btrfs for all CRT Tools to work.** On NTFS or exFAT, the **Geometry** tool and the **Overlays and Scaling** tool for portable systems will not work, because those formats cannot keep Linux file permissions. If you never chose a format yourself, there is nothing to do. exFAT is only for a drive that holds ROMs.
 
 Storage Manager covers ROMs only. Everything else on the Batocera drive is erased by a flash.
 

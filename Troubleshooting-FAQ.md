@@ -33,6 +33,16 @@ CRT Tools should appear as its own system in EmulationStation after the CRT Scri
 
 ---
 
+## The Geometry tool or the Overlays and Scaling tool refuses to run
+
+**What you see:** a message that your drive is formatted NTFS or exFAT. Older script versions say "Geometry recovery storage must be an owned, writable POSIX directory", or show "OPERATION STOPPED".
+
+**Why:** NTFS and exFAT cannot keep Linux file permissions, and these two tools check them before changing anything.
+
+**What to do:** keep Batocera's `/userdata` on ext4 or btrfs. Run the CRT Script's backup (menu **3**) and copy it to your computer before you change a drive's format. See [Backup and Restore](Backup-and-Restore-to-Factory-HD-Mode).
+
+---
+
 ## Related pages
 
 - [CRT Tools Guide](CRT-Tools-Guide)

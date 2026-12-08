@@ -3,6 +3,9 @@
 
 This guide covers the built-in CRT Tools available from the **Main Menu in EmulationStation** when using the Batocera CRT script.
 
+> [!CAUTION]
+> **Batocera's drive (`/userdata`) must be ext4 or btrfs for all CRT Tools to work.** On NTFS or exFAT, the **Geometry** tool and the **Overlays and Scaling** tool for portable systems will not work, because those formats cannot keep Linux file permissions. If you never chose a format yourself, there is nothing to do.
+
 ---
 
 <details>
