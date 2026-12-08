@@ -184,7 +184,7 @@ If you want the full installation guide for your image type:
 These are the CRT configuration questions. On Zen3 they start on the second run, after Phase 1. Full detail: [How to CRT Script Configuration](How-to-CRT-Script-Configuration).
 
 1. **Welcome.** Press Enter to accept the terms.
-2. **Graphics card.** Asked only when more than one card is present. An NVIDIA card then asks for the driver. Pick `true` unless you know you need a legacy driver.
+2. **Graphics card.** Asked only when more than one card is present. An NVIDIA card then asks for the driver. Pick `Nvidia_Drivers`, then `true`, unless you know you need a legacy driver.
 3. **Output port.** The connector the CRT uses. VGA, DVI-I, or DisplayPort. Not HDMI. See [Why HDMI is not used for CRT output](Why-HDMI-Is-Not-Used-for-CRT-Output).
 4. **Monitor.** If a custom geometry profile is already saved, you can keep it. Otherwise pick a profile. An unknown consumer tube starts at `arcade_15`.
 5. **Boot resolution.** Start with 640x480. 240p cannot be selected for boot or EmulationStation.

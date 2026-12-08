@@ -5,18 +5,24 @@ Read this while the script is asking its questions. **Nothing is saved until the
 > [!NOTE]
 > **Zen3 dual-boot:** the first run is Phase 1 and asks different questions ([Dual-Boot Installation](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))). These questions are for Phase 2.
 
+## Before the questions
+
+- **First install:** the script saves copies of your original boot files and says where. Press **ENTER**.
+- **Running it again:** see [Running the script again](#running-the-script-again).
+- Some screens in between only show information. Press **ENTER** to move on.
+
 ## Short answers
 
 | Step | The script asks | Pick |
 |---|---|---|
 | [1](#step-1-accept-the-welcome) | Welcome screens | Press **ENTER** twice. |
-| [2](#step-2-select-your-graphics-card) | Which graphics card | The card your CRT is plugged into. NVIDIA: **Nvidia_Drivers**, then **true**. Not asked if you have only one card. |
+| [2](#step-2-select-your-graphics-card) | Which graphics card | The card your CRT is plugged into. NVIDIA: **Nvidia_Drivers**, then **true**. Not asked if you have only one card. An R9 380 may reboot once. |
 | [3](#step-3-select-your-crt-output-port) | Which output for the CRT | The port your CRT uses: `VGA-1`, `DVI-I-1` or `DP-1` (with a DAC). Missing? Press **R**. |
 | [4](#step-4-keep-your-geometry-or-pick-a-new-monitor) | Keep your geometry? | **1** if your picture was already adjusted and looks right. Only asked for a `custom` monitor. |
 | [5](#step-5-select-your-monitor-profile) | Which monitor type | A normal CRT TV: **`arcade_15`**. Your exact model if it is listed. A PC CRT: a `vesa_` profile. |
-| [6](#step-6-select-the-boot-resolution) | Boot resolution | **640x480 @ 60 Hz**. |
-| [7](#step-7-select-the-physical-rotation) | Is the screen rotated | **None**, unless you physically turned the CRT. |
-| [8](#step-8-select-the-emulationstation-orientation) | EmulationStation orientation | **NORMAL**, unless you turned the CRT. |
+| [6](#step-6-select-the-boot-resolution) | Boot resolution | The **640x480** line. It may read `@30` or `@60`. |
+| [7](#step-7-select-the-physical-rotation) | Is the screen rotated | **ENTER** (None), unless you physically turned the CRT. |
+| [8](#step-8-select-the-emulationstation-orientation) | EmulationStation orientation | **ENTER** (NORMAL), unless you turned the CRT. |
 | [9](#step-9-usb-polling) | USB polling | **ENTER** to keep the default. |
 | [10](#step-10-usb-arcade-encoders) | USB arcade encoders | **ENTER**, unless you know you need one. |
 | [11](#step-11-guncon2-calibration-resolution) | GunCon2 resolution | **ENTER** to keep 320x240. |
@@ -53,7 +59,7 @@ Press **ENTER** to leave the dedication, then press **ENTER** again to accept th
 
 When the script asks: **"Make your choice for graphic card"**
 
-**Pick:** The card your CRT is plugged into. NVIDIA: **Nvidia_Drivers**, then **true**. Not asked if you have only one card.
+**Pick:** The card your CRT is plugged into. NVIDIA: **Nvidia_Drivers**, then **true**. Not asked if you have only one card. An R9 380 may reboot once: run the script again after it.
 
 <details>
 <summary>More about this step</summary>
@@ -240,7 +246,7 @@ The script loads that profile's timings and builds the boot-resolution list for 
 
 When the script asks: **"Make your choice for the EDID Resolution"**
 
-**Pick:** **640x480 @ 60 Hz**.
+**Pick:** The **640x480** line. It may read `@30` or `@60`.
 
 <details>
 <summary>More about this step</summary>
@@ -253,15 +259,19 @@ The form is **`WIDTHxHEIGHT@REFRESH Hz`**. `640x480@60Hz` is 640 pixels across, 
 
 **Common choices**
 
-| Resolution | Refresh | Use it for |
-|-----------|---------|------------|
-| 640×480 | 60 Hz | The usual 15 kHz and VGA choice |
-| 768×576 | 50 Hz | A PAL-style 15 kHz tube, or more horizontal detail |
-| 800×600 | 60 Hz | A 31 kHz PC CRT, when that line is offered |
+The list depends on your monitor profile, so the same resolution can show a different number after the `@`.
+
+| You may see | What it is |
+|-----------|---------|
+| `640x480@30` or `640x480@60` | The usual choice. On profiles such as `arcade_15` and `generic_15` it reads `@30`, which is normal 480i |
+| `768x576@25` or `768x576@50` | A PAL-style tube, or a larger menu |
+| `800x600@60` | A 31 kHz PC CRT, when offered |
+
+With the NOUVEAU driver the widths read `1280` instead, for example `1280x480@30`.
 
 **How to Choose**
 
-Start with **640×480 @ 60 Hz**. Use **768×576 @ 50 Hz** when the tube is PAL or you want a larger menu. On a 31 kHz PC CRT, use the 640×480 or 800×600 line the list offers for that profile.
+Start with the **640x480** line. Use **768x576** when the tube is PAL or you want a larger menu.
 
 > [!IMPORTANT]
 > **240p cannot be selected as the boot or EmulationStation resolution.** The script disables those lines. Themes do not render correctly at 240p. Switchres can still switch a game to 240p after launch.
@@ -274,7 +284,7 @@ Start with **640×480 @ 60 Hz**. Use **768×576 @ 50 Hz** when the tube is PAL o
 
 When the script asks: **"Make your choice for the sens of your rotation screen"**
 
-**Pick:** **None**, unless you physically turned the CRT.
+**Pick:** **ENTER** (None), unless you physically turned the CRT.
 
 <details>
 <summary>More about this step</summary>
@@ -303,7 +313,7 @@ GroovyMAME can rotate a vertical game on its own. Other emulators are less consi
 
 When the script asks: **"Select your EmulationStation orientation"**
 
-**Pick:** **NORMAL**, unless you turned the CRT.
+**Pick:** **ENTER** (NORMAL), unless you turned the CRT.
 
 <details>
 <summary>More about this step</summary>
@@ -479,6 +489,8 @@ cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-
 ```
 
 It shows **A previous installation was found**. Press **Enter** to run the installer again. The other choices are on [Backup and Restore](Backup-and-Restore-to-Factory-HD-Mode).
+
+After that it **reboots once** to clear the old screen setup. When it is back, run the same command, press **Enter** again, and the questions start.
 
 <details>
 <summary>Why it never asks about dotclock or super-resolution</summary>
