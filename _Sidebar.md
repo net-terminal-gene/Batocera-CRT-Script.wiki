@@ -23,6 +23,7 @@
 - [Sea Islands (GCN 2.x): Interlace Unsupported on amdgpu](Sea-Islands-(GCN-2.x---DCE-8.x)%3A-Interlace-Unsupported-on-%60amdgpu%60-%E2%80%94-Use-%60radeon%60)
 - [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 - [Digital to Analog (DAC)](Digital-to-Analog-(DAC))
+- [VGA Pin 9 Power for DACs](VGA-Pin-9-Power-for-DACs)
 - [VideoAmp — VGA / Analog RGB CRT Interface](VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID)
 - [VGA to S-Video and CVBS Encoder (njz3)](VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29)
 - [Wireless RF Broadcasting (Analog RF)](Wireless-RF-Broadcasting-%E2%80%90-Authentic-Retro-Gaming-over-Analog-RF)

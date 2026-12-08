@@ -85,7 +85,7 @@ Must include **Realtek RTD2168** or **RTD2166** chip for proper 15kHz support.
 - **[Cable Matters DisplayPort to VGA](https://www.amazon.com/dp/B005H3Q56I)**
   - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_DAC.jpg" width="400"/>
   - Realtek RTD2168/2166 chipset
-  - **⚠️ WARNING – DP to VGA DAC Compatibility:** Model 102026 is **NOT** compatible with VGA devices that rely on VGA Pin 9 for power. This may damage incompatible devices. [See more details](Digital-to-Analog-(DAC)#-displayport-to-vga-dac--cable-matters-rtd21682166-model-102026)
+  - **⚠️ WARNING – DP to VGA DAC Compatibility:** Model 102026 is **NOT** compatible with VGA devices that rely on VGA Pin 9 for power. This may damage incompatible devices. [See more details](VGA-Pin-9-Power-for-DACs)
 
 - **[CableDeconn DisplayPort to VGA](https://www.amazon.com/dp/B0192Y9XSE)**
   - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cabledeconn.jpg" width="400"/>
