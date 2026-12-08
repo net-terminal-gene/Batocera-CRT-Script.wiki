@@ -66,6 +66,7 @@
 
 #### Signal & Display Theory
 - [Why HDMI Is Not Used for CRT Output](Why-HDMI-Is-Not-Used-for-CRT-Output)
+- [AMD CRT Technical Notes](AMD-CRT-Technical-Notes)
 - [Glossary: CRT Signals & Hardware Explained](Glossary%3A-CRT-Signals-&-Hardware-Explained)
 - [RGB SCART vs RGB-Modded CRTs — How Blanking & Sync Work](RGB-SCART-vs-RGB%E2%80%90Modded-CRTs-%E2%80%94-How-Blanking-&-Sync-Work)
 - [Color Depth & Banding — Why 24-bit Matters on CRTs](Color-Depth-&-Banding-%E2%80%94-Why-24%E2%80%90bit-Matters-on-CRTs)
