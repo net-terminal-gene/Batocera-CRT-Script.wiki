@@ -28,11 +28,8 @@ A flash erases the whole Batocera drive. Do these in order:
 
 2. Run the backup command. It works in HD Mode or CRT Mode, and it only reads your system.
 
-   > [!CAUTION]
-   > **Beta testing only.** This uses the `feat/v44-install-review` branch.
-
    ```bash
-   bash <(curl -Ls https://raw.githubusercontent.com/net-terminal-gene/Batocera-CRT-Script/feat/v44-install-review/scripts/backup-v43-feat-v44-install-review.sh | sed 's/\r$//')
+   bash <(curl -Ls https://raw.githubusercontent.com/ZFEbHVUE/Batocera-CRT-Script/main/scripts/backup-v43.sh)
    ```
 
 3. It asks whether to include your BIOS and save files. Press **Enter** for yes. ROMs are never included.

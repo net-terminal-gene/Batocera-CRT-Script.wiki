@@ -158,11 +158,8 @@ You do not need a second monitor. SSH works headless. Full SSH setup: [Batocera 
 
 The PC is on, the extra output is disabled, and the CRT output is plugged in. If the picture stayed up, run this command from the SSH session:
 
-> [!CAUTION]
-> **Beta testing only.** This installs the `feat/v44-install-review` branch. It is not the release on `main`.
-
 ```bash
-bash <(curl -Ls https://raw.githubusercontent.com/net-terminal-gene/Batocera-CRT-Script/feat/v44-install-review/scripts/install-feat-v44-install-review.sh | sed 's/\r$//')
+bash <(curl -Ls https://bit.ly/batocera-crt-script)
 ```
 
 The script will walk you through setup interactively.

@@ -21,7 +21,7 @@ Now follow [Quick Start](Home#4-which-batocera-image-to-download) steps 4 to 7. 
 
 ### Installing without the curl command
 
-1. Download the beta branch zip, [feat/v44-install-review.zip](https://github.com/net-terminal-gene/Batocera-CRT-Script/archive/refs/heads/feat/v44-install-review.zip), and take the `userdata/system/Batocera-CRT-Script` folder out of it
+1. Download the zip, [main.zip](https://github.com/ZFEbHVUE/Batocera-CRT-Script/archive/refs/heads/main.zip), and take the `userdata/system/Batocera-CRT-Script` folder out of it
 2. Copy the `Batocera-CRT-Script` folder into `/userdata/system` over the network: [Batocera Network File Transfer Guide](https://wiki.batocera.org/add_games_bios?s%5B%5D=transfer#add_games_bios_files_to_batocera)
 3. SSH in and run:
    ```bash

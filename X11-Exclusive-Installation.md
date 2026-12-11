@@ -30,7 +30,7 @@ You are not locked to the connector used during installation.
 
 Use this to install by copying the files over the network.
 
-1. Download the beta branch zip: [feat/v44-install-review.zip](https://github.com/net-terminal-gene/Batocera-CRT-Script/archive/refs/heads/feat/v44-install-review.zip)
+1. Download the zip: [main.zip](https://github.com/ZFEbHVUE/Batocera-CRT-Script/archive/refs/heads/main.zip)
 2. Extract it. The script folder is `userdata/system/Batocera-CRT-Script` inside the archive.
 3. Copy the `Batocera-CRT-Script` folder into `/userdata/system` (over SMB you are already in `/userdata`). See the [Batocera Network File Transfer Guide](https://wiki.batocera.org/add_games_bios?s[]=transfer#add_games_bios_files_to_batocera).
 4. Do the display setup in [Quick Start step 5](Home#5-turn-the-pc-on), then SSH in and run:
